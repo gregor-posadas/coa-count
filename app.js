@@ -2,7 +2,7 @@
    Ported from the batch 1 counting page. Counting, keys and review work the same.
    Saving: each count is sent to the Google Sheet "COA count records" through a small Apps Script (apps_script/Code.gs).
    A copy waits in this browser until the Sheet confirms it, so a dropped connection loses nothing. */
-const PAGE_VERSION = "1.0";
+const PAGE_VERSION = "1.1";
 const P = new URLSearchParams(location.search);
 const KEY = P.get("k") || "";
 const BATCH = (P.get("b") || "test").replace(/[^\w-]/g, "");
@@ -52,7 +52,9 @@ async function boot() {
   if (!ENDPOINT) banner("Saving is not set up yet (no Sheet address). Nothing will be saved.");
   try {
     const b = await fetch(`batches/${BATCH}.json`, { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
-    REPORTS = b.reports; $("title").textContent = b.title || `Part III count, batch ${BATCH}`; document.title = $("title").textContent;
+    REPORTS = b.reports;
+    if (b.shuffle && KEY) REPORTS = REPORTS.slice().sort((x, y) => fnv(KEY + x.id) - fnv(KEY + y.id));
+    $("title").textContent = b.title || `Part III count, batch ${BATCH}`; document.title = $("title").textContent;
   } catch (e) { banner(`Batch "${BATCH}" was not found.`); return; }
   buildTally(); buildFix(); go(0);
   if (ENDPOINT && KEY) {
@@ -67,6 +69,7 @@ async function boot() {
     flush();
   }
 }
+function fnv(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return h; }
 function banner(msg) { const b = $("banner"); b.hidden = false; b.textContent = msg; }
 
 /* ---------- count mode ---------- */
@@ -150,6 +153,7 @@ function bump(k, d, fromUndo) {
 }
 function undo() { const last = undoStack.pop(); if (last) bump(last[0], -last[1], true); else setStatus("Nothing to undo", ""); }
 
+function other(R) { return R.other || R.claude; }
 /* ---------- review mode (data comes only from the Sheet, only for this counter) ---------- */
 function setRStatus(msg, cls) { const s = $("rstatus"); s.textContent = msg; s.className = "status " + (cls || ""); }
 function buildFix() { $("fix").innerHTML = STATUSES.map(s => `<label for="f_${s.k}">${s.label.replace(" implemented", "")}<input id="f_${s.k}" inputmode="numeric"></label>`).join(""); }
@@ -166,7 +170,7 @@ function renderReviewPicker() {
 }
 function renderRows() {
   const [r] = RIDS[rcur]; const R = REVIEW[r.id];
-  const diff = new Set(STATUSES.map(s => s.k).filter(k => R.hand[k] !== R.claude[k]));
+  const O = other(R); const diff = new Set(STATUSES.map(s => s.k).filter(k => R.hand[k] !== O[k]));
   const all = $("rAll").checked; const ol = $("crows"); ol.innerHTML = "";
   (R.rows || []).forEach((x, n) => {
     if (!all && !diff.has(x.s)) return;
@@ -182,7 +186,7 @@ function renderRows() {
 }
 function verdictChanged() {
   const [r] = RIDS[rcur]; const R = REVIEW[r.id]; const v = document.querySelector('input[name="verdict"]:checked');
-  const src = v && v.value === "claude" ? R.claude : v && v.value === "hand" ? R.hand : null;
+  const src = v && v.value === "claude" ? other(R) : v && v.value === "hand" ? R.hand : null;
   STATUSES.forEach(s => { const f = $("f_" + s.k); f.disabled = !!src; if (src) f.value = src[s.k]; });
   setRStatus("Not saved yet", "");
 }
@@ -191,9 +195,12 @@ function goReview(j) {
   $("rwho").textContent = `${r.district} Water District, ${r.year}`;
   $("rsub").textContent = `Disagreement ${j + 1} of ${RIDS.length} · report ${i + 1} · ${r.id} · ${r.imgs.length} pages`;
   const tot = o => Object.values(o).reduce((a, b) => a + b, 0);
-  $("cmp").innerHTML = "<tr><th>Status</th><th>You</th><th>Claude</th></tr>" + STATUSES.map(s =>
-    `<tr class="${R.hand[s.k] !== R.claude[s.k] ? "diff" : ""}"><td>${s.label}</td><td class="n">${R.hand[s.k]}</td><td class="n">${R.claude[s.k]}</td></tr>`).join("") +
-    `<tr><td><b>Total</b></td><td class="n"><b>${tot(R.hand)}</b></td><td class="n"><b>${tot(R.claude)}</b></td></tr>`;
+  const O = other(R), L = R.label || "Claude";
+  document.querySelector('label[for="vClaude"], #vClaude').parentElement.lastChild.textContent = ` ${L}'s count`;
+  document.querySelector(".crowlabel").textContent = R.rows ? `${L}'s status entries, in table order` : `${L} gave no entry list`;
+  $("cmp").innerHTML = `<tr><th>Status</th><th>You</th><th>${L}</th></tr>` + STATUSES.map(s =>
+    `<tr class="${R.hand[s.k] !== O[s.k] ? "diff" : ""}"><td>${s.label}</td><td class="n">${R.hand[s.k]}</td><td class="n">${O[s.k]}</td></tr>`).join("") +
+    `<tr><td><b>Total</b></td><td class="n"><b>${tot(R.hand)}</b></td><td class="n"><b>${tot(O)}</b></td></tr>`;
   document.querySelectorAll('input[name="verdict"]').forEach(x => x.checked = !!d && x.value === d.verdict);
   STATUSES.forEach(s => { const f = $("f_" + s.k); f.value = d ? d[s.k] : R.hand[s.k]; f.disabled = !!d && d.verdict !== "neither"; });
   $("rnotes").value = d ? d.notes || "" : ""; if (!$("rinit").value) $("rinit").value = (d && d.initials) || $("initials").value || "";
@@ -230,7 +237,7 @@ document.addEventListener("keydown", e => {
   const k = e.key.toLowerCase();
   if (mode === "review") {
     if (k === "h") { e.preventDefault(); $("vHand").checked = true; verdictChanged(); }
-    else if (k === "c") { e.preventDefault(); $("vClaude").checked = true; verdictChanged(); }
+    else if (k === "c" || k === "o") { e.preventDefault(); $("vClaude").checked = true; verdictChanged(); }
     else if (k === "w") { e.preventDefault(); $("vNeither").checked = true; verdictChanged(); }
     else if (e.key === "Enter") { e.preventDefault(); saveReview(); }
     else if (e.key === "]") { e.preventDefault(); goReview((rcur + 1) % RIDS.length); }

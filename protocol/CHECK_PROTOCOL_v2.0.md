@@ -53,7 +53,7 @@ Flagged reports are reviewed against the page images, and the reviewed count rep
 
 ## 9. Record and provenance
 
-- Counting page: https://gregor-posadas.github.io/coa-count/ (repo gregor-posadas/coa-count). Each batch is tagged in the repo when counting starts and when it is scored.
+- Counting page: https://gregor-posadas.github.io/coa-count/ (repo gregor-posadas/coa-count). The commit used when counting starts and when it is scored is recorded in the log (this protocol: the commit that added it).
 - Counts and reviews: Google Sheet "COA count records", append-only, with a dated CSV copy and MD5 at each scoring step.
 - Page images shown to counters and to Claude: archived with MD5s, as in version 1.1.
 - Claude's outputs: one JSON per report, with model and run details, archived with MD5s.
