@@ -4,10 +4,10 @@
  * The counting page (GitHub Pages) sends each saved count or review here.
  * Rows are only ever appended, never edited, so the Sheet is the audit trail.
  * Each counter has a private key (tab "coders"). A request without a valid key is refused.
- * Version 1.0, 3 Nov 2026.
+ * Version 1.1, 3 Nov 2026 (1.1: versions saved as text, e.g. v1.0, so the Sheet does not turn them into numbers).
  * @OnlyCurrentDoc  (the script can reach only this one Sheet)
  */
-const VERSION = '1.0';
+const VERSION = 'v1.1';
 const TABS = {
   coders: ['key', 'coder', 'active', 'note'],
   counts: ['received_utc', 'coder', 'batch', 'report_id', 'district', 'year', 'fully', 'partially', 'not', 'ongoing', 'other',
@@ -57,12 +57,12 @@ function doPost(e) {
     if (d.action === 'count') {
       ss.getSheetByName('counts').appendRow([now, coder, d.batch, d.report_id, String(d.district || ''), num_(d.year), ...c, total,
         !!d.no_table, !!d.incomplete, String(d.notes || '').slice(0, 2000), String(d.initials || '').slice(0, 8),
-        String(d.client_saved_utc || ''), String(d.page_version || ''), VERSION]);
+        String(d.client_saved_utc || ''), 'v' + String(d.page_version || ''), VERSION]);
     } else if (d.action === 'review') {
       if (['hand', 'claude', 'neither'].indexOf(d.verdict) < 0) return out_({ ok: false, error: 'bad_verdict' });
       ss.getSheetByName('reviews').appendRow([now, coder, d.batch, d.report_id, d.verdict, ...c, total,
         String(d.notes || '').slice(0, 2000), String(d.initials || '').slice(0, 8), String(d.client_saved_utc || ''),
-        String(d.page_version || ''), VERSION]);
+        'v' + String(d.page_version || ''), VERSION]);
     } else return out_({ ok: false, error: 'bad_action' });
     return out_({ ok: true, coder: coder, received_utc: now, total: total });
   } finally { lock.releaseLock(); }
