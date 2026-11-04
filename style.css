@@ -1,0 +1,89 @@
+/* Same layout as the batch 1 counting page: page images scroll on the left; a sticky tally sheet on the right. Stacks on phones. */
+:root {
+  --bg: #f6f7f9; --panel: #ffffff; --ink: #1d2533; --muted: #5b6577; --line: #d7dce4;
+  --accent: #385F96; --accent-ink: #ffffff;
+  --st-f: #385F96; --st-p: #E7B800; --st-n: #CF5921; --st-o: #9EB8DB; --st-x: #7a8394;
+  --ok: #2f6b3a; --warn: #800000;
+  --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) { :root {
+  --bg: #12161d; --panel: #1b212b; --ink: #e6eaf0; --muted: #9aa4b5; --line: #2e3644;
+  --accent: #7f9fd0; --accent-ink: #0f1420;
+  --st-f: #7f9fd0; --st-p: #E7B800; --st-n: #e0804f; --st-o: #9EB8DB; --st-x: #8a93a3;
+  --ok: #7fbf8a; --warn: #e07a7a; color-scheme: dark } }
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 15px; line-height: 1.5;
+  padding: 16px max(16px, env(safe-area-inset-right, 0px)) 40px max(16px, env(safe-area-inset-left, 0px)) }
+h1 { font-size: 1.35rem; margin: 0; text-wrap: balance }
+.top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; max-width: 1400px; margin: 0 auto 12px }
+.progress { font-family: var(--mono); font-size: .85rem; color: var(--muted) }
+.banner { max-width: 1400px; margin: 0 auto 12px; border: 1px solid var(--warn); color: var(--warn); background: var(--panel); border-radius: 8px; padding: 10px 14px }
+details.rule { max-width: 1400px; margin: 0 auto 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px }
+details.rule summary { cursor: pointer; font-weight: 600 }
+details.rule ul { margin: 8px 0 2px; padding-left: 20px; max-width: 75ch }
+details.rule li { margin: 3px 0 }
+.picker { max-width: 1400px; margin: 0 auto 14px; display: flex; flex-wrap: wrap; gap: 6px }
+.chip { font-family: var(--mono); font-size: .78rem; border: 1px solid var(--line); background: var(--panel); color: var(--ink);
+  border-radius: 6px; padding: 5px 8px; cursor: pointer; min-width: 44px }
+.chip.done { border-color: var(--ok); color: var(--ok) }
+.chip.pending { border-color: var(--st-p); border-style: dashed }
+.chip.current { background: var(--accent); color: var(--accent-ink); border-color: var(--accent) }
+.chip:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--st-p); outline-offset: 2px }
+.work { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 18px; align-items: start }
+.pages { min-width: 0; display: flex; flex-direction: column; gap: 12px }
+.pages figure { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; overflow: hidden }
+.pages img { display: block; width: 100%; height: auto; background: #fff }
+.pages figcaption { font-family: var(--mono); font-size: .75rem; color: var(--muted); padding: 4px 10px; border-top: 1px solid var(--line) }
+.sheet { position: sticky; top: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px; display: flex; flex-direction: column; gap: 12px; max-height: calc(100vh - 24px); overflow: auto }
+.sheet .who { font-weight: 700; font-size: 1.05rem }
+.sheet .sub { font-family: var(--mono); font-size: .78rem; color: var(--muted) }
+.tally { display: flex; flex-direction: column; gap: 6px }
+.row { display: grid; grid-template-columns: 10px 1fr 34px 46px 34px; gap: 8px; align-items: center; border-radius: 6px }
+.sw { width: 10px; height: 26px; border-radius: 2px }
+.row label { font-size: .9rem }
+.row button { height: 34px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 6px; font-size: 1.1rem; cursor: pointer }
+.row input { height: 34px; width: 46px; text-align: center; font-family: var(--mono); font-size: 1rem; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink); font-variant-numeric: tabular-nums }
+.total { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid var(--line); padding-top: 8px }
+.total b { font-family: var(--mono); font-size: 1.6rem; font-variant-numeric: tabular-nums }
+.checks label { display: flex; gap: 8px; align-items: flex-start; font-size: .88rem; margin: 4px 0 }
+.field label { display: block; font-size: .8rem; color: var(--muted); margin-bottom: 3px; letter-spacing: .02em }
+.field input, .field textarea { width: 100%; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink); font: inherit; padding: 6px 8px }
+.field textarea { min-height: 64px; resize: vertical }
+.actions { display: flex; gap: 8px; flex-wrap: wrap }
+.btn { border: 1px solid var(--accent); background: var(--accent); color: var(--accent-ink); border-radius: 6px; padding: 8px 14px; cursor: pointer; font: inherit; font-weight: 600 }
+.btn.ghost { background: transparent; color: var(--accent) }
+.btn:disabled { opacity: .6; cursor: default }
+kbd { font-family: var(--mono); font-size: .72rem; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; background: var(--bg); color: var(--muted) }
+.row.flash { animation: flash .35s ease-out }
+@keyframes flash { from { background: color-mix(in srgb, var(--st-p) 35%, transparent) } to { background: transparent } }
+.keys { font-size: .8rem; color: var(--muted); line-height: 1.9; border-top: 1px solid var(--line); padding-top: 8px }
+.modes { max-width: 1400px; margin: 0 auto 12px; display: flex; gap: 6px; flex-wrap: wrap }
+.modes button { font: inherit; font-weight: 600; border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 6px; padding: 6px 12px; cursor: pointer }
+.modes button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent) }
+table.cmp { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums }
+table.cmp th, table.cmp td { text-align: left; padding: 3px 6px; border-bottom: 1px solid var(--line); font-size: .88rem }
+table.cmp td.n { text-align: right; font-family: var(--mono) }
+table.cmp tr.diff td { background: color-mix(in srgb, var(--st-p) 22%, transparent); font-weight: 700 }
+.lbl { display: block; font-size: .8rem; color: var(--muted); margin-bottom: 3px; letter-spacing: .02em }
+.inline { display: flex; gap: 6px; align-items: center; font-size: .82rem; margin-bottom: 4px }
+ol.crow { margin: 0; padding-left: 0; list-style: none; max-height: 38vh; overflow: auto; border: 1px solid var(--line); border-radius: 6px }
+ol.crow li { display: grid; grid-template-columns: 34px 1fr; gap: 6px; padding: 5px 6px; border-bottom: 1px solid var(--line); font-size: .82rem }
+ol.crow li:last-child { border-bottom: 0 }
+ol.crow .num { font-family: var(--mono); color: var(--muted) }
+ol.crow .st { font-weight: 600 }
+.jump { font: inherit; font-family: var(--mono); font-size: .75rem; border: 1px solid var(--line); background: var(--bg); color: var(--accent); border-radius: 4px; padding: 0 5px; cursor: pointer; margin-left: 4px }
+fieldset.verdict { border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; margin: 0 }
+fieldset.verdict legend { font-weight: 600; font-size: .9rem; padding: 0 4px }
+fieldset.verdict label { display: flex; gap: 8px; align-items: center; font-size: .9rem; margin: 3px 0 }
+.fix { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px }
+.fix label { font-size: .7rem; color: var(--muted); display: flex; flex-direction: column; gap: 2px }
+.fix input { width: 100%; height: 32px; text-align: center; font-family: var(--mono); border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink) }
+.fix input:disabled { opacity: .55 }
+.status { font-size: .85rem; min-height: 1.3em; color: var(--muted) }
+.status.ok { color: var(--ok) } .status.bad { color: var(--warn) }
+.foot { max-width: 1400px; margin: 24px auto 0; font-family: var(--mono); font-size: .72rem; color: var(--muted) }
+@media (max-width: 860px) { .work { grid-template-columns: minmax(0, 1fr) } .sheet { position: static; max-height: none; order: -1 } }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important } .row.flash { animation: none } }

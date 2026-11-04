@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COA Part III Count</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top">
+  <h1 id="title">Part III count</h1>
+  <div class="progress" id="progress">Loading…</div>
+</div>
+
+<div class="banner" id="banner" hidden></div>
+
+<nav class="modes" aria-label="Mode">
+  <button type="button" id="modeCount" aria-pressed="true">Count</button>
+  <button type="button" id="modeReview" aria-pressed="false" hidden>Review disagreements</button>
+</nav>
+
+<details class="rule" id="rule" open>
+  <summary>How to count (one row per status entry)</summary>
+  <ul>
+    <li>Find the Part III table, "Status of implementation of prior years' audit recommendations". Ignore pages from other parts of the report.</li>
+    <li>Count every status COA wrote: a status word or phrase in the status column, or one x under FI, PI or NI. Each one is one entry.</li>
+    <li>Do not split anything under one status. Lettered items, bullets, numbered sub-items, (i)/(ii) and extra "we also recommended" paragraphs under a single status are one entry.</li>
+    <li>Sub-items that each have their own status are separate entries. A lead-in line with no status of its own is not an entry.</li>
+    <li>"Partially implemented. Reiterated in Part II" is one entry, partially implemented. Use "Other or unclear" for reiterated-only, no longer applicable, or a status you cannot read.</li>
+    <li>Do not use COA's summary sentence ("Of the 15 recommendations…"). Count what the table shows.</li>
+  </ul>
+</details>
+
+<div class="picker" id="picker" aria-label="Reports"></div>
+
+<div class="work">
+  <div class="pages" id="pages"></div>
+  <aside class="sheet" id="countSheet" aria-label="Tally sheet">
+    <div>
+      <div class="who" id="who"></div>
+      <div class="sub" id="sub"></div>
+    </div>
+    <div class="tally" id="tally"></div>
+    <div class="total"><span>Total status entries</span><b id="total">0</b></div>
+    <div class="checks">
+      <label><input type="checkbox" id="noTable"> No Part III table on these pages</label>
+      <label><input type="checkbox" id="incomplete"> The table continues on pages not shown</label>
+    </div>
+    <div class="field"><label for="notes">Notes (what was hard, which entries you were unsure about)</label><textarea id="notes"></textarea></div>
+    <div class="field"><label for="initials">Counted by (initials)</label><input id="initials" maxlength="8" autocomplete="off"></div>
+    <div class="actions">
+      <button class="btn" id="save" type="button">Save count</button>
+      <button class="btn ghost" id="next" type="button">Next report</button>
+    </div>
+    <div class="status" id="status" role="status"></div>
+    <div class="keys" aria-label="Keyboard shortcuts">
+      <kbd>F</kbd> <kbd>P</kbd> <kbd>N</kbd> <kbd>O</kbd> <kbd>X</kbd> or <kbd>1</kbd>–<kbd>5</kbd> add one ·
+      hold <kbd>Shift</kbd> to take one off · <kbd>Z</kbd> or <kbd>Backspace</kbd> undo ·
+      <kbd>Enter</kbd> save · <kbd>]</kbd> next · <kbd>[</kbd> previous ·
+      <kbd>T</kbd> no table · <kbd>C</kbd> continues · <kbd>M</kbd> notes · <kbd>I</kbd> initials · <kbd>Esc</kbd> leave a text box.
+      Scroll the pages with <kbd>Space</kbd> or the arrow keys.
+    </div>
+  </aside>
+  <aside class="sheet" id="reviewSheet" aria-label="Review sheet" hidden>
+    <div>
+      <div class="who" id="rwho"></div>
+      <div class="sub" id="rsub"></div>
+    </div>
+    <table class="cmp" id="cmp"></table>
+    <div>
+      <span class="lbl">Claude's status entries, in table order</span>
+      <label class="inline"><input type="checkbox" id="rAll"> Show every entry, not only the statuses that differ</label>
+      <ol class="crow" id="crows"></ol>
+    </div>
+    <fieldset class="verdict">
+      <legend>Which count is right?</legend>
+      <label><input type="radio" name="verdict" id="vHand" value="hand"> My count</label>
+      <label><input type="radio" name="verdict" id="vClaude" value="claude"> Claude's count</label>
+      <label><input type="radio" name="verdict" id="vNeither" value="neither"> Neither. The right count is below</label>
+    </fieldset>
+    <div class="fix" id="fix"></div>
+    <div class="field"><label for="rnotes">What the difference was (for example: "missed the status on image 7")</label><textarea id="rnotes"></textarea></div>
+    <div class="field"><label for="rinit">Reviewed by (initials)</label><input id="rinit" maxlength="8" autocomplete="off"></div>
+    <div class="actions">
+      <button class="btn" id="rsave" type="button">Save review</button>
+      <button class="btn ghost" id="rnext" type="button">Next disagreement</button>
+    </div>
+    <div class="status" id="rstatus" role="status"></div>
+    <div class="keys"><kbd>H</kbd> my count · <kbd>C</kbd> Claude's count · <kbd>W</kbd> neither · <kbd>Enter</kbd> save · <kbd>]</kbd> next · <kbd>[</kbd> previous · click an image button to jump to that page.</div>
+  </aside>
+</div>
+<footer class="foot" id="foot"></footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

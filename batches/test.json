@@ -1,0 +1,53 @@
+{
+ "batch": "test",
+ "title": "Part III count, test batch (3 reports from batch 1)",
+ "source": "images exactly as shown on the batch 1 counting page (b1_check_page/data), decoded from the page data",
+ "reports": [
+  {
+   "id": "R2019-033",
+   "district": "Balaoan",
+   "year": 2019,
+   "imgs": [
+    "p049.jpg",
+    "p050.jpg",
+    "p051.jpg",
+    "p052.jpg"
+   ]
+  },
+  {
+   "id": "R2019-056",
+   "district": "San Carlos",
+   "year": 2019,
+   "imgs": [
+    "p066.jpg",
+    "p067.jpg",
+    "p068.jpg",
+    "p069.jpg",
+    "p070.jpg",
+    "p071.jpg",
+    "p072.jpg",
+    "p073.jpg",
+    "p074.jpg",
+    "p075.jpg"
+   ]
+  },
+  {
+   "id": "R2023-425",
+   "district": "Tupi",
+   "year": 2023,
+   "imgs": [
+    "p055.jpg",
+    "p056.jpg",
+    "p057.jpg",
+    "p058.jpg",
+    "p059.jpg",
+    "p060.jpg",
+    "p061.jpg",
+    "p062.jpg",
+    "p063.jpg",
+    "p064.jpg",
+    "p065.jpg"
+   ]
+  }
+ ]
+}
