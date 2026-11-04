@@ -1,0 +1,151 @@
+report_id,district,year,read_method,stratum,stratum_frame_n,stratum_sample_n,weight,batch,status
+R2014-190,Legazpi,2014,OCR,OCR | 2014-16,131,14,9.3571,14,rows read
+R2014-200,Del Gallego,2014,OCR,OCR | 2014-16,131,14,9.3571,8,rows read
+R2014-208,Sipocot,2014,OCR,OCR | 2014-16,131,14,9.3571,7,"PDF read, no rows"
+R2014-213,Virac,2014,OCR,OCR | 2014-16,131,14,9.3571,13,"PDF read, no rows"
+R2014-215,Masbate Mobo,2014,OCR,OCR | 2014-16,131,14,9.3571,8,rows read
+R2014-220,Irosin,2014,OCR,OCR | 2014-16,131,14,9.3571,10,"PDF read, no rows"
+R2015-191,Batangas,2015,OCR,OCR | 2014-16,131,14,9.3571,9,"PDF read, no rows"
+R2015-196,Carmona,2015,OCR,OCR | 2014-16,131,14,9.3571,10,"PDF read, no rows"
+R2015-197,Dasmariñas,2015,OCR,OCR | 2014-16,131,14,9.3571,15,rows read
+R2015-250,Bato,2015,OCR,OCR | 2014-16,131,14,9.3571,6,rows read
+R2015-273,Gubat,2015,OCR,OCR | 2014-16,131,14,9.3571,14,"PDF read, no rows"
+R2016-214,Libmanan,2016,OCR,OCR | 2014-16,131,14,9.3571,7,rows read
+R2016-231,Casiguran,2016,OCR,OCR | 2014-16,131,14,9.3571,13,rows read
+R2016-234,Irosin,2016,OCR,OCR | 2014-16,131,14,9.3571,15,"PDF read, no rows"
+R2017-190,Guinayangan,2017,OCR,OCR | 2017-19,58,8,7.25,8,rows read
+R2017-218,Daraga,2017,OCR,OCR | 2017-19,58,8,7.25,7,rows read
+R2017-228,Bombon,2017,OCR,OCR | 2017-19,58,8,7.25,11,rows read
+R2017-230,Calabanga,2017,OCR,OCR | 2017-19,58,8,7.25,10,rows read
+R2017-243,San Andres,2017,OCR,OCR | 2017-19,58,8,7.25,6,"PDF read, no rows"
+R2018-161,Pagsanjan,2018,OCR,OCR | 2017-19,58,8,7.25,5,"PDF read, no rows"
+R2018-168,Candelaria,2018,OCR,OCR | 2017-19,58,8,7.25,11,rows read
+R2019-196,Dasmariñas,2019,OCR,OCR | 2017-19,58,8,7.25,14,rows read
+R2020-164,Teresa,2020,OCR,OCR | 2020-22,7,3,2.3333,14,rows read
+R2021-192,Lemery,2021,OCR,OCR | 2020-22,7,3,2.3333,13,"PDF read, no rows"
+R2022-015,La Trinidad,2022,OCR,OCR | 2020-22,7,3,2.3333,6,"PDF read, no rows"
+R2023-199,Carmona,2023,OCR,OCR | 2023-24,11,4,2.75,15,"PDF read, no rows"
+R2024-208,Naujan,2024,OCR,OCR | 2023-24,11,4,2.75,14,rows read
+R2024-210,Pola,2024,OCR,OCR | 2023-24,11,4,2.75,6,rows read
+R2024-211,Roxas,2024,OCR,OCR | 2023-24,11,4,2.75,10,"PDF read, no rows"
+R2014-276,Catbalogan,2014,PDF text layer,PDF text layer | 2014-16,55,7,7.8571,2,"PDF read, no rows"
+R2015-007,Bongao,2015,PDF text layer,PDF text layer | 2014-16,55,7,7.8571,7,rows read
+R2015-086,Urdaneta,2015,PDF text layer,PDF text layer | 2014-16,55,7,7.8571,4,rows read
+R2015-324,Metro Carigara,2015,PDF text layer,PDF text layer | 2014-16,55,7,7.8571,15,rows read
+R2015-346,Mambajao,2015,PDF text layer,PDF text layer | 2014-16,55,7,7.8571,5,"PDF read, no rows"
+R2016-028,Bayawan,2016,PDF text layer,PDF text layer | 2014-16,55,7,7.8571,13,rows read
+R2016-063,Mangaldan,2016,PDF text layer,PDF text layer | 2014-16,55,7,7.8571,5,rows read
+R2017-041,Balungao,2017,PDF text layer,PDF text layer | 2017-19,97,11,8.8182,5,rows read
+R2017-060,San Quintin,2017,PDF text layer,PDF text layer | 2017-19,97,11,8.8182,5,rows read
+R2017-186,Laguna,2017,PDF text layer,PDF text layer | 2017-19,97,11,8.8182,13,rows read
+R2017-272,Alimodian,2017,PDF text layer,PDF text layer | 2017-19,97,11,8.8182,4,"PDF read, no rows"
+R2018-005,Jolo Mainland,2018,PDF text layer,PDF text layer | 2017-19,97,11,8.8182,5,rows read
+R2018-045,Balaoan,2018,PDF text layer,PDF text layer | 2017-19,97,11,8.8182,8,rows read
+R2018-073,Sto Tomas,2018,PDF text layer,PDF text layer | 2017-19,97,11,8.8182,4,rows read
+R2018-281,Borongan,2018,PDF text layer,PDF text layer | 2017-19,97,11,8.8182,15,rows read
+R2019-030,Sinait,2019,PDF text layer,PDF text layer | 2017-19,97,11,8.8182,4,rows read
+R2019-055,Rosales,2019,PDF text layer,PDF text layer | 2017-19,97,11,8.8182,10,rows read
+R2019-060,Santa Maria,2019,PDF text layer,PDF text layer | 2017-19,97,11,8.8182,9,rows read
+R2020-034,Metro San Fernando,2020,PDF text layer,PDF text layer | 2020-22,77,9,8.5556,9,rows read
+R2020-056,San Carlos,2020,PDF text layer,PDF text layer | 2020-22,77,9,8.5556,3,rows read
+R2020-336,Antipas,2020,PDF text layer,PDF text layer | 2020-22,77,9,8.5556,8,rows read
+R2020-347,General Santos,2020,PDF text layer,PDF text layer | 2020-22,77,9,8.5556,13,rows read
+R2021-031,Sinait,2021,PDF text layer,PDF text layer | 2020-22,77,9,8.5556,5,rows read
+R2021-048,Dagupan,2021,PDF text layer,PDF text layer | 2020-22,77,9,8.5556,2,"PDF read, no rows"
+R2022-058,San Manuel,2022,PDF text layer,PDF text layer | 2020-22,77,9,8.5556,14,"PDF read, no rows"
+R2022-164,Porac,2022,PDF text layer,PDF text layer | 2020-22,77,9,8.5556,11,rows read
+R2022-182,Masinloc,2022,PDF text layer,PDF text layer | 2020-22,77,9,8.5556,6,rows read
+R2023-193,San Juan,2023,PDF text layer,PDF text layer | 2023-24,75,9,8.3333,12,rows read
+R2023-198,Amadeo,2023,PDF text layer,PDF text layer | 2023-24,75,9,8.3333,4,rows read
+R2023-316,Lemery,2023,PDF text layer,PDF text layer | 2023-24,75,9,8.3333,9,"PDF read, no rows"
+R2024-214,Roxas,2024,PDF text layer,PDF text layer | 2023-24,75,9,8.3333,3,rows read
+R2024-269,Casiguran,2024,PDF text layer,PDF text layer | 2023-24,75,9,8.3333,4,rows read
+R2024-377,Asuncion,2024,PDF text layer,PDF text layer | 2023-24,75,9,8.3333,4,rows read
+R2024-390,Aleosan,2024,PDF text layer,PDF text layer | 2023-24,75,9,8.3333,12,rows read
+R2024-429,Barobo,2024,PDF text layer,PDF text layer | 2023-24,75,9,8.3333,6,rows read
+R2024-432,Carmen,2024,PDF text layer,PDF text layer | 2023-24,75,9,8.3333,8,rows read
+R2014-081,San Manuel,2014,Word table,Word table | 2014-16,277,26,10.6538,5,rows read
+R2014-163,Pinamalayan,2014,Word table,Word table | 2014-16,277,26,10.6538,6,rows read
+R2014-173,Ipil-Titay,2014,Word table,Word table | 2014-16,277,26,10.6538,6,rows read
+R2014-239,Bogo,2014,Word table,Word table | 2014-16,277,26,10.6538,9,rows read
+R2014-289,Kolambugan,2014,Word table,Word table | 2014-16,277,26,10.6538,15,rows read
+R2015-010,Lagangilang,2015,Word table,Word table | 2014-16,277,26,10.6538,7,rows read
+R2015-064,Bani,2015,Word table,Word table | 2014-16,277,26,10.6538,7,rows read
+R2015-096,Lasam,2015,Word table,Word table | 2014-16,277,26,10.6538,6,rows read
+R2015-111,Luna,2015,Word table,Word table | 2014-16,277,26,10.6538,5,"combined file, Part III section not found or no table"
+R2015-182,Palauig,2015,Word table,Word table | 2014-16,277,26,10.6538,8,rows read
+R2015-224,Isabela,2015,Word table,Word table | 2014-16,277,26,10.6538,15,rows read
+R2015-355,Balingasag,2015,Word table,Word table | 2014-16,277,26,10.6538,6,rows read
+R2015-368,Carmen,2015,Word table,Word table | 2014-16,277,26,10.6538,4,rows read
+R2015-373,Tagum,2015,Word table,Word table | 2014-16,277,26,10.6538,3,rows read
+R2015-411,Bacuag,2015,Word table,Word table | 2014-16,277,26,10.6538,11,rows read
+R2015-416,Surigao Metropolitan,2015,Word table,Word table | 2014-16,277,26,10.6538,3,rows read
+R2015-417,Bislig,2015,Word table,Word table | 2014-16,277,26,10.6538,13,rows read
+R2016-076,Urdaneta,2016,Word table,Word table | 2014-16,277,26,10.6538,4,"stacked layout, not paired; COA's stated counts only"
+R2016-081,Calayan,2016,Word table,Word table | 2014-16,277,26,10.6538,8,rows read
+R2016-104,Reina Mercedes,2016,Word table,Word table | 2014-16,277,26,10.6538,13,rows read
+R2016-176,Puerto Princesa,2016,Word table,Word table | 2014-16,277,26,10.6538,5,rows read
+R2016-282,Kibawe,2016,Word table,Word table | 2014-16,277,26,10.6538,14,rows read
+R2016-288,Mambajao,2016,Word table,Word table | 2014-16,277,26,10.6538,4,rows read
+R2016-303,Talisayan,2016,Word table,Word table | 2014-16,277,26,10.6538,13,rows read
+R2016-318,Bansalan,2016,Word table,Word table | 2014-16,277,26,10.6538,14,rows read
+R2016-365,Lianga,2016,Word table,Word table | 2014-16,277,26,10.6538,10,rows read
+R2017-003,Baguio,2017,Word table,Word table | 2017-19,218,21,10.381,6,rows read
+R2017-051,Manaoag,2017,Word table,Word table | 2017-19,218,21,10.381,4,rows read
+R2017-183,Tanza,2017,Word table,Word table | 2017-19,218,21,10.381,5,"combined file, Part III section not found or no table"
+R2017-214,Tukuran,2017,Word table,Word table | 2017-19,218,21,10.381,15,rows read
+R2017-369,Barobo,2017,Word table,Word table | 2017-19,218,21,10.381,6,"combined file, Part III section not found or no table"
+R2017-373,Lianga,2017,Word table,Word table | 2017-19,218,21,10.381,15,rows read
+R2018-032,Ilocos Norte,2018,Word table,Word table | 2017-19,218,21,10.381,4,rows read
+R2018-037,Candon,2018,Word table,Word table | 2017-19,218,21,10.381,2,rows read
+R2018-043,Sta Lucia,2018,Word table,Word table | 2017-19,218,21,10.381,4,rows read
+R2018-050,Alcala,2018,Word table,Word table | 2017-19,218,21,10.381,2,rows read
+R2018-052,Balungao,2018,Word table,Word table | 2017-19,218,21,10.381,15,rows read
+R2018-265,Metro Iloilo,2018,Word table,Word table | 2017-19,218,21,10.381,12,rows read
+R2018-310,Quezon,2018,Word table,Word table | 2017-19,218,21,10.381,8,rows read
+R2018-323,Cagayan de Oro,2018,Word table,Word table | 2017-19,218,21,10.381,3,rows read
+R2018-331,Baganga,2018,Word table,Word table | 2017-19,218,21,10.381,3,rows read
+R2018-338,Carmen,2018,Word table,Word table | 2017-19,218,21,10.381,7,rows read
+R2019-008,Bucay,2019,Word table,Word table | 2017-19,218,21,10.381,15,rows read
+R2019-062,Umingan,2019,Word table,Word table | 2017-19,218,21,10.381,8,rows read
+R2019-240,Zamboanga,2019,Word table,Word table | 2017-19,218,21,10.381,16,rows read
+R2019-326,Babatngon,2019,Word table,Word table | 2017-19,218,21,10.381,5,rows read
+R2019-377,Hagonoy,2019,Word table,Word table | 2017-19,218,21,10.381,5,rows read
+R2020-026,Magsingal,2020,Word table,Word table | 2020-22,238,23,10.3478,4,rows read
+R2020-074,Lasam,2020,Word table,Word table | 2020-22,238,23,10.3478,11,"combined file, Part III section not found or no table"
+R2020-261,Zarraga,2020,Word table,Word table | 2020-22,238,23,10.3478,7,rows read
+R2020-263,Balamban,2020,Word table,Word table | 2020-22,238,23,10.3478,2,rows read
+R2020-278,Metro Carigara,2020,Word table,Word table | 2020-22,238,23,10.3478,2,rows read
+R2020-286,Zumarraga,2020,Word table,Word table | 2020-22,238,23,10.3478,15,"combined file, Part III section not found or no table"
+R2020-332,Kiblawan,2020,Word table,Word table | 2020-22,238,23,10.3478,14,rows read
+R2020-375,Carmen,2020,Word table,Word table | 2020-22,238,23,10.3478,8,rows read
+R2021-237,Dipolog,2021,Word table,Word table | 2020-22,238,23,10.3478,14,rows read
+R2021-241,President Manuel A. Roxas,2021,Word table,Word table | 2020-22,238,23,10.3478,14,rows read
+R2021-321,Bogo,2021,Word table,Word table | 2020-22,238,23,10.3478,14,rows read
+R2021-350,Manolo Fortich,2021,Word table,Word table | 2020-22,238,23,10.3478,5,rows read
+R2021-353,Valencia,2021,Word table,Word table | 2020-22,238,23,10.3478,3,rows read
+R2021-433,Carmen,2021,Word table,Word table | 2020-22,238,23,10.3478,13,rows read
+R2022-102,Diffun,2022,Word table,Word table | 2020-22,238,23,10.3478,10,rows read
+R2022-230,Dapitan,2022,Word table,Word table | 2020-22,238,23,10.3478,13,rows read
+R2022-232,Labason,2022,Word table,Word table | 2020-22,238,23,10.3478,6,rows read
+R2022-320,Escalante,2022,Word table,Word table | 2020-22,238,23,10.3478,7,rows read
+R2022-346,Leyte Metropolitan,2022,Word table,Word table | 2020-22,238,23,10.3478,3,rows read
+R2022-358,Kibawe,2022,Word table,Word table | 2020-22,238,23,10.3478,5,rows read
+R2022-387,San Isidro,2022,Word table,Word table | 2020-22,238,23,10.3478,12,rows read
+R2022-431,Prosperidad,2022,Word table,Word table | 2020-22,238,23,10.3478,4,rows read
+R2022-435,Bacuag,2022,Word table,Word table | 2020-22,238,23,10.3478,15,rows read
+R2023-110,Limay,2023,Word table,Word table | 2023-24,141,15,9.4,14,rows read
+R2023-236,Dapitan,2023,Word table,Word table | 2023-24,141,15,9.4,11,rows read
+R2023-241,President Manuel A. Roxas,2023,Word table,Word table | 2023-24,141,15,9.4,8,rows read
+R2023-248,Tukuran,2023,Word table,Word table | 2023-24,141,15,9.4,10,rows read
+R2023-335,Daanbantayan,2023,Word table,Word table | 2023-24,141,15,9.4,14,rows read
+R2023-344,Borongan,2023,Word table,Word table | 2023-24,141,15,9.4,12,rows read
+R2023-361,Don Carlos,2023,Word table,Word table | 2023-24,141,15,9.4,13,rows read
+R2024-064,Urdaneta,2024,Word table,Word table | 2023-24,141,15,9.4,12,rows read
+R2024-085,Cauayan,2024,Word table,Word table | 2023-24,141,15,9.4,2,rows read
+R2024-087,Gamu,2024,Word table,Word table | 2023-24,141,15,9.4,4,rows read
+R2024-091,Ramon,2024,Word table,Word table | 2023-24,141,15,9.4,15,rows read
+R2024-228,Sindangan,2024,Word table,Word table | 2023-24,141,15,9.4,4,rows read
+R2024-317,Balamban,2024,Word table,Word table | 2023-24,141,15,9.4,3,rows read
+R2024-342,Catbalogan,2024,Word table,Word table | 2023-24,141,15,9.4,13,rows read
+R2024-386,Davao,2024,Word table,Word table | 2023-24,141,15,9.4,9,rows read
