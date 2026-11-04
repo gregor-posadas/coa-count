@@ -5,12 +5,90 @@
  "protocol": "protocol/CHECK_PROTOCOL_v2.0.md",
  "images": "img_v2_web (1,400 px long side), built by build_ai_images_v04.py with extractor r33",
  "not_built": [
-  "R2017-183",
-  "R2017-369",
-  "R2020-074",
-  "R2020-286"
+  {
+   "id": "R2017-183",
+   "reason": "Duplicate: the 2017 Word file is the CY 2016 audit report (letters dated 11 June 2018), the same report as R2016-158. Not a 2017 report."
+  },
+  {
+   "id": "R2017-369",
+   "reason": "First audit of the district. Its Part III page (Appendices p. 9) says there are no prior-year recommendations. Nothing to count."
+  },
+  {
+   "id": "R2020-286",
+   "reason": "First audit of the district, a management letter for 2018 to 2020. No Part III in the letter or its annexes. Nothing to count."
+  }
  ],
  "reports": [
+  {
+   "id": "R2014-081",
+   "district": "San Manuel",
+   "year": 2014,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg"
+   ]
+  },
+  {
+   "id": "R2014-163",
+   "district": "Pinamalayan",
+   "year": 2014,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg",
+    "p008.jpg",
+    "p009.jpg",
+    "p010.jpg",
+    "p011.jpg",
+    "p012.jpg",
+    "p013.jpg",
+    "p014.jpg",
+    "p015.jpg",
+    "p016.jpg",
+    "p017.jpg",
+    "p018.jpg",
+    "p019.jpg",
+    "p020.jpg",
+    "p021.jpg",
+    "p022.jpg",
+    "p023.jpg",
+    "p024.jpg",
+    "p025.jpg",
+    "p026.jpg",
+    "p027.jpg",
+    "p028.jpg",
+    "p029.jpg",
+    "p030.jpg",
+    "p031.jpg",
+    "p032.jpg",
+    "p033.jpg"
+   ]
+  },
+  {
+   "id": "R2014-173",
+   "district": "Ipil-Titay",
+   "year": 2014,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg",
+    "p008.jpg",
+    "p009.jpg"
+   ]
+  },
   {
    "id": "R2014-190",
    "district": "Legazpi",
@@ -147,6 +225,157 @@
    ]
   },
   {
+   "id": "R2014-239",
+   "district": "Bogo",
+   "year": 2014,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg",
+    "p008.jpg",
+    "p009.jpg",
+    "p010.jpg",
+    "p011.jpg",
+    "p012.jpg",
+    "p013.jpg",
+    "p014.jpg",
+    "p015.jpg",
+    "p016.jpg",
+    "p017.jpg",
+    "p018.jpg",
+    "p019.jpg",
+    "p020.jpg",
+    "p021.jpg",
+    "p022.jpg",
+    "p023.jpg",
+    "p024.jpg",
+    "p025.jpg"
+   ]
+  },
+  {
+   "id": "R2014-276",
+   "district": "Catbalogan",
+   "year": 2014,
+   "imgs": [
+    "p038.jpg",
+    "p039.jpg",
+    "p040.jpg",
+    "p041.jpg"
+   ]
+  },
+  {
+   "id": "R2014-289",
+   "district": "Kolambugan",
+   "year": 2014,
+   "imgs": [
+    "p043.jpg",
+    "p044.jpg",
+    "p045.jpg",
+    "p046.jpg",
+    "p047.jpg"
+   ]
+  },
+  {
+   "id": "R2015-007",
+   "district": "Bongao",
+   "year": 2015,
+   "imgs": [
+    "p033.jpg",
+    "p034.jpg",
+    "p035.jpg",
+    "p036.jpg",
+    "p037.jpg"
+   ]
+  },
+  {
+   "id": "R2015-010",
+   "district": "Lagangilang",
+   "year": 2015,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg",
+    "p008.jpg"
+   ]
+  },
+  {
+   "id": "R2015-064",
+   "district": "Bani",
+   "year": 2015,
+   "imgs": [
+    "p040.jpg",
+    "p041.jpg",
+    "p042.jpg",
+    "p043.jpg",
+    "p044.jpg"
+   ]
+  },
+  {
+   "id": "R2015-086",
+   "district": "Urdaneta",
+   "year": 2015,
+   "imgs": [
+    "p067.jpg",
+    "p068.jpg",
+    "p069.jpg",
+    "p070.jpg",
+    "p071.jpg",
+    "p072.jpg",
+    "p073.jpg",
+    "p074.jpg",
+    "p075.jpg",
+    "p076.jpg"
+   ]
+  },
+  {
+   "id": "R2015-096",
+   "district": "Lasam",
+   "year": 2015,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg"
+   ]
+  },
+  {
+   "id": "R2015-111",
+   "district": "Luna",
+   "year": 2015,
+   "imgs": [
+    "p024.jpg"
+   ]
+  },
+  {
+   "id": "R2015-182",
+   "district": "Palauig",
+   "year": 2015,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg",
+    "p008.jpg",
+    "p009.jpg",
+    "p010.jpg",
+    "p011.jpg",
+    "p012.jpg"
+   ]
+  },
+  {
    "id": "R2015-191",
    "district": "Batangas",
    "year": 2015,
@@ -189,7 +418,7 @@
   },
   {
    "id": "R2015-197",
-   "district": "Dasmari\u00f1as",
+   "district": "Dasmariñas",
    "year": 2015,
    "imgs": [
     "p001.jpg",
@@ -203,6 +432,18 @@
     "p009.jpg",
     "p010.jpg",
     "p011.jpg"
+   ]
+  },
+  {
+   "id": "R2015-224",
+   "district": "Isabela",
+   "year": 2015,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg"
    ]
   },
   {
@@ -240,476 +481,6 @@
     "p006.jpg",
     "p007.jpg",
     "p008.jpg"
-   ]
-  },
-  {
-   "id": "R2016-214",
-   "district": "Libmanan",
-   "year": 2016,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg",
-    "p007.jpg",
-    "p008.jpg",
-    "p009.jpg",
-    "p010.jpg",
-    "p011.jpg",
-    "p012.jpg",
-    "p013.jpg",
-    "p014.jpg",
-    "p015.jpg",
-    "p016.jpg",
-    "p017.jpg",
-    "p018.jpg",
-    "p019.jpg",
-    "p020.jpg",
-    "p021.jpg"
-   ]
-  },
-  {
-   "id": "R2016-231",
-   "district": "Casiguran",
-   "year": 2016,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg",
-    "p007.jpg",
-    "p008.jpg"
-   ]
-  },
-  {
-   "id": "R2016-234",
-   "district": "Irosin",
-   "year": 2016,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg"
-   ]
-  },
-  {
-   "id": "R2017-190",
-   "district": "Guinayangan",
-   "year": 2017,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg",
-    "p007.jpg",
-    "p008.jpg"
-   ]
-  },
-  {
-   "id": "R2017-218",
-   "district": "Daraga",
-   "year": 2017,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg",
-    "p007.jpg",
-    "p008.jpg",
-    "p009.jpg",
-    "p010.jpg",
-    "p011.jpg",
-    "p012.jpg",
-    "p013.jpg",
-    "p014.jpg",
-    "p015.jpg",
-    "p016.jpg",
-    "p017.jpg",
-    "p018.jpg",
-    "p019.jpg",
-    "p020.jpg",
-    "p021.jpg",
-    "p022.jpg",
-    "p023.jpg"
-   ]
-  },
-  {
-   "id": "R2017-228",
-   "district": "Bombon",
-   "year": 2017,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg",
-    "p007.jpg",
-    "p008.jpg",
-    "p009.jpg",
-    "p010.jpg",
-    "p011.jpg",
-    "p012.jpg",
-    "p013.jpg"
-   ]
-  },
-  {
-   "id": "R2017-230",
-   "district": "Calabanga",
-   "year": 2017,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg",
-    "p007.jpg",
-    "p008.jpg",
-    "p009.jpg",
-    "p010.jpg",
-    "p011.jpg",
-    "p012.jpg",
-    "p013.jpg",
-    "p014.jpg",
-    "p015.jpg",
-    "p016.jpg",
-    "p017.jpg",
-    "p018.jpg",
-    "p019.jpg",
-    "p020.jpg",
-    "p021.jpg",
-    "p022.jpg"
-   ]
-  },
-  {
-   "id": "R2017-243",
-   "district": "San Andres",
-   "year": 2017,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg"
-   ]
-  },
-  {
-   "id": "R2018-161",
-   "district": "Pagsanjan",
-   "year": 2018,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg",
-    "p007.jpg",
-    "p008.jpg",
-    "p009.jpg",
-    "p010.jpg",
-    "p011.jpg",
-    "p012.jpg"
-   ]
-  },
-  {
-   "id": "R2018-168",
-   "district": "Candelaria",
-   "year": 2018,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg",
-    "p007.jpg",
-    "p008.jpg",
-    "p009.jpg",
-    "p010.jpg",
-    "p011.jpg",
-    "p012.jpg",
-    "p013.jpg",
-    "p014.jpg",
-    "p015.jpg",
-    "p016.jpg",
-    "p017.jpg",
-    "p018.jpg",
-    "p019.jpg",
-    "p020.jpg",
-    "p021.jpg",
-    "p022.jpg"
-   ]
-  },
-  {
-   "id": "R2019-196",
-   "district": "Dasmari\u00f1as",
-   "year": 2019,
-   "imgs": [
-    "p100.jpg",
-    "p101.jpg",
-    "p102.jpg",
-    "p103.jpg",
-    "p104.jpg",
-    "p105.jpg",
-    "p106.jpg",
-    "p107.jpg",
-    "p108.jpg",
-    "p109.jpg",
-    "p110.jpg",
-    "p111.jpg",
-    "p112.jpg",
-    "p113.jpg",
-    "p114.jpg",
-    "p115.jpg",
-    "p116.jpg",
-    "p117.jpg",
-    "p118.jpg",
-    "p119.jpg",
-    "p120.jpg",
-    "p121.jpg",
-    "p122.jpg",
-    "p123.jpg",
-    "p124.jpg",
-    "p125.jpg",
-    "p126.jpg"
-   ]
-  },
-  {
-   "id": "R2020-164",
-   "district": "Teresa",
-   "year": 2020,
-   "imgs": [
-    "p052.jpg",
-    "p053.jpg",
-    "p054.jpg",
-    "p055.jpg",
-    "p056.jpg",
-    "p057.jpg",
-    "p058.jpg",
-    "p059.jpg",
-    "p060.jpg",
-    "p061.jpg",
-    "p062.jpg",
-    "p063.jpg",
-    "p064.jpg",
-    "p065.jpg",
-    "p066.jpg",
-    "p067.jpg",
-    "p068.jpg",
-    "p069.jpg",
-    "p070.jpg",
-    "p071.jpg",
-    "p072.jpg",
-    "p073.jpg",
-    "p074.jpg",
-    "p075.jpg",
-    "p076.jpg",
-    "p077.jpg",
-    "p078.jpg",
-    "p079.jpg",
-    "p080.jpg",
-    "p081.jpg",
-    "p082.jpg",
-    "p083.jpg",
-    "p084.jpg",
-    "p085.jpg"
-   ]
-  },
-  {
-   "id": "R2021-192",
-   "district": "Lemery",
-   "year": 2021,
-   "imgs": [
-    "p089.jpg",
-    "p090.jpg",
-    "p091.jpg",
-    "p092.jpg",
-    "p093.jpg",
-    "p094.jpg",
-    "p095.jpg",
-    "p096.jpg",
-    "p097.jpg",
-    "p098.jpg",
-    "p099.jpg",
-    "p100.jpg",
-    "p101.jpg",
-    "p102.jpg",
-    "p103.jpg",
-    "p104.jpg",
-    "p105.jpg"
-   ]
-  },
-  {
-   "id": "R2022-015",
-   "district": "La Trinidad",
-   "year": 2022,
-   "imgs": [
-    "p046.jpg",
-    "p047.jpg",
-    "p048.jpg",
-    "p049.jpg",
-    "p050.jpg",
-    "p051.jpg"
-   ]
-  },
-  {
-   "id": "R2023-199",
-   "district": "Carmona",
-   "year": 2023,
-   "imgs": [
-    "p061.jpg",
-    "p062.jpg",
-    "p063.jpg",
-    "p064.jpg",
-    "p065.jpg",
-    "p066.jpg",
-    "p067.jpg",
-    "p068.jpg",
-    "p069.jpg",
-    "p070.jpg",
-    "p071.jpg",
-    "p072.jpg",
-    "p073.jpg",
-    "p074.jpg",
-    "p075.jpg",
-    "p076.jpg"
-   ]
-  },
-  {
-   "id": "R2024-208",
-   "district": "Naujan",
-   "year": 2024,
-   "imgs": [
-    "p053.jpg",
-    "p054.jpg",
-    "p055.jpg",
-    "p056.jpg",
-    "p057.jpg",
-    "p058.jpg",
-    "p059.jpg",
-    "p060.jpg",
-    "p061.jpg",
-    "p062.jpg",
-    "p063.jpg",
-    "p064.jpg",
-    "p065.jpg",
-    "p066.jpg",
-    "p067.jpg",
-    "p068.jpg",
-    "p069.jpg"
-   ]
-  },
-  {
-   "id": "R2024-210",
-   "district": "Pola",
-   "year": 2024,
-   "imgs": [
-    "p047.jpg",
-    "p048.jpg",
-    "p049.jpg",
-    "p050.jpg",
-    "p051.jpg",
-    "p052.jpg",
-    "p053.jpg",
-    "p054.jpg",
-    "p055.jpg",
-    "p056.jpg",
-    "p057.jpg",
-    "p058.jpg",
-    "p059.jpg",
-    "p060.jpg",
-    "p061.jpg",
-    "p062.jpg",
-    "p063.jpg",
-    "p064.jpg",
-    "p065.jpg",
-    "p066.jpg",
-    "p067.jpg",
-    "p068.jpg",
-    "p069.jpg",
-    "p070.jpg",
-    "p071.jpg",
-    "p072.jpg",
-    "p073.jpg",
-    "p074.jpg"
-   ]
-  },
-  {
-   "id": "R2024-211",
-   "district": "Roxas",
-   "year": 2024,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg",
-    "p007.jpg",
-    "p008.jpg",
-    "p009.jpg",
-    "p010.jpg",
-    "p011.jpg",
-    "p012.jpg",
-    "p013.jpg",
-    "p014.jpg",
-    "p015.jpg",
-    "p016.jpg",
-    "p017.jpg",
-    "p018.jpg",
-    "p019.jpg"
-   ]
-  },
-  {
-   "id": "R2014-276",
-   "district": "Catbalogan",
-   "year": 2014,
-   "imgs": [
-    "p038.jpg",
-    "p039.jpg",
-    "p040.jpg",
-    "p041.jpg"
-   ]
-  },
-  {
-   "id": "R2015-007",
-   "district": "Bongao",
-   "year": 2015,
-   "imgs": [
-    "p033.jpg",
-    "p034.jpg",
-    "p035.jpg",
-    "p036.jpg",
-    "p037.jpg"
-   ]
-  },
-  {
-   "id": "R2015-086",
-   "district": "Urdaneta",
-   "year": 2015,
-   "imgs": [
-    "p067.jpg",
-    "p068.jpg",
-    "p069.jpg",
-    "p070.jpg",
-    "p071.jpg",
-    "p072.jpg",
-    "p073.jpg",
-    "p074.jpg",
-    "p075.jpg",
-    "p076.jpg"
    ]
   },
   {
@@ -756,849 +527,6 @@
     "p063.jpg",
     "p064.jpg",
     "p065.jpg"
-   ]
-  },
-  {
-   "id": "R2016-028",
-   "district": "Bayawan",
-   "year": 2016,
-   "imgs": [
-    "p043.jpg",
-    "p044.jpg",
-    "p045.jpg",
-    "p046.jpg",
-    "p047.jpg",
-    "p048.jpg",
-    "p049.jpg",
-    "p050.jpg",
-    "p051.jpg",
-    "p052.jpg",
-    "p053.jpg",
-    "p054.jpg",
-    "p055.jpg",
-    "p056.jpg"
-   ]
-  },
-  {
-   "id": "R2016-063",
-   "district": "Mangaldan",
-   "year": 2016,
-   "imgs": [
-    "p039.jpg",
-    "p040.jpg",
-    "p041.jpg",
-    "p042.jpg",
-    "p043.jpg",
-    "p044.jpg",
-    "p045.jpg",
-    "p046.jpg"
-   ]
-  },
-  {
-   "id": "R2017-041",
-   "district": "Balungao",
-   "year": 2017,
-   "imgs": [
-    "p046.jpg",
-    "p047.jpg",
-    "p048.jpg",
-    "p049.jpg",
-    "p050.jpg",
-    "p051.jpg",
-    "p052.jpg",
-    "p053.jpg",
-    "p054.jpg",
-    "p055.jpg"
-   ]
-  },
-  {
-   "id": "R2017-060",
-   "district": "San Quintin",
-   "year": 2017,
-   "imgs": [
-    "p050.jpg",
-    "p051.jpg",
-    "p052.jpg",
-    "p053.jpg",
-    "p054.jpg",
-    "p055.jpg",
-    "p056.jpg",
-    "p057.jpg",
-    "p058.jpg",
-    "p059.jpg"
-   ]
-  },
-  {
-   "id": "R2017-186",
-   "district": "Laguna",
-   "year": 2017,
-   "imgs": [
-    "p081.jpg",
-    "p082.jpg",
-    "p083.jpg",
-    "p084.jpg",
-    "p085.jpg",
-    "p086.jpg",
-    "p087.jpg",
-    "p088.jpg",
-    "p089.jpg",
-    "p090.jpg",
-    "p091.jpg",
-    "p092.jpg",
-    "p093.jpg",
-    "p094.jpg",
-    "p095.jpg",
-    "p096.jpg",
-    "p097.jpg",
-    "p098.jpg"
-   ]
-  },
-  {
-   "id": "R2017-272",
-   "district": "Alimodian",
-   "year": 2017,
-   "imgs": [
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg",
-    "p007.jpg",
-    "p008.jpg",
-    "p009.jpg",
-    "p010.jpg",
-    "p011.jpg",
-    "p012.jpg",
-    "p013.jpg",
-    "p014.jpg",
-    "p015.jpg",
-    "p016.jpg",
-    "p017.jpg",
-    "p018.jpg",
-    "p019.jpg",
-    "p020.jpg",
-    "p021.jpg",
-    "p022.jpg",
-    "p023.jpg",
-    "p024.jpg",
-    "p025.jpg",
-    "p026.jpg",
-    "p027.jpg",
-    "p028.jpg",
-    "p029.jpg",
-    "p030.jpg",
-    "p031.jpg",
-    "p032.jpg",
-    "p033.jpg"
-   ]
-  },
-  {
-   "id": "R2018-005",
-   "district": "Jolo Mainland",
-   "year": 2018,
-   "imgs": [
-    "p031.jpg",
-    "p032.jpg",
-    "p033.jpg",
-    "p034.jpg"
-   ]
-  },
-  {
-   "id": "R2018-045",
-   "district": "Balaoan",
-   "year": 2018,
-   "imgs": [
-    "p042.jpg",
-    "p043.jpg",
-    "p044.jpg",
-    "p045.jpg",
-    "p046.jpg",
-    "p047.jpg",
-    "p048.jpg"
-   ]
-  },
-  {
-   "id": "R2018-073",
-   "district": "Sto Tomas",
-   "year": 2018,
-   "imgs": [
-    "p039.jpg",
-    "p040.jpg",
-    "p041.jpg",
-    "p042.jpg",
-    "p043.jpg",
-    "p044.jpg"
-   ]
-  },
-  {
-   "id": "R2018-281",
-   "district": "Borongan",
-   "year": 2018,
-   "imgs": [
-    "p070.jpg",
-    "p071.jpg",
-    "p072.jpg",
-    "p073.jpg",
-    "p074.jpg",
-    "p075.jpg",
-    "p076.jpg",
-    "p077.jpg",
-    "p078.jpg",
-    "p079.jpg",
-    "p080.jpg",
-    "p081.jpg",
-    "p082.jpg",
-    "p083.jpg",
-    "p084.jpg",
-    "p085.jpg",
-    "p086.jpg"
-   ]
-  },
-  {
-   "id": "R2019-030",
-   "district": "Sinait",
-   "year": 2019,
-   "imgs": [
-    "p038.jpg",
-    "p039.jpg",
-    "p040.jpg",
-    "p041.jpg",
-    "p042.jpg",
-    "p043.jpg",
-    "p044.jpg",
-    "p045.jpg",
-    "p046.jpg",
-    "p047.jpg",
-    "p048.jpg",
-    "p049.jpg"
-   ]
-  },
-  {
-   "id": "R2019-055",
-   "district": "Rosales",
-   "year": 2019,
-   "imgs": [
-    "p093.jpg",
-    "p094.jpg",
-    "p095.jpg",
-    "p096.jpg",
-    "p097.jpg",
-    "p098.jpg",
-    "p099.jpg",
-    "p100.jpg"
-   ]
-  },
-  {
-   "id": "R2019-060",
-   "district": "Santa Maria",
-   "year": 2019,
-   "imgs": [
-    "p091.jpg",
-    "p092.jpg",
-    "p093.jpg",
-    "p094.jpg"
-   ]
-  },
-  {
-   "id": "R2020-034",
-   "district": "Metro San Fernando",
-   "year": 2020,
-   "imgs": [
-    "p048.jpg",
-    "p049.jpg",
-    "p050.jpg",
-    "p051.jpg",
-    "p052.jpg",
-    "p053.jpg",
-    "p054.jpg",
-    "p055.jpg",
-    "p056.jpg",
-    "p057.jpg",
-    "p058.jpg",
-    "p059.jpg",
-    "p060.jpg",
-    "p061.jpg",
-    "p062.jpg"
-   ]
-  },
-  {
-   "id": "R2020-056",
-   "district": "San Carlos",
-   "year": 2020,
-   "imgs": [
-    "p050.jpg",
-    "p051.jpg",
-    "p052.jpg",
-    "p053.jpg",
-    "p054.jpg",
-    "p055.jpg",
-    "p056.jpg",
-    "p057.jpg",
-    "p058.jpg",
-    "p059.jpg",
-    "p060.jpg",
-    "p061.jpg",
-    "p062.jpg",
-    "p063.jpg",
-    "p064.jpg"
-   ]
-  },
-  {
-   "id": "R2020-336",
-   "district": "Antipas",
-   "year": 2020,
-   "imgs": [
-    "p066.jpg",
-    "p067.jpg",
-    "p068.jpg",
-    "p069.jpg",
-    "p070.jpg",
-    "p071.jpg",
-    "p072.jpg",
-    "p073.jpg",
-    "p074.jpg",
-    "p075.jpg",
-    "p076.jpg",
-    "p077.jpg",
-    "p078.jpg"
-   ]
-  },
-  {
-   "id": "R2020-347",
-   "district": "General Santos",
-   "year": 2020,
-   "imgs": [
-    "p067.jpg",
-    "p068.jpg",
-    "p069.jpg",
-    "p070.jpg",
-    "p071.jpg",
-    "p072.jpg",
-    "p073.jpg",
-    "p074.jpg"
-   ]
-  },
-  {
-   "id": "R2021-031",
-   "district": "Sinait",
-   "year": 2021,
-   "imgs": [
-    "p046.jpg",
-    "p047.jpg",
-    "p048.jpg",
-    "p049.jpg",
-    "p050.jpg",
-    "p051.jpg",
-    "p052.jpg"
-   ]
-  },
-  {
-   "id": "R2021-048",
-   "district": "Dagupan",
-   "year": 2021,
-   "imgs": [
-    "p057.jpg",
-    "p058.jpg",
-    "p059.jpg",
-    "p060.jpg",
-    "p061.jpg",
-    "p062.jpg",
-    "p063.jpg",
-    "p064.jpg",
-    "p065.jpg",
-    "p066.jpg",
-    "p067.jpg",
-    "p068.jpg",
-    "p069.jpg",
-    "p070.jpg",
-    "p071.jpg",
-    "p072.jpg",
-    "p073.jpg",
-    "p074.jpg",
-    "p075.jpg",
-    "p076.jpg"
-   ]
-  },
-  {
-   "id": "R2022-058",
-   "district": "San Manuel",
-   "year": 2022,
-   "imgs": [
-    "p045.jpg",
-    "p046.jpg",
-    "p047.jpg",
-    "p048.jpg",
-    "p049.jpg",
-    "p050.jpg",
-    "p051.jpg",
-    "p052.jpg"
-   ]
-  },
-  {
-   "id": "R2022-164",
-   "district": "Porac",
-   "year": 2022,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg",
-    "p007.jpg",
-    "p008.jpg",
-    "p009.jpg",
-    "p010.jpg",
-    "p011.jpg",
-    "p012.jpg",
-    "p013.jpg",
-    "p014.jpg"
-   ]
-  },
-  {
-   "id": "R2022-182",
-   "district": "Masinloc",
-   "year": 2022,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg",
-    "p007.jpg",
-    "p008.jpg"
-   ]
-  },
-  {
-   "id": "R2023-193",
-   "district": "San Juan",
-   "year": 2023,
-   "imgs": [
-    "p085.jpg",
-    "p086.jpg",
-    "p087.jpg",
-    "p088.jpg",
-    "p089.jpg",
-    "p090.jpg",
-    "p091.jpg",
-    "p092.jpg",
-    "p093.jpg",
-    "p094.jpg",
-    "p095.jpg",
-    "p096.jpg",
-    "p097.jpg",
-    "p098.jpg",
-    "p099.jpg",
-    "p100.jpg",
-    "p101.jpg",
-    "p102.jpg",
-    "p103.jpg",
-    "p104.jpg",
-    "p105.jpg",
-    "p106.jpg",
-    "p107.jpg",
-    "p108.jpg",
-    "p109.jpg",
-    "p110.jpg"
-   ]
-  },
-  {
-   "id": "R2023-198",
-   "district": "Amadeo",
-   "year": 2023,
-   "imgs": [
-    "p073.jpg",
-    "p074.jpg",
-    "p075.jpg",
-    "p076.jpg",
-    "p077.jpg",
-    "p078.jpg",
-    "p079.jpg",
-    "p080.jpg",
-    "p081.jpg",
-    "p082.jpg",
-    "p083.jpg",
-    "p084.jpg",
-    "p085.jpg",
-    "p086.jpg",
-    "p087.jpg",
-    "p088.jpg",
-    "p089.jpg",
-    "p090.jpg",
-    "p091.jpg",
-    "p092.jpg",
-    "p093.jpg",
-    "p094.jpg",
-    "p095.jpg",
-    "p096.jpg",
-    "p097.jpg",
-    "p098.jpg",
-    "p099.jpg",
-    "p100.jpg",
-    "p101.jpg",
-    "p102.jpg",
-    "p103.jpg",
-    "p104.jpg",
-    "p105.jpg",
-    "p106.jpg",
-    "p107.jpg",
-    "p108.jpg",
-    "p109.jpg",
-    "p110.jpg",
-    "p111.jpg",
-    "p112.jpg"
-   ]
-  },
-  {
-   "id": "R2023-316",
-   "district": "Lemery",
-   "year": 2023,
-   "imgs": [
-    "p013.jpg",
-    "p014.jpg"
-   ]
-  },
-  {
-   "id": "R2024-214",
-   "district": "Roxas",
-   "year": 2024,
-   "imgs": [
-    "p044.jpg",
-    "p045.jpg",
-    "p046.jpg",
-    "p047.jpg",
-    "p048.jpg",
-    "p049.jpg",
-    "p050.jpg"
-   ]
-  },
-  {
-   "id": "R2024-269",
-   "district": "Casiguran",
-   "year": 2024,
-   "imgs": [
-    "p059.jpg",
-    "p060.jpg",
-    "p061.jpg",
-    "p062.jpg",
-    "p063.jpg",
-    "p064.jpg",
-    "p065.jpg",
-    "p066.jpg",
-    "p067.jpg",
-    "p068.jpg",
-    "p069.jpg",
-    "p070.jpg",
-    "p071.jpg",
-    "p072.jpg",
-    "p073.jpg",
-    "p074.jpg",
-    "p075.jpg",
-    "p076.jpg",
-    "p077.jpg",
-    "p078.jpg",
-    "p079.jpg",
-    "p080.jpg",
-    "p081.jpg",
-    "p082.jpg",
-    "p083.jpg",
-    "p084.jpg",
-    "p085.jpg",
-    "p086.jpg",
-    "p087.jpg",
-    "p088.jpg",
-    "p089.jpg",
-    "p090.jpg",
-    "p091.jpg",
-    "p092.jpg",
-    "p093.jpg"
-   ]
-  },
-  {
-   "id": "R2024-377",
-   "district": "Asuncion",
-   "year": 2024,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg",
-    "p007.jpg",
-    "p008.jpg",
-    "p009.jpg",
-    "p010.jpg",
-    "p011.jpg",
-    "p012.jpg",
-    "p013.jpg",
-    "p014.jpg",
-    "p015.jpg",
-    "p016.jpg",
-    "p017.jpg",
-    "p018.jpg",
-    "p019.jpg",
-    "p020.jpg",
-    "p021.jpg",
-    "p022.jpg"
-   ]
-  },
-  {
-   "id": "R2024-390",
-   "district": "Aleosan",
-   "year": 2024,
-   "imgs": [
-    "p067.jpg",
-    "p068.jpg",
-    "p069.jpg",
-    "p070.jpg",
-    "p071.jpg",
-    "p072.jpg",
-    "p073.jpg",
-    "p074.jpg",
-    "p075.jpg",
-    "p076.jpg",
-    "p077.jpg",
-    "p078.jpg",
-    "p079.jpg",
-    "p080.jpg",
-    "p081.jpg",
-    "p082.jpg",
-    "p083.jpg",
-    "p084.jpg",
-    "p085.jpg",
-    "p086.jpg",
-    "p087.jpg",
-    "p088.jpg"
-   ]
-  },
-  {
-   "id": "R2024-429",
-   "district": "Barobo",
-   "year": 2024,
-   "imgs": [
-    "p059.jpg",
-    "p060.jpg",
-    "p061.jpg",
-    "p062.jpg",
-    "p063.jpg",
-    "p064.jpg",
-    "p065.jpg",
-    "p066.jpg"
-   ]
-  },
-  {
-   "id": "R2024-432",
-   "district": "Carmen",
-   "year": 2024,
-   "imgs": [
-    "p052.jpg",
-    "p053.jpg",
-    "p054.jpg",
-    "p055.jpg",
-    "p056.jpg",
-    "p057.jpg",
-    "p058.jpg",
-    "p059.jpg",
-    "p060.jpg",
-    "p061.jpg",
-    "p062.jpg",
-    "p063.jpg",
-    "p064.jpg",
-    "p065.jpg"
-   ]
-  },
-  {
-   "id": "R2014-081",
-   "district": "San Manuel",
-   "year": 2014,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg",
-    "p007.jpg"
-   ]
-  },
-  {
-   "id": "R2014-163",
-   "district": "Pinamalayan",
-   "year": 2014,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg",
-    "p007.jpg",
-    "p008.jpg",
-    "p009.jpg",
-    "p010.jpg",
-    "p011.jpg",
-    "p012.jpg",
-    "p013.jpg",
-    "p014.jpg",
-    "p015.jpg",
-    "p016.jpg",
-    "p017.jpg",
-    "p018.jpg",
-    "p019.jpg",
-    "p020.jpg",
-    "p021.jpg",
-    "p022.jpg",
-    "p023.jpg",
-    "p024.jpg",
-    "p025.jpg",
-    "p026.jpg",
-    "p027.jpg",
-    "p028.jpg",
-    "p029.jpg",
-    "p030.jpg",
-    "p031.jpg",
-    "p032.jpg",
-    "p033.jpg"
-   ]
-  },
-  {
-   "id": "R2014-173",
-   "district": "Ipil-Titay",
-   "year": 2014,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg",
-    "p007.jpg",
-    "p008.jpg",
-    "p009.jpg"
-   ]
-  },
-  {
-   "id": "R2014-239",
-   "district": "Bogo",
-   "year": 2014,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg",
-    "p007.jpg",
-    "p008.jpg",
-    "p009.jpg",
-    "p010.jpg",
-    "p011.jpg",
-    "p012.jpg",
-    "p013.jpg",
-    "p014.jpg",
-    "p015.jpg",
-    "p016.jpg",
-    "p017.jpg",
-    "p018.jpg",
-    "p019.jpg",
-    "p020.jpg",
-    "p021.jpg",
-    "p022.jpg",
-    "p023.jpg",
-    "p024.jpg",
-    "p025.jpg"
-   ]
-  },
-  {
-   "id": "R2014-289",
-   "district": "Kolambugan",
-   "year": 2014,
-   "imgs": [
-    "p043.jpg",
-    "p044.jpg",
-    "p045.jpg",
-    "p046.jpg",
-    "p047.jpg"
-   ]
-  },
-  {
-   "id": "R2015-010",
-   "district": "Lagangilang",
-   "year": 2015,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg",
-    "p007.jpg",
-    "p008.jpg"
-   ]
-  },
-  {
-   "id": "R2015-064",
-   "district": "Bani",
-   "year": 2015,
-   "imgs": [
-    "p040.jpg",
-    "p041.jpg",
-    "p042.jpg",
-    "p043.jpg",
-    "p044.jpg"
-   ]
-  },
-  {
-   "id": "R2015-096",
-   "district": "Lasam",
-   "year": 2015,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg"
-   ]
-  },
-  {
-   "id": "R2015-111",
-   "district": "Luna",
-   "year": 2015,
-   "imgs": [
-    "p024.jpg"
-   ]
-  },
-  {
-   "id": "R2015-182",
-   "district": "Palauig",
-   "year": 2015,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg",
-    "p006.jpg",
-    "p007.jpg",
-    "p008.jpg",
-    "p009.jpg",
-    "p010.jpg",
-    "p011.jpg",
-    "p012.jpg"
-   ]
-  },
-  {
-   "id": "R2015-224",
-   "district": "Isabela",
-   "year": 2015,
-   "imgs": [
-    "p001.jpg",
-    "p002.jpg",
-    "p003.jpg",
-    "p004.jpg",
-    "p005.jpg"
    ]
   },
   {
@@ -1728,6 +656,42 @@
     "p013.jpg",
     "p014.jpg",
     "p015.jpg"
+   ]
+  },
+  {
+   "id": "R2016-028",
+   "district": "Bayawan",
+   "year": 2016,
+   "imgs": [
+    "p043.jpg",
+    "p044.jpg",
+    "p045.jpg",
+    "p046.jpg",
+    "p047.jpg",
+    "p048.jpg",
+    "p049.jpg",
+    "p050.jpg",
+    "p051.jpg",
+    "p052.jpg",
+    "p053.jpg",
+    "p054.jpg",
+    "p055.jpg",
+    "p056.jpg"
+   ]
+  },
+  {
+   "id": "R2016-063",
+   "district": "Mangaldan",
+   "year": 2016,
+   "imgs": [
+    "p039.jpg",
+    "p040.jpg",
+    "p041.jpg",
+    "p042.jpg",
+    "p043.jpg",
+    "p044.jpg",
+    "p045.jpg",
+    "p046.jpg"
    ]
   },
   {
@@ -1874,6 +838,62 @@
     "p023.jpg",
     "p024.jpg",
     "p025.jpg"
+   ]
+  },
+  {
+   "id": "R2016-214",
+   "district": "Libmanan",
+   "year": 2016,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg",
+    "p008.jpg",
+    "p009.jpg",
+    "p010.jpg",
+    "p011.jpg",
+    "p012.jpg",
+    "p013.jpg",
+    "p014.jpg",
+    "p015.jpg",
+    "p016.jpg",
+    "p017.jpg",
+    "p018.jpg",
+    "p019.jpg",
+    "p020.jpg",
+    "p021.jpg"
+   ]
+  },
+  {
+   "id": "R2016-231",
+   "district": "Casiguran",
+   "year": 2016,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg",
+    "p008.jpg"
+   ]
+  },
+  {
+   "id": "R2016-234",
+   "district": "Irosin",
+   "year": 2016,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg"
    ]
   },
   {
@@ -2072,6 +1092,23 @@
    ]
   },
   {
+   "id": "R2017-041",
+   "district": "Balungao",
+   "year": 2017,
+   "imgs": [
+    "p046.jpg",
+    "p047.jpg",
+    "p048.jpg",
+    "p049.jpg",
+    "p050.jpg",
+    "p051.jpg",
+    "p052.jpg",
+    "p053.jpg",
+    "p054.jpg",
+    "p055.jpg"
+   ]
+  },
+  {
    "id": "R2017-051",
    "district": "Manaoag",
    "year": 2017,
@@ -2095,6 +1132,63 @@
    ]
   },
   {
+   "id": "R2017-060",
+   "district": "San Quintin",
+   "year": 2017,
+   "imgs": [
+    "p050.jpg",
+    "p051.jpg",
+    "p052.jpg",
+    "p053.jpg",
+    "p054.jpg",
+    "p055.jpg",
+    "p056.jpg",
+    "p057.jpg",
+    "p058.jpg",
+    "p059.jpg"
+   ]
+  },
+  {
+   "id": "R2017-186",
+   "district": "Laguna",
+   "year": 2017,
+   "imgs": [
+    "p081.jpg",
+    "p082.jpg",
+    "p083.jpg",
+    "p084.jpg",
+    "p085.jpg",
+    "p086.jpg",
+    "p087.jpg",
+    "p088.jpg",
+    "p089.jpg",
+    "p090.jpg",
+    "p091.jpg",
+    "p092.jpg",
+    "p093.jpg",
+    "p094.jpg",
+    "p095.jpg",
+    "p096.jpg",
+    "p097.jpg",
+    "p098.jpg"
+   ]
+  },
+  {
+   "id": "R2017-190",
+   "district": "Guinayangan",
+   "year": 2017,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg",
+    "p008.jpg"
+   ]
+  },
+  {
    "id": "R2017-214",
    "district": "Tukuran",
    "year": 2017,
@@ -2108,6 +1202,135 @@
     "p007.jpg",
     "p008.jpg",
     "p009.jpg"
+   ]
+  },
+  {
+   "id": "R2017-218",
+   "district": "Daraga",
+   "year": 2017,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg",
+    "p008.jpg",
+    "p009.jpg",
+    "p010.jpg",
+    "p011.jpg",
+    "p012.jpg",
+    "p013.jpg",
+    "p014.jpg",
+    "p015.jpg",
+    "p016.jpg",
+    "p017.jpg",
+    "p018.jpg",
+    "p019.jpg",
+    "p020.jpg",
+    "p021.jpg",
+    "p022.jpg",
+    "p023.jpg"
+   ]
+  },
+  {
+   "id": "R2017-228",
+   "district": "Bombon",
+   "year": 2017,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg",
+    "p008.jpg",
+    "p009.jpg",
+    "p010.jpg",
+    "p011.jpg",
+    "p012.jpg",
+    "p013.jpg"
+   ]
+  },
+  {
+   "id": "R2017-230",
+   "district": "Calabanga",
+   "year": 2017,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg",
+    "p008.jpg",
+    "p009.jpg",
+    "p010.jpg",
+    "p011.jpg",
+    "p012.jpg",
+    "p013.jpg",
+    "p014.jpg",
+    "p015.jpg",
+    "p016.jpg",
+    "p017.jpg",
+    "p018.jpg",
+    "p019.jpg",
+    "p020.jpg",
+    "p021.jpg",
+    "p022.jpg"
+   ]
+  },
+  {
+   "id": "R2017-243",
+   "district": "San Andres",
+   "year": 2017,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg"
+   ]
+  },
+  {
+   "id": "R2017-272",
+   "district": "Alimodian",
+   "year": 2017,
+   "imgs": [
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg",
+    "p008.jpg",
+    "p009.jpg",
+    "p010.jpg",
+    "p011.jpg",
+    "p012.jpg",
+    "p013.jpg",
+    "p014.jpg",
+    "p015.jpg",
+    "p016.jpg",
+    "p017.jpg",
+    "p018.jpg",
+    "p019.jpg",
+    "p020.jpg",
+    "p021.jpg",
+    "p022.jpg",
+    "p023.jpg",
+    "p024.jpg",
+    "p025.jpg",
+    "p026.jpg",
+    "p027.jpg",
+    "p028.jpg",
+    "p029.jpg",
+    "p030.jpg",
+    "p031.jpg",
+    "p032.jpg",
+    "p033.jpg"
    ]
   },
   {
@@ -2144,6 +1367,17 @@
     "p027.jpg",
     "p028.jpg",
     "p029.jpg"
+   ]
+  },
+  {
+   "id": "R2018-005",
+   "district": "Jolo Mainland",
+   "year": 2018,
+   "imgs": [
+    "p031.jpg",
+    "p032.jpg",
+    "p033.jpg",
+    "p034.jpg"
    ]
   },
   {
@@ -2202,6 +1436,20 @@
    ]
   },
   {
+   "id": "R2018-045",
+   "district": "Balaoan",
+   "year": 2018,
+   "imgs": [
+    "p042.jpg",
+    "p043.jpg",
+    "p044.jpg",
+    "p045.jpg",
+    "p046.jpg",
+    "p047.jpg",
+    "p048.jpg"
+   ]
+  },
+  {
    "id": "R2018-050",
    "district": "Alcala",
    "year": 2018,
@@ -2223,6 +1471,67 @@
    ]
   },
   {
+   "id": "R2018-073",
+   "district": "Sto Tomas",
+   "year": 2018,
+   "imgs": [
+    "p039.jpg",
+    "p040.jpg",
+    "p041.jpg",
+    "p042.jpg",
+    "p043.jpg",
+    "p044.jpg"
+   ]
+  },
+  {
+   "id": "R2018-161",
+   "district": "Pagsanjan",
+   "year": 2018,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg",
+    "p008.jpg",
+    "p009.jpg",
+    "p010.jpg",
+    "p011.jpg",
+    "p012.jpg"
+   ]
+  },
+  {
+   "id": "R2018-168",
+   "district": "Candelaria",
+   "year": 2018,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg",
+    "p008.jpg",
+    "p009.jpg",
+    "p010.jpg",
+    "p011.jpg",
+    "p012.jpg",
+    "p013.jpg",
+    "p014.jpg",
+    "p015.jpg",
+    "p016.jpg",
+    "p017.jpg",
+    "p018.jpg",
+    "p019.jpg",
+    "p020.jpg",
+    "p021.jpg",
+    "p022.jpg"
+   ]
+  },
+  {
    "id": "R2018-265",
    "district": "Metro Iloilo",
    "year": 2018,
@@ -2237,6 +1546,30 @@
     "p008.jpg",
     "p009.jpg",
     "p010.jpg"
+   ]
+  },
+  {
+   "id": "R2018-281",
+   "district": "Borongan",
+   "year": 2018,
+   "imgs": [
+    "p070.jpg",
+    "p071.jpg",
+    "p072.jpg",
+    "p073.jpg",
+    "p074.jpg",
+    "p075.jpg",
+    "p076.jpg",
+    "p077.jpg",
+    "p078.jpg",
+    "p079.jpg",
+    "p080.jpg",
+    "p081.jpg",
+    "p082.jpg",
+    "p083.jpg",
+    "p084.jpg",
+    "p085.jpg",
+    "p086.jpg"
    ]
   },
   {
@@ -2319,6 +1652,51 @@
    ]
   },
   {
+   "id": "R2019-030",
+   "district": "Sinait",
+   "year": 2019,
+   "imgs": [
+    "p038.jpg",
+    "p039.jpg",
+    "p040.jpg",
+    "p041.jpg",
+    "p042.jpg",
+    "p043.jpg",
+    "p044.jpg",
+    "p045.jpg",
+    "p046.jpg",
+    "p047.jpg",
+    "p048.jpg",
+    "p049.jpg"
+   ]
+  },
+  {
+   "id": "R2019-055",
+   "district": "Rosales",
+   "year": 2019,
+   "imgs": [
+    "p093.jpg",
+    "p094.jpg",
+    "p095.jpg",
+    "p096.jpg",
+    "p097.jpg",
+    "p098.jpg",
+    "p099.jpg",
+    "p100.jpg"
+   ]
+  },
+  {
+   "id": "R2019-060",
+   "district": "Santa Maria",
+   "year": 2019,
+   "imgs": [
+    "p091.jpg",
+    "p092.jpg",
+    "p093.jpg",
+    "p094.jpg"
+   ]
+  },
+  {
    "id": "R2019-062",
    "district": "Umingan",
    "year": 2019,
@@ -2330,6 +1708,40 @@
     "p078.jpg",
     "p079.jpg",
     "p080.jpg"
+   ]
+  },
+  {
+   "id": "R2019-196",
+   "district": "Dasmariñas",
+   "year": 2019,
+   "imgs": [
+    "p100.jpg",
+    "p101.jpg",
+    "p102.jpg",
+    "p103.jpg",
+    "p104.jpg",
+    "p105.jpg",
+    "p106.jpg",
+    "p107.jpg",
+    "p108.jpg",
+    "p109.jpg",
+    "p110.jpg",
+    "p111.jpg",
+    "p112.jpg",
+    "p113.jpg",
+    "p114.jpg",
+    "p115.jpg",
+    "p116.jpg",
+    "p117.jpg",
+    "p118.jpg",
+    "p119.jpg",
+    "p120.jpg",
+    "p121.jpg",
+    "p122.jpg",
+    "p123.jpg",
+    "p124.jpg",
+    "p125.jpg",
+    "p126.jpg"
    ]
   },
   {
@@ -2424,6 +1836,105 @@
    ]
   },
   {
+   "id": "R2020-034",
+   "district": "Metro San Fernando",
+   "year": 2020,
+   "imgs": [
+    "p048.jpg",
+    "p049.jpg",
+    "p050.jpg",
+    "p051.jpg",
+    "p052.jpg",
+    "p053.jpg",
+    "p054.jpg",
+    "p055.jpg",
+    "p056.jpg",
+    "p057.jpg",
+    "p058.jpg",
+    "p059.jpg",
+    "p060.jpg",
+    "p061.jpg",
+    "p062.jpg"
+   ]
+  },
+  {
+   "id": "R2020-056",
+   "district": "San Carlos",
+   "year": 2020,
+   "imgs": [
+    "p050.jpg",
+    "p051.jpg",
+    "p052.jpg",
+    "p053.jpg",
+    "p054.jpg",
+    "p055.jpg",
+    "p056.jpg",
+    "p057.jpg",
+    "p058.jpg",
+    "p059.jpg",
+    "p060.jpg",
+    "p061.jpg",
+    "p062.jpg",
+    "p063.jpg",
+    "p064.jpg"
+   ]
+  },
+  {
+   "id": "R2020-074",
+   "district": "Lasam",
+   "year": 2020,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg"
+   ]
+  },
+  {
+   "id": "R2020-164",
+   "district": "Teresa",
+   "year": 2020,
+   "imgs": [
+    "p052.jpg",
+    "p053.jpg",
+    "p054.jpg",
+    "p055.jpg",
+    "p056.jpg",
+    "p057.jpg",
+    "p058.jpg",
+    "p059.jpg",
+    "p060.jpg",
+    "p061.jpg",
+    "p062.jpg",
+    "p063.jpg",
+    "p064.jpg",
+    "p065.jpg",
+    "p066.jpg",
+    "p067.jpg",
+    "p068.jpg",
+    "p069.jpg",
+    "p070.jpg",
+    "p071.jpg",
+    "p072.jpg",
+    "p073.jpg",
+    "p074.jpg",
+    "p075.jpg",
+    "p076.jpg",
+    "p077.jpg",
+    "p078.jpg",
+    "p079.jpg",
+    "p080.jpg",
+    "p081.jpg",
+    "p082.jpg",
+    "p083.jpg",
+    "p084.jpg",
+    "p085.jpg"
+   ]
+  },
+  {
    "id": "R2020-261",
    "district": "Zarraga",
    "year": 2020,
@@ -2508,6 +2019,41 @@
    ]
   },
   {
+   "id": "R2020-336",
+   "district": "Antipas",
+   "year": 2020,
+   "imgs": [
+    "p066.jpg",
+    "p067.jpg",
+    "p068.jpg",
+    "p069.jpg",
+    "p070.jpg",
+    "p071.jpg",
+    "p072.jpg",
+    "p073.jpg",
+    "p074.jpg",
+    "p075.jpg",
+    "p076.jpg",
+    "p077.jpg",
+    "p078.jpg"
+   ]
+  },
+  {
+   "id": "R2020-347",
+   "district": "General Santos",
+   "year": 2020,
+   "imgs": [
+    "p067.jpg",
+    "p068.jpg",
+    "p069.jpg",
+    "p070.jpg",
+    "p071.jpg",
+    "p072.jpg",
+    "p073.jpg",
+    "p074.jpg"
+   ]
+  },
+  {
    "id": "R2020-375",
    "district": "Carmen",
    "year": 2020,
@@ -2522,6 +2068,71 @@
     "p008.jpg",
     "p009.jpg",
     "p010.jpg"
+   ]
+  },
+  {
+   "id": "R2021-031",
+   "district": "Sinait",
+   "year": 2021,
+   "imgs": [
+    "p046.jpg",
+    "p047.jpg",
+    "p048.jpg",
+    "p049.jpg",
+    "p050.jpg",
+    "p051.jpg",
+    "p052.jpg"
+   ]
+  },
+  {
+   "id": "R2021-048",
+   "district": "Dagupan",
+   "year": 2021,
+   "imgs": [
+    "p057.jpg",
+    "p058.jpg",
+    "p059.jpg",
+    "p060.jpg",
+    "p061.jpg",
+    "p062.jpg",
+    "p063.jpg",
+    "p064.jpg",
+    "p065.jpg",
+    "p066.jpg",
+    "p067.jpg",
+    "p068.jpg",
+    "p069.jpg",
+    "p070.jpg",
+    "p071.jpg",
+    "p072.jpg",
+    "p073.jpg",
+    "p074.jpg",
+    "p075.jpg",
+    "p076.jpg"
+   ]
+  },
+  {
+   "id": "R2021-192",
+   "district": "Lemery",
+   "year": 2021,
+   "imgs": [
+    "p089.jpg",
+    "p090.jpg",
+    "p091.jpg",
+    "p092.jpg",
+    "p093.jpg",
+    "p094.jpg",
+    "p095.jpg",
+    "p096.jpg",
+    "p097.jpg",
+    "p098.jpg",
+    "p099.jpg",
+    "p100.jpg",
+    "p101.jpg",
+    "p102.jpg",
+    "p103.jpg",
+    "p104.jpg",
+    "p105.jpg"
    ]
   },
   {
@@ -2633,6 +2244,34 @@
    ]
   },
   {
+   "id": "R2022-015",
+   "district": "La Trinidad",
+   "year": 2022,
+   "imgs": [
+    "p046.jpg",
+    "p047.jpg",
+    "p048.jpg",
+    "p049.jpg",
+    "p050.jpg",
+    "p051.jpg"
+   ]
+  },
+  {
+   "id": "R2022-058",
+   "district": "San Manuel",
+   "year": 2022,
+   "imgs": [
+    "p045.jpg",
+    "p046.jpg",
+    "p047.jpg",
+    "p048.jpg",
+    "p049.jpg",
+    "p050.jpg",
+    "p051.jpg",
+    "p052.jpg"
+   ]
+  },
+  {
    "id": "R2022-102",
    "district": "Diffun",
    "year": 2022,
@@ -2647,6 +2286,42 @@
     "p008.jpg",
     "p009.jpg",
     "p010.jpg"
+   ]
+  },
+  {
+   "id": "R2022-164",
+   "district": "Porac",
+   "year": 2022,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg",
+    "p008.jpg",
+    "p009.jpg",
+    "p010.jpg",
+    "p011.jpg",
+    "p012.jpg",
+    "p013.jpg",
+    "p014.jpg"
+   ]
+  },
+  {
+   "id": "R2022-182",
+   "district": "Masinloc",
+   "year": 2022,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg",
+    "p008.jpg"
    ]
   },
   {
@@ -2874,6 +2549,109 @@
    ]
   },
   {
+   "id": "R2023-193",
+   "district": "San Juan",
+   "year": 2023,
+   "imgs": [
+    "p085.jpg",
+    "p086.jpg",
+    "p087.jpg",
+    "p088.jpg",
+    "p089.jpg",
+    "p090.jpg",
+    "p091.jpg",
+    "p092.jpg",
+    "p093.jpg",
+    "p094.jpg",
+    "p095.jpg",
+    "p096.jpg",
+    "p097.jpg",
+    "p098.jpg",
+    "p099.jpg",
+    "p100.jpg",
+    "p101.jpg",
+    "p102.jpg",
+    "p103.jpg",
+    "p104.jpg",
+    "p105.jpg",
+    "p106.jpg",
+    "p107.jpg",
+    "p108.jpg",
+    "p109.jpg",
+    "p110.jpg"
+   ]
+  },
+  {
+   "id": "R2023-198",
+   "district": "Amadeo",
+   "year": 2023,
+   "imgs": [
+    "p073.jpg",
+    "p074.jpg",
+    "p075.jpg",
+    "p076.jpg",
+    "p077.jpg",
+    "p078.jpg",
+    "p079.jpg",
+    "p080.jpg",
+    "p081.jpg",
+    "p082.jpg",
+    "p083.jpg",
+    "p084.jpg",
+    "p085.jpg",
+    "p086.jpg",
+    "p087.jpg",
+    "p088.jpg",
+    "p089.jpg",
+    "p090.jpg",
+    "p091.jpg",
+    "p092.jpg",
+    "p093.jpg",
+    "p094.jpg",
+    "p095.jpg",
+    "p096.jpg",
+    "p097.jpg",
+    "p098.jpg",
+    "p099.jpg",
+    "p100.jpg",
+    "p101.jpg",
+    "p102.jpg",
+    "p103.jpg",
+    "p104.jpg",
+    "p105.jpg",
+    "p106.jpg",
+    "p107.jpg",
+    "p108.jpg",
+    "p109.jpg",
+    "p110.jpg",
+    "p111.jpg",
+    "p112.jpg"
+   ]
+  },
+  {
+   "id": "R2023-199",
+   "district": "Carmona",
+   "year": 2023,
+   "imgs": [
+    "p061.jpg",
+    "p062.jpg",
+    "p063.jpg",
+    "p064.jpg",
+    "p065.jpg",
+    "p066.jpg",
+    "p067.jpg",
+    "p068.jpg",
+    "p069.jpg",
+    "p070.jpg",
+    "p071.jpg",
+    "p072.jpg",
+    "p073.jpg",
+    "p074.jpg",
+    "p075.jpg",
+    "p076.jpg"
+   ]
+  },
+  {
    "id": "R2023-236",
    "district": "Dapitan",
    "year": 2023,
@@ -2924,6 +2702,15 @@
     "p010.jpg",
     "p011.jpg",
     "p012.jpg"
+   ]
+  },
+  {
+   "id": "R2023-316",
+   "district": "Lemery",
+   "year": 2023,
+   "imgs": [
+    "p013.jpg",
+    "p014.jpg"
    ]
   },
   {
@@ -3057,6 +2844,105 @@
    ]
   },
   {
+   "id": "R2024-208",
+   "district": "Naujan",
+   "year": 2024,
+   "imgs": [
+    "p053.jpg",
+    "p054.jpg",
+    "p055.jpg",
+    "p056.jpg",
+    "p057.jpg",
+    "p058.jpg",
+    "p059.jpg",
+    "p060.jpg",
+    "p061.jpg",
+    "p062.jpg",
+    "p063.jpg",
+    "p064.jpg",
+    "p065.jpg",
+    "p066.jpg",
+    "p067.jpg",
+    "p068.jpg",
+    "p069.jpg"
+   ]
+  },
+  {
+   "id": "R2024-210",
+   "district": "Pola",
+   "year": 2024,
+   "imgs": [
+    "p047.jpg",
+    "p048.jpg",
+    "p049.jpg",
+    "p050.jpg",
+    "p051.jpg",
+    "p052.jpg",
+    "p053.jpg",
+    "p054.jpg",
+    "p055.jpg",
+    "p056.jpg",
+    "p057.jpg",
+    "p058.jpg",
+    "p059.jpg",
+    "p060.jpg",
+    "p061.jpg",
+    "p062.jpg",
+    "p063.jpg",
+    "p064.jpg",
+    "p065.jpg",
+    "p066.jpg",
+    "p067.jpg",
+    "p068.jpg",
+    "p069.jpg",
+    "p070.jpg",
+    "p071.jpg",
+    "p072.jpg",
+    "p073.jpg",
+    "p074.jpg"
+   ]
+  },
+  {
+   "id": "R2024-211",
+   "district": "Roxas",
+   "year": 2024,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg",
+    "p008.jpg",
+    "p009.jpg",
+    "p010.jpg",
+    "p011.jpg",
+    "p012.jpg",
+    "p013.jpg",
+    "p014.jpg",
+    "p015.jpg",
+    "p016.jpg",
+    "p017.jpg",
+    "p018.jpg",
+    "p019.jpg"
+   ]
+  },
+  {
+   "id": "R2024-214",
+   "district": "Roxas",
+   "year": 2024,
+   "imgs": [
+    "p044.jpg",
+    "p045.jpg",
+    "p046.jpg",
+    "p047.jpg",
+    "p048.jpg",
+    "p049.jpg",
+    "p050.jpg"
+   ]
+  },
+  {
    "id": "R2024-228",
    "district": "Sindangan",
    "year": 2024,
@@ -3076,6 +2962,48 @@
     "p013.jpg",
     "p014.jpg",
     "p015.jpg"
+   ]
+  },
+  {
+   "id": "R2024-269",
+   "district": "Casiguran",
+   "year": 2024,
+   "imgs": [
+    "p059.jpg",
+    "p060.jpg",
+    "p061.jpg",
+    "p062.jpg",
+    "p063.jpg",
+    "p064.jpg",
+    "p065.jpg",
+    "p066.jpg",
+    "p067.jpg",
+    "p068.jpg",
+    "p069.jpg",
+    "p070.jpg",
+    "p071.jpg",
+    "p072.jpg",
+    "p073.jpg",
+    "p074.jpg",
+    "p075.jpg",
+    "p076.jpg",
+    "p077.jpg",
+    "p078.jpg",
+    "p079.jpg",
+    "p080.jpg",
+    "p081.jpg",
+    "p082.jpg",
+    "p083.jpg",
+    "p084.jpg",
+    "p085.jpg",
+    "p086.jpg",
+    "p087.jpg",
+    "p088.jpg",
+    "p089.jpg",
+    "p090.jpg",
+    "p091.jpg",
+    "p092.jpg",
+    "p093.jpg"
    ]
   },
   {
@@ -3142,6 +3070,35 @@
    ]
   },
   {
+   "id": "R2024-377",
+   "district": "Asuncion",
+   "year": 2024,
+   "imgs": [
+    "p001.jpg",
+    "p002.jpg",
+    "p003.jpg",
+    "p004.jpg",
+    "p005.jpg",
+    "p006.jpg",
+    "p007.jpg",
+    "p008.jpg",
+    "p009.jpg",
+    "p010.jpg",
+    "p011.jpg",
+    "p012.jpg",
+    "p013.jpg",
+    "p014.jpg",
+    "p015.jpg",
+    "p016.jpg",
+    "p017.jpg",
+    "p018.jpg",
+    "p019.jpg",
+    "p020.jpg",
+    "p021.jpg",
+    "p022.jpg"
+   ]
+  },
+  {
    "id": "R2024-386",
    "district": "Davao",
    "year": 2024,
@@ -3156,6 +3113,77 @@
     "p008.jpg",
     "p009.jpg"
    ]
+  },
+  {
+   "id": "R2024-390",
+   "district": "Aleosan",
+   "year": 2024,
+   "imgs": [
+    "p067.jpg",
+    "p068.jpg",
+    "p069.jpg",
+    "p070.jpg",
+    "p071.jpg",
+    "p072.jpg",
+    "p073.jpg",
+    "p074.jpg",
+    "p075.jpg",
+    "p076.jpg",
+    "p077.jpg",
+    "p078.jpg",
+    "p079.jpg",
+    "p080.jpg",
+    "p081.jpg",
+    "p082.jpg",
+    "p083.jpg",
+    "p084.jpg",
+    "p085.jpg",
+    "p086.jpg",
+    "p087.jpg",
+    "p088.jpg"
+   ]
+  },
+  {
+   "id": "R2024-429",
+   "district": "Barobo",
+   "year": 2024,
+   "imgs": [
+    "p059.jpg",
+    "p060.jpg",
+    "p061.jpg",
+    "p062.jpg",
+    "p063.jpg",
+    "p064.jpg",
+    "p065.jpg",
+    "p066.jpg"
+   ]
+  },
+  {
+   "id": "R2024-432",
+   "district": "Carmen",
+   "year": 2024,
+   "imgs": [
+    "p052.jpg",
+    "p053.jpg",
+    "p054.jpg",
+    "p055.jpg",
+    "p056.jpg",
+    "p057.jpg",
+    "p058.jpg",
+    "p059.jpg",
+    "p060.jpg",
+    "p061.jpg",
+    "p062.jpg",
+    "p063.jpg",
+    "p064.jpg",
+    "p065.jpg"
+   ]
+  }
+ ],
+ "added": [
+  {
+   "id": "R2020-074",
+   "note": "Added 3 Nov 2026. Part III is Annex A (03-LasamWD2020_Annex_A-Status_of_PY's_Recomm.doc), which the extractor missed. Built with build_addendum_v2.py."
   }
  ]
 }
