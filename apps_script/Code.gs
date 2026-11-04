@@ -5,6 +5,7 @@
  * Rows are only ever appended, never edited, so the Sheet is the audit trail.
  * Each counter has a private key (tab "coders"). A request without a valid key is refused.
  * Version 1.0, 3 Nov 2026.
+ * @OnlyCurrentDoc  (the script can reach only this one Sheet)
  */
 const VERSION = '1.0';
 const TABS = {
