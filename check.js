@@ -4,7 +4,7 @@
    The model's answers are never loaded here. Each saved answer goes to the Google Sheet "COA count records"
    (tab "checks") through the same Apps Script as the count page. A copy waits in this browser until the Sheet confirms it.
    Codes and definitions: codebook draft v0.2 (12 Dec 2026). */
-const PAGE_VERSION = "check-1.1";
+const PAGE_VERSION = "check-1.2";
 const P = new URLSearchParams(location.search);
 const KEY = P.get("k") || "";  // optional since 1.1; the script treats a request with no key as Gregor's
 const BATCH = (P.get("b") || "f1").replace(/[^\w-]/g, "");
@@ -177,12 +177,46 @@ function go(i) {
   $("before").textContent = it.before ? "…" + it.before : ""; $("after").textContent = it.after ? it.after + "…" : "";
   $("before").hidden = $("after").hidden = true;
   $("cutnote").hidden = !it.cut_note; $("cutnote").textContent = it.cut_note ? "Note on the cut: " + it.cut_note : "";
+  renderPages(it);
   const prev = saved[it.id];
   ans = prev && prev.answers ? JSON.parse(JSON.stringify(prev.answers)) : {};
   $("notes").value = prev ? (prev.notes || "") : "";
   q = 0; started = Date.now(); dirty = false; setStatus("");
   renderQs(); renderPicker(); scrollTo(0, 0); $("passageBox").scrollTop = 0;
 }
+/* ---------- page images (1.2) ---------- */
+const VKEY = "coa-check-view";
+let view = localStorage.getItem(VKEY) === "text" ? "text" : "img";
+function renderPages(it) {
+  const box = $("pageimgs"); box.innerHTML = "";
+  const imgs = it.imgs || [];
+  const file = (it.pages || "").replace(/, page .*$/, "");
+  imgs.forEach((f, i) => {
+    const im = document.createElement("img");
+    im.loading = i < 2 ? "eager" : "lazy"; im.decoding = "async";
+    im.src = `checks/${BATCH}/img/${it.id}/${f}`;
+    im.alt = `Page ${parseInt(f.replace(/\D/g, ""), 10)} of ${file}`;
+    box.appendChild(im);
+  });
+  $("pages").textContent = it.pages ? `Shown: ${it.pages} (counted in the file, so printed page numbers can differ)` +
+    (/\.docx?$/i.test(file) ? ". Word file laid out by LibreOffice, so line breaks can differ a little from the original." : "") : "";
+  const words = it.passage.trim().split(/\s+/);
+  $("starts").textContent = "The finding starts with: \u201c" + words.slice(0, 28).join(" ") + (words.length > 28 ? " \u2026" : "") + "\u201d";
+  const nx = ITEMS[(cur + 1) % ITEMS.length];
+  if (nx && nx.imgs && nx.imgs.length) new Image().src = `checks/${BATCH}/img/${nx.id}/${nx.imgs[0]}`;
+  applyView();
+}
+function applyView() {
+  const it = ITEMS[cur]; const has = !!(it && it.imgs && it.imgs.length);
+  const img = view === "img" && has;
+  $("pageimgs").hidden = $("starts").hidden = $("pages").hidden = !img;
+  $("passage").hidden = img;
+  if (img) $("before").hidden = $("after").hidden = true;
+  $("viewBtn").hidden = !has;
+  $("viewBtn").innerHTML = img ? "Show plain text <kbd>V</kbd>" : "Show page images <kbd>V</kbd>";
+}
+function toggleView() { view = view === "img" ? "text" : "img"; localStorage.setItem(VKEY, view); applyView(); $("passageBox").scrollTop = 0; }
+
 function skipped(qi) { return qi > 0 && (ans.segment || [])[0] === "not_finding"; }
 function renderQs() {
   const ol = $("qs"); ol.innerHTML = "";
@@ -267,12 +301,15 @@ document.addEventListener("keydown", e => {
   if (k === "]") { e.preventDefault(); go(cur + 1); return; }
   if (k === "[") { e.preventDefault(); go(cur - 1); return; }
   if (k === "m") { e.preventDefault(); $("notes").focus(); return; }
-  if (k === "x") { e.preventDefault(); const h = !$("before").hidden; $("before").hidden = $("after").hidden = h; return; }
+  if (k === "v") { e.preventDefault(); toggleView(); return; }
+  if (k === "x") { e.preventDefault(); if (view === "img") { view = "text"; localStorage.setItem(VKEY, view); applyView(); }
+    const h = !$("before").hidden; $("before").hidden = $("after").hidden = h; return; }
   const oi = KEYS.indexOf(k);
   if (oi >= 0) { e.preventDefault(); pick(oi); }
 });
 $("save").onclick = save;
 $("skip").onclick = () => go(cur + 1);
+$("viewBtn").onclick = toggleView;
 $("notes").addEventListener("input", () => { dirty = true; });
 addEventListener("beforeunload", e => { if (dirty) { e.preventDefault(); e.returnValue = ""; } });
 boot();

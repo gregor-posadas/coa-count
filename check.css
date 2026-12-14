@@ -25,3 +25,10 @@ ol.qs { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: 
 .opt:focus-visible { outline: 3px solid var(--st-p); outline-offset: 1px }
 .qhint { font-size: .75rem; color: var(--muted); padding: 0 8px 6px }
 @media (max-width: 860px) { .work { grid-template-columns: minmax(0, 1fr) } }
+/* 1.2: report page images */
+.viewbar { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; font-size: .8rem; color: var(--muted); margin-bottom: 8px }
+.viewbar .btn.small { padding: 4px 10px; font-size: .8rem; min-height: 32px; white-space: nowrap }
+.starts { font-size: .9rem; background: var(--bg); border-left: 3px solid var(--accent); padding: 6px 10px; margin-bottom: 10px }
+.pageimgs { display: flex; flex-direction: column; gap: 10px }
+.pageimgs img { display: block; width: 100%; max-width: 900px; height: auto; border: 1px solid var(--line); background: #fff }
+[hidden] { display: none !important }

@@ -34,7 +34,7 @@ Open `https://gregor-posadas.github.io/coa-count/?b=<batch>&k=<your key>`.
 A second page for the blind human check of the model's coding of COA Part II findings (PhD COA district profiles work).
 
 - `check.html`, `check.js`, `check.css`: one passage per screen with the coding questions beside it. Every answer is picked from the keyboard. The model's answers are never in this repository or on the page, so the check stays blind.
-- `checks/<batch>.json`: the passages in a batch, cut from Part II of COA's published reports. `checks/MD5SUMS.txt`: their checksums.
+- `checks/<batch>.json`: the passages in a batch, cut from Part II of COA's published reports. `checks/<batch>/img/<item>/p-NN.jpg`: images of the report pages that hold each passage (grayscale, 110 dpi; PDFs rendered with pdftoppm, Word files first laid out by LibreOffice). `checks/MD5SUMS.txt`: their checksums.
 - Answers go to the same Sheet, tab `checks`, through `apps_script/Code.gs` (version 1.2 adds the `check` action). Rows are only appended.
 - Open `https://gregor-posadas.github.io/coa-count/check.html?b=<batch>`. No key is needed since script 1.3: Gregor is the only checker, and a request with no key is recorded as his.
 
@@ -43,3 +43,4 @@ A second page for the blind human check of the model's coding of COA Part II fin
 - 1.0 (3 Nov 2026): ported from the batch 1 counting page (same layout and keys). Saving moved to a Google Sheet. Test batch of 3 reports from batch 1.
 - Check page 1.0 (13 Dec 2026): coding check page and batch f1 (80 findings from the 30-report Opus 5.5 test run). Apps Script 1.2 adds the `check` action.
 - Check page 1.1 and Apps Script 1.3 (13 Dec 2026): no key needed; requests without a key are recorded as Gregor's.
+- Check page 1.2 (13 Dec 2026): shows images of the report pages by default, with the first words of the finding above them. `V` switches to the plain text cut.

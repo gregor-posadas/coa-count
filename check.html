@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
 <link rel="stylesheet" href="style.css?v=3">
-<link rel="stylesheet" href="check.css?v=1">
+<link rel="stylesheet" href="check.css?v=2">
 </head>
 <body>
 <div class="top">
@@ -25,7 +25,8 @@
     <li>Keep the three voices apart. COA's own words are voice 1. What officials told the auditors, as COA reports it ("inquiry revealed", "according to the General Manager"), is voice 2. Management's reply ("Management commented", "Management agreed") is voice 3.</li>
     <li>Give a cause or constraint only when the passage states one for that voice. "Management agreed" alone means none stated.</li>
     <li>Code the problem COA describes, not the remedy. If nothing fits, pick the "other" code and say what it was in the notes.</li>
-    <li>Press <kbd>X</kbd> to see the text just before and after the passage. Use it only to judge the cut.</li>
+    <li>The left side shows images of the report pages that hold the finding. Other findings can share those pages, so start at the line quoted above the images and stop where the next numbered finding begins.</li>
+    <li>Press <kbd>V</kbd> to switch between page images and the plain text cut. Press <kbd>X</kbd> in the plain text to see the text just before and after the passage. Use it only to judge the cut.</li>
   </ul>
 </details>
 
@@ -33,6 +34,12 @@
 
 <div class="work">
   <article class="passage" id="passageBox" aria-label="Passage">
+    <div class="viewbar">
+      <span id="pages"></span>
+      <button class="btn ghost small" id="viewBtn" type="button">Show plain text <kbd>V</kbd></button>
+    </div>
+    <div class="starts" id="starts"></div>
+    <div class="pageimgs" id="pageimgs"></div>
     <div class="ctx" id="before" hidden></div>
     <div class="ptext" id="passage"></div>
     <div class="ctx" id="after" hidden></div>
@@ -54,13 +61,13 @@
       <kbd>1</kbd>–<kbd>9</kbd>, <kbd>0</kbd>, then <kbd>Q</kbd>–<kbd>P</kbd> pick an answer (pick again to undo) ·
       <kbd>Enter</kbd> next question, and save on the last one ·
       <kbd>Backspace</kbd> or <kbd>Shift</kbd>+<kbd>Enter</kbd> previous question ·
-      <kbd>]</kbd> next item · <kbd>[</kbd> previous item · <kbd>X</kbd> text before and after ·
+      <kbd>]</kbd> next item · <kbd>[</kbd> previous item · <kbd>V</kbd> page images or plain text · <kbd>X</kbd> text before and after ·
       <kbd>M</kbd> notes · <kbd>Esc</kbd> leave the notes box. Arrow keys and <kbd>Space</kbd> scroll the page.
     </div>
   </aside>
 </div>
 <footer class="foot" id="foot"></footer>
 <script src="config.js?v=3"></script>
-<script src="check.js?v=2"></script>
+<script src="check.js?v=3"></script>
 </body>
 </html>
