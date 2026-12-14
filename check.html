@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COA coding check</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="check.css?v=1">
+</head>
+<body>
+<div class="top">
+  <h1 id="title">COA coding check</h1>
+  <div class="progress" id="progress">Loading…</div>
+</div>
+
+<div class="banner" id="banner" hidden></div>
+
+<details class="rule" id="rule">
+  <summary>How to check (read once)</summary>
+  <ul>
+    <li>Each screen shows one passage cut from Part II of a COA audit report. Answer the questions on the right from the passage alone. The model's answers are not on this page, so your answers are blind.</li>
+    <li>The first question checks the cut itself. If the passage is not a finding, say so and save. The rest is skipped.</li>
+    <li>Keep the three voices apart. COA's own words are voice 1. What officials told the auditors, as COA reports it ("inquiry revealed", "according to the General Manager"), is voice 2. Management's reply ("Management commented", "Management agreed") is voice 3.</li>
+    <li>Give a cause or constraint only when the passage states one for that voice. "Management agreed" alone means none stated.</li>
+    <li>Code the problem COA describes, not the remedy. If nothing fits, pick the "other" code and say what it was in the notes.</li>
+    <li>Press <kbd>X</kbd> to see the text just before and after the passage. Use it only to judge the cut.</li>
+  </ul>
+</details>
+
+<div class="picker" id="picker" aria-label="Items"></div>
+
+<div class="work">
+  <article class="passage" id="passageBox" aria-label="Passage">
+    <div class="ctx" id="before" hidden></div>
+    <div class="ptext" id="passage"></div>
+    <div class="ctx" id="after" hidden></div>
+    <div class="cutnote" id="cutnote" hidden></div>
+  </article>
+  <aside class="sheet qsheet" id="sheet" aria-label="Questions">
+    <div>
+      <div class="who" id="who"></div>
+      <div class="sub" id="sub"></div>
+    </div>
+    <ol class="qs" id="qs"></ol>
+    <div class="field"><label for="notes">Notes (other codes written in, anything unsure) <kbd>M</kbd></label><textarea id="notes"></textarea></div>
+    <div class="actions">
+      <button class="btn" id="save" type="button">Save and next</button>
+      <button class="btn ghost" id="skip" type="button">Next item</button>
+    </div>
+    <div class="status" id="status" role="status"></div>
+    <div class="keys" aria-label="Keyboard shortcuts">
+      <kbd>1</kbd>–<kbd>9</kbd>, <kbd>0</kbd>, then <kbd>Q</kbd>–<kbd>P</kbd> pick an answer (pick again to undo) ·
+      <kbd>Enter</kbd> next question, and save on the last one ·
+      <kbd>Backspace</kbd> or <kbd>Shift</kbd>+<kbd>Enter</kbd> previous question ·
+      <kbd>]</kbd> next item · <kbd>[</kbd> previous item · <kbd>X</kbd> text before and after ·
+      <kbd>M</kbd> notes · <kbd>Esc</kbd> leave the notes box. Arrow keys and <kbd>Space</kbd> scroll the page.
+    </div>
+  </aside>
+</div>
+<footer class="foot" id="foot"></footer>
+<script src="config.js?v=3"></script>
+<script src="check.js?v=1"></script>
+</body>
+</html>

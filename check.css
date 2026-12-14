@@ -1,0 +1,27 @@
+/* Coding check page: passage on the left, questions on the right. Builds on style.css. */
+.work { grid-template-columns: minmax(0, 1fr) 400px }
+.passage { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px 20px; min-width: 0 }
+.ptext, .ctx { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 1rem; line-height: 1.6; max-width: 80ch }
+.ctx { color: var(--muted); font-size: .9rem; border-left: 3px dashed var(--line); padding-left: 10px; margin: 10px 0 }
+.cutnote { margin-top: 12px; font-size: .85rem; color: var(--warn) }
+.qsheet { gap: 10px }
+ol.qs { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px }
+.q { border: 1px solid var(--line); border-radius: 6px }
+.q.active { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) }
+.q.skipped { opacity: .5 }
+.qhead { all: unset; box-sizing: border-box; width: 100%; display: grid; grid-template-columns: 22px 1fr; gap: 2px 6px; padding: 5px 8px; cursor: pointer; font-size: .85rem }
+.qhead:focus-visible { outline: 3px solid var(--st-p); outline-offset: 1px; border-radius: 6px }
+.qn { font-family: var(--mono); color: var(--muted); font-size: .75rem; padding-top: 2px }
+.ql { font-weight: 600 }
+.qa { grid-column: 2; color: var(--ok); font-size: .8rem }
+.q.active .qa { display: none }
+.opts { display: flex; flex-direction: column; gap: 3px; padding: 0 6px 6px }
+.opt { display: grid; grid-template-columns: 26px 1fr; gap: 0 6px; text-align: left; font: inherit; font-size: .85rem; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 5px; padding: 4px 6px; cursor: pointer; min-height: 32px; align-items: center }
+.opt kbd { justify-self: start }
+.opt .od { grid-column: 2; color: var(--muted); font-size: .75rem; line-height: 1.3 }
+.opt .od:empty { display: none }
+.opt[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent) }
+.opt[aria-pressed="true"] .od { color: var(--accent-ink); opacity: .85 }
+.opt:focus-visible { outline: 3px solid var(--st-p); outline-offset: 1px }
+.qhint { font-size: .75rem; color: var(--muted); padding: 0 8px 6px }
+@media (max-width: 860px) { .work { grid-template-columns: minmax(0, 1fr) } }

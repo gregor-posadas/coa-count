@@ -4,17 +4,19 @@
  * The counting page (GitHub Pages) sends each saved count or review here.
  * Rows are only ever appended, never edited, so the Sheet is the audit trail.
  * Each counter has a private key (tab "coders"). A request without a valid key is refused.
- * Version 1.1, 3 Nov 2026 (1.1: versions saved as text, e.g. v1.0, so the Sheet does not turn them into numbers).
+ * Version 1.2, 13 Dec 2026 (1.1: versions saved as text, e.g. v1.0, so the Sheet does not turn them into numbers;
+ *   1.2: adds the coding check page (check.html): action "check" appends to tab "checks", GET action=checks reads them back).
  * @OnlyCurrentDoc  (the script can reach only this one Sheet)
  */
-const VERSION = 'v1.1';
+const VERSION = 'v1.2';
 const TABS = {
   coders: ['key', 'coder', 'active', 'note'],
   counts: ['received_utc', 'coder', 'batch', 'report_id', 'district', 'year', 'fully', 'partially', 'not', 'ongoing', 'other',
            'total', 'no_table', 'incomplete', 'notes', 'initials', 'client_saved_utc', 'page_version', 'script_version'],
   reviews: ['received_utc', 'coder', 'batch', 'report_id', 'verdict', 'fully', 'partially', 'not', 'ongoing', 'other', 'total',
             'notes', 'initials', 'client_saved_utc', 'page_version', 'script_version'],
-  review_data: ['batch', 'coder', 'report_id', 'json']
+  review_data: ['batch', 'coder', 'report_id', 'json'],
+  checks: ['received_utc', 'coder', 'batch', 'item_id', 'answers_json', 'notes', 'seconds', 'client_saved_utc', 'page_version', 'script_version']
 };
 
 /** Run once from the editor: makes the tabs and two keys (G and M). */
@@ -48,6 +50,7 @@ function doPost(e) {
   try { d = JSON.parse(e.postData.contents); } catch (err) { return out_({ ok: false, error: 'bad_json' }); }
   const coder = coderFor_(d.key);
   if (!coder) return out_({ ok: false, error: 'bad_key' });
+  if (d.action === 'check') return saveCheck_(coder, d);
   if (!/^[\w-]{1,40}$/.test(String(d.batch || '')) || !/^R\d{4}-\d{3}$/.test(String(d.report_id || ''))) return out_({ ok: false, error: 'bad_ids' });
   const lock = LockService.getScriptLock(); lock.waitLock(20000);
   try {
@@ -68,12 +71,45 @@ function doPost(e) {
   } finally { lock.releaseLock(); }
 }
 
+/** One answer from the coding check page. Rows are only appended. */
+function saveCheck_(coder, d) {
+  if (!/^[\w-]{1,40}$/.test(String(d.batch || '')) || !/^[\w-]{1,40}$/.test(String(d.item_id || ''))) return out_({ ok: false, error: 'bad_ids' });
+  const answers = JSON.stringify(d.answers || {});
+  if (answers.length > 5000) return out_({ ok: false, error: 'too_long' });
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const lock = LockService.getScriptLock(); lock.waitLock(20000);
+  try {
+    let sh = ss.getSheetByName('checks');
+    if (!sh) { sh = ss.insertSheet('checks'); sh.appendRow(TABS.checks); sh.setFrozenRows(1); sh.getRange(1, 1, 1, TABS.checks.length).setFontWeight('bold'); }
+    const now = new Date().toISOString();
+    sh.appendRow([now, coder, d.batch, d.item_id, answers, String(d.notes || '').slice(0, 2000), num_(d.seconds),
+      String(d.client_saved_utc || ''), String(d.page_version || ''), VERSION]);
+    return out_({ ok: true, coder: coder, received_utc: now });
+  } finally { lock.releaseLock(); }
+}
+
+/** GET ?action=checks&key=...&batch=... returns only this coder's latest answer per item. */
+function listChecks_(coder, batch) {
+  const sh = SpreadsheetApp.getActiveSpreadsheet().getSheetByName('checks'); const o = {};
+  if (sh) {
+    const rows = sh.getDataRange().getValues();
+    for (let i = 1; i < rows.length; i++) {
+      const r = rows[i];
+      if (r[1] !== coder || String(r[2]) !== batch) continue;
+      let a = {}; try { a = JSON.parse(r[4]); } catch (err) {}
+      o[r[3]] = { item_id: r[3], answers: a, notes: r[5], seconds: r[6], received_utc: r[0] instanceof Date ? r[0].toISOString() : r[0] };
+    }
+  }
+  return out_({ ok: true, coder: coder, batch: batch, script_version: VERSION, checks: o });
+}
+
 /** GET ?action=list&key=...&batch=... returns only this coder's latest counts and reviews, and review data meant for them. */
 function doGet(e) {
   const p = e.parameter || {};
   const coder = coderFor_(p.key);
   if (!coder) return out_({ ok: false, error: 'bad_key' });
   const batch = String(p.batch || '');
+  if (p.action === 'checks') return listChecks_(coder, batch);
   const ss = SpreadsheetApp.getActiveSpreadsheet();
   const latest = (tab, cols) => {
     const rows = ss.getSheetByName(tab).getDataRange().getValues(); const o = {};
