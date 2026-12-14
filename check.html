@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
 <link rel="stylesheet" href="style.css?v=3">
-<link rel="stylesheet" href="check.css?v=2">
+<link rel="stylesheet" href="check.css?v=3">
 </head>
 <body>
 <div class="top">
@@ -21,9 +21,9 @@
   <summary>How to check (read once)</summary>
   <ul>
     <li>Each screen shows one passage cut from Part II of a COA audit report. Answer the questions on the right from the passage alone. The model's answers are not on this page, so your answers are blind.</li>
-    <li>The first question checks the cut itself. If the passage is not a finding, say so and save. The rest is skipped.</li>
-    <li>Keep the three voices apart. COA's own words are voice 1. What officials told the auditors, as COA reports it ("inquiry revealed", "according to the General Manager"), is voice 2. Management's reply ("Management commented", "Management agreed") is voice 3.</li>
-    <li>Give a cause or constraint only when the passage states one for that voice. "Management agreed" alone means none stated.</li>
+    <li>The first question checks the cut itself, marked by the green bar on the page images. If the passage is not a finding, say so and save. The rest is skipped.</li>
+    <li>For each reason, say who gives it. <b>C</b>: COA says it in its own words. <b>D</b>: the district says it. That covers staff or officials COA quotes ("inquiry revealed", "the GM explained") and Management's reply. <b>B</b>: both. Yellow marks words that often bring in the district's side.</li>
+    <li>Give a cause or constraint only when someone in the passage states it. "Management agreed" alone means none stated.</li>
     <li>Code the problem COA describes, not the remedy. If nothing fits, pick the "other" code and say what it was in the notes.</li>
     <li>The left side shows images of the report pages that hold the finding. Other findings can share those pages, so start at the line quoted above the images and stop where the next numbered finding begins.</li>
     <li>Press <kbd>V</kbd> to switch between page images and the plain text cut. Press <kbd>X</kbd> in the plain text to see the text just before and after the passage. Use it only to judge the cut.</li>
@@ -58,7 +58,7 @@
     </div>
     <div class="status" id="status" role="status"></div>
     <div class="keys" aria-label="Keyboard shortcuts">
-      <kbd>1</kbd>–<kbd>9</kbd>, <kbd>0</kbd>, then <kbd>Q</kbd>–<kbd>P</kbd> pick an answer (pick again to undo) ·
+      <kbd>1</kbd>–<kbd>9</kbd>, <kbd>0</kbd>, then <kbd>Q</kbd>–<kbd>P</kbd> pick an answer (pick again to undo) · <kbd>C</kbd> <kbd>D</kbd> <kbd>B</kbd> who gives a reason ·
       <kbd>Enter</kbd> next question, and save on the last one ·
       <kbd>Backspace</kbd> or <kbd>Shift</kbd>+<kbd>Enter</kbd> previous question ·
       <kbd>]</kbd> next item · <kbd>[</kbd> previous item · <kbd>V</kbd> page images or plain text · <kbd>X</kbd> text before and after ·
@@ -68,6 +68,6 @@
 </div>
 <footer class="foot" id="foot"></footer>
 <script src="config.js?v=3"></script>
-<script src="check.js?v=3"></script>
+<script src="check.js?v=4"></script>
 </body>
 </html>

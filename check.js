@@ -3,8 +3,11 @@
    Version 1.1 (13 Dec 2026): no key needed. Gregor is the only checker (decided 13 Dec 2026, 7:35 PM PT).
    The model's answers are never loaded here. Each saved answer goes to the Google Sheet "COA count records"
    (tab "checks") through the same Apps Script as the count page. A copy waits in this browser until the Sheet confirms it.
-   Codes and definitions: codebook draft v0.2 (12 Dec 2026). */
-const PAGE_VERSION = "check-1.2";
+   Codes and definitions: codebook draft v0.2 (12 Dec 2026).
+   Version 2.0 (13 Dec 2026, Gregor chose "Shorter blind form" at 8:05 PM PT): 7 questions instead of 13.
+   Subject and the JV question are dropped. Reasons are asked once, and each reason is marked C (COA says it)
+   or D (the district says it: staff quoted by COA, or Management's reply). Answers saved under 1.x are not counted as done. */
+const PAGE_VERSION = "check-2.0";
 const P = new URLSearchParams(location.search);
 const KEY = P.get("k") || "";  // optional since 1.1; the script treats a request with no key as Gregor's
 const BATCH = (P.get("b") || "f1").replace(/[^\w-]/g, "");
@@ -22,7 +25,7 @@ const CAUSES = [
   ["external_shock", "External shock", "COVID restrictions and similar"],
   ["private_partner_or_contractor_nonperformance", "Partner or contractor did not deliver", "JV partner, bulk supplier or contractor"],
   ["other_cause", "Other cause", "A stated cause not listed. Write it in the notes"],
-  ["none", "None stated", "No cause stated in this voice"]
+  ["none", "None stated", "No cause stated by anyone"]
 ];
 const CONSTRAINTS = [
   ["money_or_tariff", "Money or tariff", "No budget, financial limits, tariff not adjusted"],
@@ -35,24 +38,14 @@ const CONSTRAINTS = [
   ["waiting_on_other_government_body", "Waiting on another government body", "LGU ordinance, LWUA, DOH, DENR, NWRB, OGCC, GSIS, a court"],
   ["waiting_on_non_government_body", "Waiting on a non-government body", "A donor or other outside body"],
   ["other_constraint", "Other constraint", "A stated constraint not listed. Write it in the notes"],
-  ["none", "None stated", "No constraint stated in this voice"]
+  ["none", "None stated", "No constraint stated by anyone"]
 ];
-const VOICE = {
-  v1: "Voice 1, COA's own words",
-  v2: "Voice 2, what officials told the auditors (as COA reports it)",
-  v3: "Voice 3, management's reply"
-};
 const QUESTIONS = [
-  { id: "segment", label: "Is this passage one finding?", max: 1, opts: [
-    ["one", "One whole finding", "Starts at the finding and ends before the next one"],
-    ["part", "Only part of a finding", "Starts late or is cut short"],
-    ["several", "More than one finding", "Runs into another finding"],
+  { id: "segment", label: "Is the marked passage one finding?", max: 1, opts: [
+    ["one", "One whole finding", "The green bar starts at the finding and ends before the next one"],
+    ["part", "Only part of a finding", "The bar starts late or stops short"],
+    ["several", "More than one finding", "The bar runs into another finding"],
     ["not_finding", "Not a finding", "Heading, summary, table or compliance note with nothing found. The rest is skipped"]] },
-  { id: "subject", label: "Subject", max: 1, opts: [
-    ["water_quality", "Water quality", ""], ["nrw", "Non-revenue water", ""], ["supply", "Supply", "Source, production, service hours"],
-    ["sanitation", "Sanitation", "Septage, sewerage"], ["infrastructure", "Infrastructure", "Facilities, projects, assets"],
-    ["service_general", "Service, general", ""], ["administrative", "Administrative", "Accounting, payroll, procurement papers, GAD, taxes"],
-    ["unclear", "Unclear", ""]] },
   { id: "engineering", label: "Engineering issue (up to 3)", max: 3, opts: [
     ["nrw_level", "NRW level", "NRW compared with a limit, above or within"],
     ["nrw_not_measured", "NRW not measured", "NRW or production not measured or not reported"],
@@ -73,22 +66,19 @@ const QUESTIONS = [
     ["not_engineering", "Not engineering", "Accounting, payroll, procurement papers, GAD, taxes, land titles, insurance"]] },
   { id: "valence", label: "Valence", max: 1, opts: [
     ["deficiency", "Deficiency", ""], ["partial", "Partial", "Some parts met"], ["compliance_noted", "Compliance noted", ""], ["commended", "Commended", ""]] },
-  { id: "jv_contract", label: "About a JV, bulk water or long-term private supply contract, partner named?", max: 1, opts: [
-    ["yes", "Yes", ""], ["no", "No", ""]] },
   { id: "actor", label: "Responsible actor named by COA (up to 2)", max: 2, opts: [
     ["district", "District", ""], ["jv_or_private_partner", "JV or private partner", ""], ["bulk_supplier", "Bulk supplier", ""],
     ["contractor", "Contractor", ""], ["lgu", "LGU", ""], ["national_agency", "National agency", "Name it in the notes"], ["none_named", "None named", ""]] },
   { id: "stance", label: "Management stance", max: 1, opts: [
     ["agrees", "Agrees", ""], ["agrees_and_reports_action", "Agrees and reports action", ""],
     ["explains_without_agreeing", "Explains without agreeing", ""], ["disputes", "Disputes", ""], ["no_comment_recorded", "No comment recorded", ""]] },
-  { id: "v1_cause", label: VOICE.v1 + ": cause (up to 2)", max: 2, opts: CAUSES },
-  { id: "v1_constraint", label: VOICE.v1 + ": constraint (up to 2)", max: 2, opts: CONSTRAINTS },
-  { id: "v2_cause", label: VOICE.v2 + ": cause (up to 2)", max: 2, opts: CAUSES },
-  { id: "v2_constraint", label: VOICE.v2 + ": constraint (up to 2)", max: 2, opts: CONSTRAINTS },
-  { id: "v3_cause", label: VOICE.v3 + ": cause (up to 2)", max: 2, opts: CAUSES },
-  { id: "v3_constraint", label: VOICE.v3 + ": constraint (up to 2)", max: 2, opts: CONSTRAINTS }
+  { id: "cause", label: "Causes stated (up to 3), each marked C or D", max: 3, src: true, opts: CAUSES },
+  { id: "constraint", label: "Constraints stated (up to 3), each marked C or D", max: 3, src: true, opts: CONSTRAINTS }
 ];
 
+const SRC = { C: "COA", D: "district", B: "both" };
+const code = x => String(x).split(":")[0];
+const srcOf = x => String(x).split(":")[1] || "";
 let ITEMS = [], cur = 0, q = 0, ans = {}, started = Date.now(), dirty = false;
 const saved = {};
 
@@ -120,13 +110,13 @@ setInterval(flush, 20000); addEventListener("online", flush);
 
 /* ---------- loading ---------- */
 async function boot() {
-  $("foot").textContent = `Page ${PAGE_VERSION} · batch ${BATCH} · codebook draft v0.2 · source: github.com/gregor-posadas/coa-count`;
+  $("foot").textContent = `Page ${PAGE_VERSION} · batch ${BATCH} · codebook draft v0.2, check form 2.0 · source: github.com/gregor-posadas/coa-count`;
   try {
     const b = await fetch(`checks/${BATCH}.json`, { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
     ITEMS = b.items;
     $("title").textContent = b.title || `COA coding check, batch ${BATCH}`; document.title = $("title").textContent;
   } catch (e) { banner(`Batch "${BATCH}" was not found.`); return; }
-  readQ().forEach(d => { saved[d.item_id] = d; });
+  readQ().forEach(d => { if (!(d.answers && d.answers.v1_cause)) saved[d.item_id] = d; });
   go(firstOpen());
   if (ENDPOINT) {
     try {
@@ -138,7 +128,10 @@ async function boot() {
       } else if (!j.checks) {
         banner("The Sheet script has not been updated for this page yet. Your answers are kept in this browser and will be sent once it is.");
       } else {
-        Object.entries(j.checks || {}).forEach(([id, d]) => { if (!saved[id] || saved[id].confirmed !== false) saved[id] = Object.assign(d, { confirmed: true }); });
+        Object.entries(j.checks || {}).forEach(([id, d]) => {
+          if (d.answers && d.answers.v1_cause) return;  // saved with the 1.x form: asked again under 2.0
+          if (!saved[id] || saved[id].confirmed !== false) saved[id] = Object.assign(d, { confirmed: true });
+        });
         if (!dirty) go(firstOpen());
       }
     } catch (e) { setStatus("Could not reach the Sheet. Answers are kept in this browser and sent later.", "bad"); }
@@ -173,17 +166,22 @@ function go(i) {
   const it = ITEMS[cur];
   $("who").textContent = `${it.district || "District not printed"} ${it.year || ""}`.trim();
   $("sub").textContent = `${it.id} · item ${cur + 1} of ${ITEMS.length}` + (saved[it.id] ? " · saved before (saving again adds a new version)" : "");
-  $("passage").textContent = it.passage;
+  $("passage").innerHTML = markCues(it.passage);
   $("before").textContent = it.before ? "…" + it.before : ""; $("after").textContent = it.after ? it.after + "…" : "";
   $("before").hidden = $("after").hidden = true;
   $("cutnote").hidden = !it.cut_note; $("cutnote").textContent = it.cut_note ? "Note on the cut: " + it.cut_note : "";
   renderPages(it);
   const prev = saved[it.id];
-  ans = prev && prev.answers ? JSON.parse(JSON.stringify(prev.answers)) : {};
+  ans = prev && prev.answers && !prev.answers.v1_cause ? JSON.parse(JSON.stringify(prev.answers)) : {};
   $("notes").value = prev ? (prev.notes || "") : "";
   q = 0; started = Date.now(); dirty = false; setStatus("");
   renderQs(); renderPicker(); scrollTo(0, 0); $("passageBox").scrollTop = 0;
 }
+/* ---------- district-side cue words (2.0), same list as the page images ---------- */
+const CUE_RE = /\b(inquir(?:y|ies)|interview(?:ed)?|according to|explained|averred|informed|claimed|alleged|management(?:['\u2019]s)? (?:commented|comments?|replied|reply|agreed|stated|responded|response|assured|justified|informed|explained|averred))\b/gi;
+function esc(t) { return t.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function markCues(t) { return esc(t).replace(CUE_RE, m => `<mark>${m}</mark>`); }
+
 /* ---------- page images (1.2) ---------- */
 const VKEY = "coa-check-view";
 let view = localStorage.getItem(VKEY) === "text" ? "text" : "img";
@@ -201,7 +199,13 @@ function renderPages(it) {
   $("pages").textContent = it.pages ? `Shown: ${it.pages} (counted in the file, so printed page numbers can differ)` +
     (/\.docx?$/i.test(file) ? ". Word file laid out by LibreOffice, so line breaks can differ a little from the original." : "") : "";
   const words = it.passage.trim().split(/\s+/);
-  $("starts").textContent = "The finding starts with: \u201c" + words.slice(0, 28).join(" ") + (words.length > 28 ? " \u2026" : "") + "\u201d";
+  $("starts").innerHTML = "";
+  if (it.marked) {
+    $("starts").innerHTML = '<span class="lg bar"></span> Green bar: the passage to judge. <mark>Yellow</mark>: words that often bring in the district\u2019s side (staff quoted by COA, or Management\u2019s reply). Check each one, since COA uses some of them too.' +
+      (it.end_marked ? "" : " The end could not be marked here. The passage ends with \u201c\u2026 " + esc(words.slice(-15).join(" ")) + "\u201d");
+  } else {
+    $("starts").textContent = "No marks on these pages. The passage starts with \u201c" + words.slice(0, 20).join(" ") + " \u2026\u201d and ends with \u201c\u2026 " + words.slice(-15).join(" ") + "\u201d";
+  }
   const nx = ITEMS[(cur + 1) % ITEMS.length];
   if (nx && nx.imgs && nx.imgs.length) new Image().src = `checks/${BATCH}/img/${nx.id}/${nx.imgs[0]}`;
   applyView();
@@ -229,7 +233,7 @@ function renderQs() {
     const head = document.createElement("button"); head.type = "button"; head.className = "qhead";
     head.innerHTML = `<span class="qn">${qi + 1}</span><span class="ql"></span><span class="qa"></span>`;
     head.querySelector(".ql").textContent = Q.label;
-    head.querySelector(".qa").textContent = skipped(qi) ? "skipped" : chosen.map(c => (Q.opts.find(o => o[0] === c) || [c, c])[1]).join(", ");
+    head.querySelector(".qa").textContent = skipped(qi) ? "skipped" : chosen.map(c => (Q.opts.find(o => o[0] === code(c)) || [c, c])[1] + (srcOf(c) ? ` (${SRC[srcOf(c)] || "C or D?"})` : "")).join(", ");
     head.onclick = () => { q = qi; renderQs(); };
     li.appendChild(head);
     if (qi === q && !skipped(qi)) {
@@ -237,8 +241,11 @@ function renderQs() {
       opts.setAttribute("aria-label", Q.label);
       Q.opts.forEach((o, oi) => {
         const b = document.createElement("button"); b.type = "button"; b.className = "opt";
-        b.setAttribute("aria-pressed", chosen.includes(o[0]) ? "true" : "false");
+        const hit = chosen.find(c => code(c) === o[0]);
+        b.setAttribute("aria-pressed", hit ? "true" : "false");
         b.innerHTML = `<kbd></kbd><span class="on"></span><span class="od"></span>`;
+        if (hit && srcOf(hit)) { const t = document.createElement("span"); t.className = "src" + (srcOf(hit) === "?" ? " want" : "");
+          t.textContent = srcOf(hit) === "?" ? "C or D?" : SRC[srcOf(hit)]; b.querySelector(".on").after(t); }
         b.querySelector("kbd").textContent = KEYS[oi].toUpperCase();
         b.querySelector(".on").textContent = o[1];
         b.querySelector(".od").textContent = o[2] || "";
@@ -246,7 +253,9 @@ function renderQs() {
         opts.appendChild(b);
       });
       li.appendChild(opts);
-      if (Q.max > 1) { const h = document.createElement("div"); h.className = "qhint"; h.textContent = `Pick up to ${Q.max}, then press Enter.`; li.appendChild(h); }
+      if (Q.max > 1) { const h = document.createElement("div"); h.className = "qhint";
+        h.textContent = Q.src ? `Pick up to ${Q.max}. After each pick press C if COA says it, D if the district says it (staff quoted by COA or Management's reply), B if both. Then Enter.` : `Pick up to ${Q.max}, then press Enter.`;
+        li.appendChild(h); }
     }
     ol.appendChild(li);
   });
@@ -256,6 +265,15 @@ function pick(oi) {
   const Q = QUESTIONS[q]; if (skipped(q)) return;
   const o = Q.opts[oi]; if (!o) return;
   let c = ans[Q.id] || [];
+  if (Q.src) {
+    if (c.some(x => srcOf(x) === "?") && !c.some(x => code(x) === o[0])) { setStatus("First press C, D or B for the reason you just picked.", "bad"); return; }
+    if (c.some(x => code(x) === o[0])) c = c.filter(x => code(x) !== o[0]);
+    else if (o[0] === "none") c = ["none"];
+    else { c = c.filter(x => x !== "none"); if (c.length >= Q.max) { setStatus(`Up to ${Q.max} here. Pick one again to take it off.`, "bad"); return; } c.push(o[0] + ":?"); }
+    ans[Q.id] = c; dirty = true;
+    setStatus(c.some(x => srcOf(x) === "?") ? "Who gives this reason? C = COA, D = the district, B = both." : "", "");
+    renderQs(); return;
+  }
   if (c.includes(o[0])) c = c.filter(x => x !== o[0]);
   else if (Q.max === 1) c = [o[0]];
   else if (o[0] === "none") c = ["none"];
@@ -268,9 +286,17 @@ function pick(oi) {
 function missing() {
   if (!(ans.segment || []).length) return [0];
   if (skipped(1)) return [];
-  return QUESTIONS.map((Q, qi) => (ans[Q.id] || []).length ? -1 : qi).filter(x => x >= 0);
+  return QUESTIONS.map((Q, qi) => (ans[Q.id] || []).length && !(ans[Q.id] || []).some(x => srcOf(x) === "?") ? -1 : qi).filter(x => x >= 0);
+}
+function setSrc(letter) {
+  const Q = QUESTIONS[q]; if (!Q || !Q.src) return false;
+  const c = ans[Q.id] || []; if (!c.length || c[0] === "none") return false;
+  let i = c.findIndex(x => srcOf(x) === "?"); if (i < 0) i = c.length - 1;   // no open pick: change the last one
+  c[i] = code(c[i]) + ":" + letter; ans[Q.id] = c; dirty = true; setStatus(""); renderQs(); return true;
 }
 function next() {
+  const Q = QUESTIONS[q];
+  if (Q && Q.src && (ans[Q.id] || []).some(x => srcOf(x) === "?")) { setStatus("Press C, D or B first: who gives this reason?", "bad"); return; }
   if (skipped(q + 1) || q === QUESTIONS.length - 1) { save(); return; }
   q = Math.min(q + 1, QUESTIONS.length - 1); renderQs();
 }
@@ -302,6 +328,7 @@ document.addEventListener("keydown", e => {
   if (k === "[") { e.preventDefault(); go(cur - 1); return; }
   if (k === "m") { e.preventDefault(); $("notes").focus(); return; }
   if (k === "v") { e.preventDefault(); toggleView(); return; }
+  if ((k === "c" || k === "d" || k === "b") && QUESTIONS[q] && QUESTIONS[q].src) { e.preventDefault(); setSrc(k.toUpperCase()); return; }
   if (k === "x") { e.preventDefault(); if (view === "img") { view = "text"; localStorage.setItem(VKEY, view); applyView(); }
     const h = !$("before").hidden; $("before").hidden = $("after").hidden = h; return; }
   const oi = KEYS.indexOf(k);

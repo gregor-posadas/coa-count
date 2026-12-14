@@ -17,7 +17,9 @@
     "p-16.jpg",
     "p-17.jpg"
    ],
-   "pages": "10-DumaraoWD2019-2020_Part2-Observations_and_Recomm.doc, page 15 to 17"
+   "pages": "10-DumaraoWD2019-2020_Part2-Observations_and_Recomm.doc, page 15 to 17",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-002",
@@ -29,10 +31,11 @@
    "cut_note": "",
    "imgs": [
     "p-10.jpg",
-    "p-11.jpg",
-    "p-12.jpg"
+    "p-11.jpg"
    ],
-   "pages": "10-CandelariaWD2017-2016_Part2-Observations_and_Recomm.docx, page 10 to 12"
+   "pages": "10-CandelariaWD2017-2016_Part2-Observations_and_Recomm.docx, page 10 to 11",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-003",
@@ -43,11 +46,13 @@
    "after": "The expected cost of employees’ earned accumulated Leave Credits, \namounting to ₱2,341,237 as of December 31, 2024, was not fully recognized in the \nbooks, contrary to PAS 19, resulting in the understatement of the reported Terminal \nLeave Expenses and Leave Benefits Payables by ₱446,557, affecting the fair \npresentation of these accounts in the FS, contrary to Paragraph 15 of PAS 1. \n \n4.1 \nVerification of the District’s FS and inquiry with the Senior Accounting \nProcessor A disclosed that the expected cost of employees’ earned accumulated leave \ncredits was not fully recognized in the books, contrary to Paragraph 13 of the PAS 19 \nthat pertains to Employee Benefits, which states: \n \n \nAn entity shall recognize the expected cost of short-term \nemployee benefits in the form of compensated absences under \nparagraph 11, as follows: \n \n a) in the case of accumulating paid absences, when the \nemployees render service that increases their entitlement to \nfuture compensated absences; and \n \n b) in the case of non-accumulating paid absences, when \nthe absences occur. \n \n4.2 \nAccumulated compensated absences are carried forward and could be used in \nfuture periods if the current period entitlement is not used in full by the employee \nentitled to vacation and sick leave of absence prescribed by the Omnibus Rules of the \nCivil Service Commission. An obligation arises as employees render service that \nincreases their entitlement to future compensated absences. \n \n4.3 \nValidation and re-",
    "cut_note": "",
    "imgs": [
-    "p-054.jpg",
-    "p-055.jpg",
-    "p-056.jpg"
+    "p-54.jpg",
+    "p-55.jpg",
+    "p-56.jpg"
    ],
-   "pages": "MasinlocWD2024_Audit_Report.pdf, page 54 to 56"
+   "pages": "MasinlocWD2024_Audit_Report.pdf, page 54 to 56",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-004",
@@ -58,14 +63,14 @@
    "after": "The contribution of PrimeWater in the JV amounting to ₱ 125,136,210.00, which was ₱ 388,023,790.00 less than the amount stated in the JVA proposal, was not clearly defined in the JVA contrary to Item 6.2.f of the NEDA Guidelines and Procedures for Entering into JVAs between Government and Private Entities, hence undermining the proper allocation of JV revenues potentially leading to financial inequities that could affect DWD’s long-term sustainability.\n9.1. NEDA issued Guidelines and Procedures for Entering into JVAs between Government and Private Entities. Item 6.2.f of which provides that:\nIn drafting the incorporation documents of the JV Company and other contracts governing the relationship between the Government Entity and the private sector participant, the parties should consider the following guidelines: (1) clearly defined business objectives; (2) specified degree of participation and the management roles of each party in the JV activity; (3) defined contribution of capital and ownership rights to property; (4) specified division of the profits and losses; (5) identified dispute mechanism to avoid management impasses that may produce deadlock or litigation; (6) specified termination/liquidation of the JV Company and indicate buy-out provisions; (7) specified confidentiality terms; and (8) stipulated indemnification mechanisms. (Emphasis supplied)\n9.2. While Section 2.9.3 of the JVA reads as follows:\n2.9.3. PRIMEWATER’S contribution to the Joint Venture is the capital",
    "cut_note": "",
    "imgs": [
-    "p-12.jpg",
-    "p-13.jpg",
-    "p-14.jpg",
-    "p-15.jpg",
-    "p-16.jpg",
-    "p-17.jpg"
+    "p-51.jpg",
+    "p-52.jpg",
+    "p-53.jpg",
+    "p-54.jpg"
    ],
-   "pages": "01-DingrasWDIN2024_Audit_Report.doc, page 12 to 17"
+   "pages": "01-DingrasWDIN2024_Audit_Report.doc, page 51 to 54",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-005",
@@ -79,7 +84,9 @@
     "p-10.jpg",
     "p-11.jpg"
    ],
-   "pages": "09-MatnogWD2017_Part2-Observations_and_Recomm.pdf, page 10 to 11"
+   "pages": "09-MatnogWD2017_Part2-Observations_and_Recomm.pdf, page 10 to 11",
+   "marked": false,
+   "end_marked": false
   },
   {
    "id": "f1-006",
@@ -92,7 +99,9 @@
    "imgs": [
     "p-42.jpg"
    ],
-   "pages": "ValenciaCityWD2018_Audit_Report.docx, page 42"
+   "pages": "ValenciaCityWD2018_Audit_Report.docx, page 42",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-007",
@@ -103,11 +112,12 @@
    "after": "The validity, accuracy and fair presentation of Fines and Penalties amounting to Php234,261.24 for the year ended December 31, 2015 cannot be ascertained due to immediate recognition as income despite the non-collection thereof, a clear violation of Section 19, Volume 1, of NGAS.\nThe Philippine Accounting Standards (PAS) No. 18 provides that:\n“Revenue is recognized only when it is probable that the economic benefits associated with the transaction will flow to the enterprise. However, when an uncertainty arises about the collectability of an amount already included in revenue, the uncollectable amount, or the amount in respect of which recovery has ceased to be probable, is recognized as an expense, rather than as an adjustment of the amount of revenue originally recognized.”\nMoreover, Section 19 of the NGAS Manual further provides that:\n“Fines and Penalties, either from tax revenue or other specific income accounts, shall be recognized as income of the year these were collected.”\nHagonoy Water District has reported a total income–fines and penalties amounted to Php234,261.24 for the year ended December 31, 2015. However, review of the account revealed the following deficiencies:\nThis amount was recognized and included in the monthly receivable of the Agency. Shown below are the recorded monthly Accounts Receivables;\n[TABLE]\nMonth Billed | Income from waterworks system (A) | Fines & Penalties (B) | Meter Rental (C) | Total Amount Reported as Receivable (A+B+C)\nJanuary | 416,9",
    "cut_note": "",
    "imgs": [
-    "p-059.jpg",
-    "p-060.jpg",
-    "p-061.jpg"
+    "p-59.jpg",
+    "p-60.jpg"
    ],
-   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 59 to 61"
+   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 59 to 60",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-008",
@@ -122,7 +132,9 @@
     "p-04.jpg",
     "p-05.jpg"
    ],
-   "pages": "10-UminganWD2018_Part2-Observations_and_Recomm.docx, page 3 to 5"
+   "pages": "10-UminganWD2018_Part2-Observations_and_Recomm.docx, page 3 to 5",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-009",
@@ -137,7 +149,9 @@
     "p-56.jpg",
     "p-57.jpg"
    ],
-   "pages": "11-KapalongWD2023_Part2-Observations_and_Recomm.doc, page 55 to 57"
+   "pages": "11-KapalongWD2023_Part2-Observations_and_Recomm.doc, page 55 to 57",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-010",
@@ -151,7 +165,9 @@
     "p-40.jpg",
     "p-41.jpg"
    ],
-   "pages": "10-ZamboangaCityWD2018_Part2-Observations_and_Recomm.docx, page 40 to 41"
+   "pages": "10-ZamboangaCityWD2018_Part2-Observations_and_Recomm.docx, page 40 to 41",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-011",
@@ -162,12 +178,14 @@
    "after": "The net Accounts Receivable (AR) of P6.022 million, P5.518 million, P5.114 million \nand P4.933 million for Calendar Years (CYs) 2017, 2018, 2019 and 2020, respectively, \nwere doubtful as to validity, accuracy and reliability due to the absence of Subsidiary \nLedger (SL) and prior years’ records not migrated/uploaded to the Billing and \nCollection System, resulting in variances per Accounting and per Commercial \nDivision of P5,700,260.65, P8,354,298.55, P8,210,239.79 and P8,435,611.16 for CYs \n2017, 2018, 2019 and 2020, respectively, and erroneous recording of Allowance for \nImpairment - Accounts Receivable by P2,957,600.53, P3,425,642.16, P3,888,344.21 and \nP4,353,627.04 for CYs 2017, 2018, 2019 and 2020, respectively, contrary to Sections \n114 and 123 of Presidential Decree (PD) No. 1445, Appendix 6 of the Government \nAccounting Manual (GAM), Volume II, Commission on Audit (COA) Circular No. 2004-\n01 and Section 66 of the Manual on the New Government Accounting System \n(MNGAS), Volume I. Moreover, Aging Schedule for CY 2017 was not prepared by the \nCommercial Division. \n \nSection 114 of PD No. 1445 provides, among others, the maintenance of subsidiary \nrecords/ledger \nwhere \nnecessary. \nIt \nfurther \nprovides \nunder \nSection \n123 \nthe\n[page 57]\n42 \n \ninstallation/adoption of proper internal control to check the accuracy and reliability of its \naccounting data. \n \nAppendix 6 of GAM, Volume II provides that SL shows detail for each control account in the \nGeneral Ledger (",
    "cut_note": "",
    "imgs": [
-    "p-053.jpg",
-    "p-054.jpg",
-    "p-055.jpg",
-    "p-056.jpg"
+    "p-53.jpg",
+    "p-54.jpg",
+    "p-55.jpg",
+    "p-56.jpg"
    ],
-   "pages": "AlitagtagWD2017-2020_Audit_Report.pdf, page 53 to 56"
+   "pages": "AlitagtagWD2017-2020_Audit_Report.pdf, page 53 to 56",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-012",
@@ -178,11 +196,11 @@
    "after": "The Corporate Operating Budget (COB) for calendar year 2014 was not prepared in accordance with Corporate Budget Memorandum No. 33 dated December 29, 2011 nor submitted for review and approval by the Department of Budget and Management (DBM), thus, rendering payments pursuant thereto lacking in regularity.\nDBM Corporate Budget Memorandum No. 33 dated Dec. 29, 2011 provides the policy guidelines and procedures in the preparation and submission of budget proposal for FY 2014. This memorandum is applicable to all Government Owned and Controlled Corporations (GOCCs) and Government Financial Institutions (GFIs) with or without budgetary support from the national government. It enjoins all GOCCs and GFIs to make a timely submission of their COBs, and follow the prescribed guidelines, rules and policies in the formulation of the various components of the COB.\nItem 6 of the Budget Memorandum provides the submission requirements and time table, as follows:\n6.3 The FY 2013 proposal portion/column of FY 2013 Budget Proposal under this Budget Memorandum shall already be considered as the GOCC/GFI COB of the said year which shall observe the guidelines prescribed under Corporate Budget Circular No. 20 dated April 27, 20005,\n6.6 The budget proposals shall be submitted to the Budget and Management Bureau on or before April 9, 2012.\nIn addition, Section 4 paragraph 1 of PD 1445 states that no money shall be paid out of treasury or depository except in pursuance of an appropriation law or oth",
    "cut_note": "",
    "imgs": [
-    "p-12.jpg",
-    "p-13.jpg",
-    "p-14.jpg"
+    "p-12.jpg"
    ],
-   "pages": "09-AbuyogWD2014_Observations_&_Recommendations.docx, page 12 to 14"
+   "pages": "09-AbuyogWD2014_Observations_&_Recommendations.docx, page 12",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-013",
@@ -194,10 +212,11 @@
    "cut_note": "",
    "imgs": [
     "p-59.jpg",
-    "p-60.jpg",
-    "p-61.jpg"
+    "p-60.jpg"
    ],
-   "pages": "01-BinmaleyWDPang2024_Audit_Report.docx, page 59 to 61"
+   "pages": "01-BinmaleyWDPang2024_Audit_Report.docx, page 59 to 60",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-014",
@@ -212,7 +231,9 @@
     "p-13.jpg",
     "p-14.jpg"
    ],
-   "pages": "10-ZamboangaCityWD2018_Part2-Observations_and_Recomm.docx, page 12 to 14"
+   "pages": "10-ZamboangaCityWD2018_Part2-Observations_and_Recomm.docx, page 12 to 14",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-015",
@@ -223,11 +244,13 @@
    "after": "A motor vehicle costing P95,525.00 was not registered with the Land \nTransportation Office (LTO), thus exposing in the payment of penalty for late \nregistration, impoundment and non-indemnification in case of accident or loss, \ncontrary to Section 1 of Batas Pambansa Bilang 74 and Item V(4) of Commission \non Audit (COA) Circular No. 75-6. \n \nSection 1 of Batas Pambansa Bilang 74, which amends Section 5(a) of Republic Act \n(RA) No. 4136, otherwise known as the Land Transportation and Traffic Code, states \nthat “All motor vehicles and trailer of any type used or operated on or upon any highway \nof the Philippines must be registered with the Bureau of Land Transportation (now the \nLTO) for the current year in accordance with the provisions of this Act.” \n \nAlso, Item V(4) of COA Circular No. 75-6 dated November 7, 1975 provides the \nregulations in the proper use of government vehicles, viz: \n \n“All government motor vehicles shall bear government plates only. In \ncase of bureaus, offices and agencies maintaining funds for intelligence \npurposes, the heads of such bureaus, offices or agencies are hereby \nrequested to submit a list of security vehicles which may be added to the \nexisting list of vehicles exempt from using government plates. Only the \nPresident, however, can authorize additional exemptions.” \n \nReview of documents showed that Kawasaki Barako 175 Kick amounting to P79,900.00 \nwas procured from Premiumbikes Corp. on August 31, 2016, free of LTO registration. \nFurther ",
    "cut_note": "",
    "imgs": [
-    "p-069.jpg",
-    "p-070.jpg",
-    "p-071.jpg"
+    "p-69.jpg",
+    "p-70.jpg",
+    "p-71.jpg"
    ],
-   "pages": "SanLuisWD2017-2020_Audit_Report.pdf, page 69 to 71"
+   "pages": "SanLuisWD2017-2020_Audit_Report.pdf, page 69 to 71",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-016",
@@ -242,7 +265,9 @@
     "p-15.jpg",
     "p-16.jpg"
    ],
-   "pages": "09-AbuyogWD2014_Observations_&_Recommendations.docx, page 14 to 16"
+   "pages": "09-AbuyogWD2014_Observations_&_Recommendations.docx, page 14 to 16",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-017",
@@ -253,10 +278,12 @@
    "after": "The District allocated five percent of its Corporate Operating Budget (COB) \nto integrate Gender and Development (GAD) activities in its program, activities and\n[page 88]\n72 \nprojects (PAPs), and prepared its GAD Plan and Budget (GPB) for CY 2024, \nhowever, the same was not submitted to the LWUA for review, and the \ncorresponding GAD Accomplishment Report (AR) was not prepared, contrary to \nItem 4 of Philippine Commission on Women (PCW) MC Nos. 2016-06 and 2024-05. \nFurther, the District was not able to substantially collect sex-disaggregated data and \nperform gender analysis using existing tools, such as the Harmonized Gender and \nDevelopment Guidelines (HGDG) to determine the gender responsiveness and \nbudget amount attributed to the identified GAD PAPs, contrary to PCW MC No. \n2014-05 and Item 6.4.1 of PCW, National Economic and Development Authority \n(NEDA), and DBM Joint Circular No. 2012-01. Furthermore, only 2% or ₱17,236 \nof the GAD budget was utilized, contrary to Section 35 of the General Provisions of \nthe CY 2024 GAA and Joint Circular (JC) No. 2012-01 of the PCW, the NEDA and \nthe DBM; thus, GAD-related issues were partially addressed to the disadvantage of \nthe intended beneficiaries. \n \n20.1 \nReview of the District’s GPB revealed that it was prepared by the GAD Focal \nPoint System (GFPS); however, the corresponding GAD AR was not prepared. It was \nalso noted that the GPB was not submitted to the LWUA, which is contrary to Item 4 \nof PCW MC No. 2016-06 dat",
    "cut_note": "",
    "imgs": [
-    "p-086.jpg",
-    "p-087.jpg"
+    "p-86.jpg",
+    "p-87.jpg"
    ],
-   "pages": "MasinlocWD2024_Audit_Report.pdf, page 86 to 87"
+   "pages": "MasinlocWD2024_Audit_Report.pdf, page 86 to 87",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-018",
@@ -270,7 +297,9 @@
     "p-16.jpg",
     "p-17.jpg"
    ],
-   "pages": "10-LTWD2014_Part2-Observations_and_Recommendations.doc, page 16 to 17"
+   "pages": "10-LTWD2014_Part2-Observations_and_Recommendations.doc, page 16 to 17",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-019",
@@ -284,7 +313,9 @@
     "p-06.jpg",
     "p-07.jpg"
    ],
-   "pages": "10-HinatuanWD2016_Part2-Observations_and_Recomme.docx, page 6 to 7"
+   "pages": "10-HinatuanWD2016_Part2-Observations_and_Recomme.docx, page 6 to 7",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-020",
@@ -298,7 +329,9 @@
     "p-02.jpg",
     "p-03.jpg"
    ],
-   "pages": "10-HinatuanWD2016_Part2-Observations_and_Recomme.docx, page 2 to 3"
+   "pages": "10-HinatuanWD2016_Part2-Observations_and_Recomme.docx, page 2 to 3",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-021",
@@ -312,7 +345,9 @@
     "p-63.jpg",
     "p-64.jpg"
    ],
-   "pages": "11-KapalongWD2023_Part2-Observations_and_Recomm.doc, page 63 to 64"
+   "pages": "11-KapalongWD2023_Part2-Observations_and_Recomm.doc, page 63 to 64",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-022",
@@ -323,11 +358,12 @@
    "after": "The existence of Property, Plant and Equipment amounting to Php11,324,993.02 as of December 31, 2015 cannot be ascertained due to Management’s failure to prepare and submit the Report on the Physical Count of Property, Plant and Equipment (RPCPPE).\nSection 102 of PD 1445 provides for the primary and secondary responsibility for government funds and property. It states that:\n“1. The head of any agency of the government is immediately and primarily responsible for all government funds and property pertaining to his agency.\n2. Persons entrusted with the possession or custody of the funds or property under the agency head shall be immediately responsible to him, without prejudice to the liability of either party to the government.”\nAnnex B-7 of the NGAS Manual–Corporate provides important guidelines in relation with the Property, Plant and Equipment:\nThe Report on the Physical Count of Property, Plant and Equipment (RPCPPE) shall be used to report on the physical count of PPE and prepare it yearly in four copies;\nThe reports shall be certified correct by the Inventory Committee and approved by the Head of the Agency;\nAny discrepancy (shortage/overage) shall be immediately verified/ checked; and\nIn case of loss, the official accountable for the property shall be held accountable thereto.\nUpon requiring the submission of the RPCPPE, the audit team has not received such reports, instead a subsidiary ledger from the Accounting Division was provided.\nManagement’s inability to submit t",
    "cut_note": "",
    "imgs": [
-    "p-052.jpg",
-    "p-053.jpg",
-    "p-054.jpg"
+    "p-52.jpg",
+    "p-53.jpg"
    ],
-   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 52 to 54"
+   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 52 to 53",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-023",
@@ -338,11 +374,13 @@
    "after": "The UCWD did not prepare its Gender and Development Plan and allotted only \n.004% of the total Corporate Operating Budget (COB) contrary to Section 35 of FY \n2023 General Appropriations Act (GAA) and PCW-NEDA-DBM Joint Circular No. \n2012-01, hence resulted in limited gender-related projects, programs and activities. \n \n16.1. The Magna Carta of Women (MCM) or RA No. 9710 was promulgated to uphold \nthe fundamental principle of equality of men and women enshrined in the \nPhilippine Constitution. The Philippines also subscribes to the provision of the UN \nConvention on the Elimination of All Forms of Discrimination against Women\n[page 86]\n77 \n \n(CEDAW), the Beijing Platform for Action (BPfa), the Millennium Development \nGoals (MDGs), and other similar international conventions and commitments. \n \n16.2. Section 35 of the General Provisions of FY 2023 GAA requires that GAD programs \nand activities of the agency shall be at least 5% of the agency budget. It further \nstates that “For this purpose, activities currently being undertaken by agencies \nwhich relate to GAD or those that contribute to poverty alleviation, economic \nempowerment especially of marginalized women, protection, promotion, and \nfulfilment of women's human rights, and practice of gender-responsive governance \nare considered sufficient compliance with said requirement”. \n \n16.3. Utilization of GAD budget shall be evaluated based on the GAD performance \nindicators identified by said agencies. \n \n16.4. Pursuant ",
    "cut_note": "",
    "imgs": [
-    "p-083.jpg",
-    "p-084.jpg",
-    "p-085.jpg"
+    "p-83.jpg",
+    "p-84.jpg",
+    "p-85.jpg"
    ],
-   "pages": "01-UrdanetaCityWDPang2023_Audit_Report.pdf, page 83 to 85"
+   "pages": "01-UrdanetaCityWDPang2023_Audit_Report.pdf, page 83 to 85",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-024",
@@ -355,7 +393,9 @@
    "imgs": [
     "p-13.jpg"
    ],
-   "pages": "10-CandelariaWD2017-2016_Part2-Observations_and_Recomm.docx, page 13"
+   "pages": "10-CandelariaWD2017-2016_Part2-Observations_and_Recomm.docx, page 13",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-025",
@@ -366,11 +406,13 @@
    "after": "Hagonoy Water District does not have a formal contingency plan in place to ensure an adequate recovery of computer resources in the event of a disaster or other major disruption in service;\nThe inadequacy of internal control procedures and processes for Requisitions, Deliveries and Issuances processes expose the agency to potential risk of wasteful utilization of supplies and materials and other property, plant and equipment; and\nThe Agency could have saved personnel time and effort involved in the distribution of salaries and wages had they opted to avail of the Land Bank of the Philippines (LBP) Automated Teller Machine (ATM) payroll account for officers and employees and take advantage of the convenience, economy, safety and facility of LBP’s payroll services thru ATM.\nThese deficiencies may have been minimized, if not eliminated, with the proper functioning of an internal audit unit that will perform the above-mentioned activities.\nWe have recommended that an Internal Audit Service be created and organized independent of the Accounting Department, to perform staff functions in accordance with the above provisions of R.A. No. 4177 and Administrative Order Nos. 70 and 278.\n Management’s Comment:\nThe Management has commented that:\n“Creation of Audit Team is easy and can be facilitated immediately. This needs knowledge transfer from audit experts. Suggest COA to conduct audit training to agency organized audit team.\n COA’s Rejoinder:\nWe stand firm with our recomme",
    "cut_note": "",
    "imgs": [
-    "p-011.jpg",
-    "p-012.jpg",
-    "p-013.jpg"
+    "p-11.jpg",
+    "p-12.jpg",
+    "p-13.jpg"
    ],
-   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 11 to 13"
+   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 11 to 13",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-026",
@@ -385,7 +427,9 @@
     "p-12.jpg",
     "p-13.jpg"
    ],
-   "pages": "10-LTWD2014_Part2-Observations_and_Recommendations.doc, page 11 to 13"
+   "pages": "10-LTWD2014_Part2-Observations_and_Recommendations.doc, page 11 to 13",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-027",
@@ -396,12 +440,14 @@
    "after": "The accuracy, validity and fair presentation of payments for Gasoline, Oil & Lubricants amounting to Php57,557.75 for CY 2015 cannot be ascertained due to lack of supporting documents, thus, a clear violation of COA Circular No. 75-6 and 77-61, respectively.\nCOA Circular No. 75-6 dated November 7, 1975, and 77-61 dated September 26, 1977 prescribed the use of the Manual on Audit for fuel Consumption of Government Motor Vehicles. The provisions of Sections 2 to 4 thereof are stated below:\n“Section2. Use of government vehicles shall be properly controlled and regulated.\n-The use of government motor vehicles should be controlled through properly accomplished Driver’s Trip Ticket, which should be serially numbered, a summary of which shall be made at the end of the month in Monthly Report of Official Travels for audit purposes.\n“Section 3. Fuel Consumption of government motor transportation shall be properly controlled and accounted for through the approved Requisition and Issue Voucher or equivalent.\n“Section 4. Monthly Report of Fuel Consumption of government motor transportation shall be submitted to the Auditor for verification purposes to determine the reasonableness of fuel consumed during the period.” (emphasis ours)\nPost-audit of the transactions affecting Gasoline, Oil & Lubricants for the CY 2015 amounting to Php57,557.75 revealed the following:\nThe District paid a total amount of Php57,557.75 for the period of CY 2015 for Gasoline, Oil & Lubricant thru check. This can ",
    "cut_note": "",
    "imgs": [
-    "p-070.jpg",
-    "p-071.jpg",
-    "p-072.jpg",
-    "p-073.jpg"
+    "p-70.jpg",
+    "p-71.jpg",
+    "p-72.jpg",
+    "p-73.jpg"
    ],
-   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 70 to 73"
+   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 70 to 73",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-028",
@@ -412,13 +458,15 @@
    "after": "The sufficiency of the Performance Bond of PrimeWater was not established due to \nthe non-submission of supporting documents and required reports relative to \nPrimeWater’s contribution in the JVA contrary to Section 122 of PD No. 1445, thus \nthe interest of the UCWD was not adequately protected. \n \n10.1. As a prerequisite to the contract agreement, the Winning Private Partner shall \nsubmit a performance security in accordance with the 2013 Revised NEDA \nGuidelines. \n \n10.2. Section VIII, Par. 3, Annex A of the 2013 Revised NEDA Guidelines for entering \ninto Joint Venture Agreement between Government and Private Entities, states \nthat:\n[page 71]\n62 \n \nConditions precedent for the execution of the contract shall \ninclude among others the posting of a performance security in \nfavor of the Government Entity concerned. The Government \nEntity concerned shall determine which form of performance \nsecurity it will require which may be in the form of cash, bank \ndraft or guarantee confirmed by a local bank (in the case of \nforeign \nbidders \nbonded \nby \na \nforeign bank), letter of credit issued by a reputable bank, surety \nbond callable on demand issued by Government Service \nInsurance System (GSIS) or by a surety or insurance companies \nduly accredited by the Office of the Insurance Commissioner, or \na combination thereof, in accordance with the following \nschedules: \n \n• Cash, Manager's check, irrevocable letter of credit, bank draft \na minimum of two percent (2%) of the private",
    "cut_note": "",
    "imgs": [
-    "p-066.jpg",
-    "p-067.jpg",
-    "p-068.jpg",
-    "p-069.jpg",
-    "p-070.jpg"
+    "p-66.jpg",
+    "p-67.jpg",
+    "p-68.jpg",
+    "p-69.jpg",
+    "p-70.jpg"
    ],
-   "pages": "01-UrdanetaCityWDPang2023_Audit_Report.pdf, page 66 to 70"
+   "pages": "01-UrdanetaCityWDPang2023_Audit_Report.pdf, page 66 to 70",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-029",
@@ -429,9 +477,13 @@
    "after": "Untraceable reconciling item from Cash in Bank-One Network Bank (ONB) amounting to ₱122,926.49 was recorded under Other Assets Account, thus casting doubt as to the fairness of the asset account, contrary to Philippine Financial Reporting Standards.\nPhilippine Financial Reporting Standards provides the following definition and criteria for recognition of an asset:\nAn asset is a resource controlled by the entity as a result of past events and from which future economic benefits are expected to flow to the entity.\nThe future economic benefit embodied in an asset is the potential to contribute, directly or indirectly, to the flow of cash and cash equivalents to the entity. The potential may be a productive one that is part of the operating activities of the entity. It may also take the form of convertibility into cash or cash equivalents or a capability to reduce cash outflows.\n Recognition of assets\nAn asset is recognized in the balance sheet when it is probable that the future economic benefits will flow to the entity and the asset has a cost or value that can be measured reliably.\n[TABLE]\nOther Assets- Non-current\nParticular | Amount\nUntraceable reconciling item from Cash in Bank-One Network Bank | ₱ 122,926.49\nPre-implementation Expenses-CWSP-Phase2 | 15,370.00\nTotal | ₱ 138,296.49\n[/TABLE]\nReview of the November 30, 2019 Trial Balance disclosed that untraceable reconciling item from Cash in Bank-ONB amounting to ₱ 122,926.49 was recorded under Other Assets Account.\nIn",
    "cut_note": "",
    "imgs": [
-    "p-03.jpg"
+    "p-59.jpg",
+    "p-60.jpg",
+    "p-61.jpg"
    ],
-   "pages": "QuezonWD2019_Audit_Report.docx, page 3"
+   "pages": "QuezonWD2019_Audit_Report.docx, page 59 to 61",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-030",
@@ -444,7 +496,9 @@
    "imgs": [
     "p-20.jpg"
    ],
-   "pages": "10-NorzagarayWD2015_Part2-Observations_and_Recomm.docx, page 20"
+   "pages": "10-NorzagarayWD2015_Part2-Observations_and_Recomm.docx, page 20",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-031",
@@ -459,7 +513,9 @@
     "p-37.jpg",
     "p-38.jpg"
    ],
-   "pages": "PikitWD2022_ Audit_Report.pdf, page 36 to 38"
+   "pages": "PikitWD2022_ Audit_Report.pdf, page 36 to 38",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-032",
@@ -473,7 +529,9 @@
     "p-56.jpg",
     "p-57.jpg"
    ],
-   "pages": "01-SanManuelWDPang2024_Audit_Report.docx, page 56 to 57"
+   "pages": "01-SanManuelWDPang2024_Audit_Report.docx, page 56 to 57",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-033",
@@ -488,7 +546,9 @@
     "p-68.jpg",
     "p-69.jpg"
    ],
-   "pages": "01-BinmaleyWDPang2024_Audit_Report.docx, page 67 to 69"
+   "pages": "01-BinmaleyWDPang2024_Audit_Report.docx, page 67 to 69",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-034",
@@ -499,10 +559,12 @@
    "after": "The District was not able to develop and implement a Septage Management \nProgram (SMP), as well as to establish a fully operational septage treatment facility \nas of December 31, 2024, thus, the objectives of PD No. 198, RA No. 9275 and the \nWrit of Mandamus issued by the Supreme Court (SC) directing government agencies \nand water districts to ensure the protection and preservation of water bodies, were \nnot substantially complied with.\n[page 83]\n67 \n \n16.1 \nPursuant to PD No. 198 or the Provincial Water Utilities Act of 1973, WDs are \nempowered to construct, operate, and furnish facilities for the collection, treatment, \nand disposal of sewage, as well as to prescribe and collect rates and other charges for \nsewer services rendered. \n \n16.2 \nRA No. 9275, otherwise known as the Philippine Clean Water Act of 2004, \nand the SC Mandamus of 2008 require the LWUA, through the Local Water Districts \n(LWDs), in coordination with the DENR, to [p]rovide, install, operate, and maintain \nsewerage and sanitation facilities and the efficient and safe collection, treatment and \ndisposal of sewage in the provinces of Laguna, Cavite, Bulacan, Pampanga, and \nBataan where needed at the earliest possible time. \n \n16.3 \nThe LWUA ordered the LWDs through MC No. 008.16 to [s]ubmit their duly \nadopted 5-year plan (2016-2020) clearly identifyinf each milestone / activity leading \nto full compliance to the said Supreme Court Decision and that [s]anitation programs \nand facilities should be full",
    "cut_note": "",
    "imgs": [
-    "p-081.jpg",
-    "p-082.jpg"
+    "p-81.jpg",
+    "p-82.jpg"
    ],
-   "pages": "MasinlocWD2024_Audit_Report.pdf, page 81 to 82"
+   "pages": "MasinlocWD2024_Audit_Report.pdf, page 81 to 82",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-035",
@@ -513,9 +575,13 @@
    "after": "The agency’s outstanding balance on loans payable of ₱7.892 million does not reconcile with the Schedule of Loans Receivable of Local Water Utilities Administration (LWUA) amounting to ₱8.024 million due to the absence of timely reconciliation and confirmation, contrary to Section 111 of Presidential Decree (PD) 1445, thereby casting doubt on the reliability and proper disclosures of the account.\nSection 111 of PD 1445 provides that:\nThe accounts of an agency shall be kept in such detail as is necessary to meet the needs of the agency and at the same time be adequate to furnish the information needed by fiscal or control agencies of the government.\nThe highest standards of honesty, objectivity and consistency shall be observed in the keeping of accounts to safeguard against inaccurate or misleading information.\nVerification of the agency’s financial statements and notes thereof showed that the agency has four (4) outstanding loans payable to LWUA amounting to ₱7.892 million. However, records from LWUA showed that the agency has a total outstanding balance of ₱8.024 million. Hence, a difference of ₱131,922.28.\n[TABLE]\nLWUA Schedule of Loans Receivable (See Annex E) | Per QBWD Loan Payable Balance | Difference\nLA # | Loan Availed | Principal Repayment | Restructured Loan | Loan Outstanding | Per QBWD Loan Payable Balance | Difference\n4-2571 | ₱4,000,000.00 | ₱839,613.50 | ₱ 0.00 | ₱ 3,160,386.50 | ₱3,161,258.00 | ₱ (871.50)\n4-2706 | 1,481,728.66 | 1,304,854.00 | (40,397.00) | 2",
    "cut_note": "",
    "imgs": [
-    "p-03.jpg"
+    "p-57.jpg",
+    "p-58.jpg",
+    "p-59.jpg"
    ],
-   "pages": "QuezonWD2019_Audit_Report.docx, page 3"
+   "pages": "QuezonWD2019_Audit_Report.docx, page 57 to 59",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-036",
@@ -528,7 +594,9 @@
    "imgs": [
     "p-21.jpg"
    ],
-   "pages": "10-DumaraoWD2019-2020_Part2-Observations_and_Recomm.doc, page 21"
+   "pages": "10-DumaraoWD2019-2020_Part2-Observations_and_Recomm.doc, page 21",
+   "marked": true,
+   "end_marked": false
   },
   {
    "id": "f1-037",
@@ -543,7 +611,9 @@
     "p-19.jpg",
     "p-20.jpg"
    ],
-   "pages": "10-NorzagarayWD2015_Part2-Observations_and_Recomm.docx, page 18 to 20"
+   "pages": "10-NorzagarayWD2015_Part2-Observations_and_Recomm.docx, page 18 to 20",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-038",
@@ -556,7 +626,9 @@
    "imgs": [
     "p-13.jpg"
    ],
-   "pages": "10-HinatuanWD2016_Part2-Observations_and_Recomme.docx, page 13"
+   "pages": "10-HinatuanWD2016_Part2-Observations_and_Recomme.docx, page 13",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-039",
@@ -570,10 +642,11 @@
     "p-59.jpg",
     "p-60.jpg",
     "p-61.jpg",
-    "p-62.jpg",
-    "p-63.jpg"
+    "p-62.jpg"
    ],
-   "pages": "11-KapalongWD2023_Part2-Observations_and_Recomm.doc, page 59 to 63"
+   "pages": "11-KapalongWD2023_Part2-Observations_and_Recomm.doc, page 59 to 62",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-040",
@@ -588,7 +661,9 @@
     "p-43.jpg",
     "p-44.jpg"
    ],
-   "pages": "01-DingrasWDIN2024_Audit_Report.doc, page 42 to 44"
+   "pages": "01-DingrasWDIN2024_Audit_Report.doc, page 42 to 44",
+   "marked": true,
+   "end_marked": false
   },
   {
    "id": "f1-041",
@@ -603,7 +678,9 @@
     "p-07.jpg",
     "p-08.jpg"
    ],
-   "pages": "10-BustosWD2019_Part2-Observations_and_Recomm.docx, page 6 to 8"
+   "pages": "10-BustosWD2019_Part2-Observations_and_Recomm.docx, page 6 to 8",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-042",
@@ -619,7 +696,9 @@
     "p-07.jpg",
     "p-08.jpg"
    ],
-   "pages": "11-PanaboWD2021_Part2-Observations_and_Recomm.docx, page 5 to 8"
+   "pages": "11-PanaboWD2021_Part2-Observations_and_Recomm.docx, page 5 to 8",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-043",
@@ -634,7 +713,9 @@
     "p-15.jpg",
     "p-16.jpg"
    ],
-   "pages": "10-UminganWD2018_Part2-Observations_and_Recomm.docx, page 14 to 16"
+   "pages": "10-UminganWD2018_Part2-Observations_and_Recomm.docx, page 14 to 16",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-044",
@@ -649,7 +730,9 @@
     "p-12.jpg",
     "p-13.jpg"
    ],
-   "pages": "10-DumaraoWD2019-2020_Part2-Observations_and_Recomm.doc, page 11 to 13"
+   "pages": "10-DumaraoWD2019-2020_Part2-Observations_and_Recomm.doc, page 11 to 13",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-045",
@@ -660,9 +743,11 @@
    "after": "The General Manager, also concurrently acting as Petty Cash Fund Custodian (PCF), \nand the Collecting Officers were not bonded with the Bureau of the Treasury (BTr) \nfrom Calendar Years (CYs) 2018 to 2020, contrary to Section 101 of Presidential \nDecree (PD) No. 1445 and Treasury Circular No. 02-2009, thus imposing risk that the\n[page 79]\n64 \n \nAlitagtag Water District (ALIWD) would not be adequately indemnified in the event of \nloss or misuse of its funds. Likewise, no office order was issued to the six collecting \nofficers designating them as such and authorizing them to receive payments from the \nconcessionaires, contrary to Section 64 of PD No. 1445. \n \nParagraph 2, Section 101 of PD No. 1445 states that “Every accountable officer shall be \nproperly bonded in accordance with law.” While Section 64 provides that “The head of an \nagency may designate such number of collecting officers or agents as may be deemed \nnecessary. They shall render reports of their collections, under the regulations of the \nCommission, to be submitted promptly to the auditor concerned who shall conduct the \nnecessary examination and audit within thirty days from receipt thereof.” \nMoreover Section 4 – General Provisions of Treasury Circular No. 02-2009 dated August 6, \n2009 states: \n \n“(8) Extent of Liability and Condition of Bond – The Fidelity Bond shall be \navailable for the purpose of replacing defalcations, shortages, unrelieved \nlosses in the accounts of bonded public officers, for the ",
    "cut_note": "",
    "imgs": [
-    "p-078.jpg"
+    "p-78.jpg"
    ],
-   "pages": "AlitagtagWD2017-2020_Audit_Report.pdf, page 78"
+   "pages": "AlitagtagWD2017-2020_Audit_Report.pdf, page 78",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-046",
@@ -673,11 +758,12 @@
    "after": "Hagonoy Water District did not create, organize and operate an Internal Audit Service that functions in accordance with the intent of existing laws and administrative issuances.\nSections 2 and 3 of R.A. No. 4177 amending R.A. No. 3456 known as the Internal Auditing Act of 1962 provides that:\n“Section 2. There shall be created, organized and operated in all branches, subdivisions and instrumentalities of the government, including government-owned and/or controlled corporations to be known as agency for purposes of this Act, internal audit services which shall assist management to achieve an efficient and effective fiscal administration and performance of agency affairs and functions.\nSection 3. The Internal Audit Service shall be under the direct administrative supervision and control of the heads and/or assistant heads of the agency. It shall be organized as an independent staff unit and shall correspondingly perform staff functions. x x x.”\nThe above provisions of law are supported by administrative issuances, such as, Administrative Order Nos. 70 and 278 that directed the strengthening of the internal control systems of government offices and agencies of the government, thus, providing the following:\n“All heads of government offices, agencies, government-owned and/or controlled corporations, including government financial institutions, State Universities and Colleges (SUCs) and local government units, shall organize an Internal Audit Service (IAS) in their respective office",
    "cut_note": "",
    "imgs": [
-    "p-009.jpg",
-    "p-010.jpg",
-    "p-011.jpg"
+    "p-09.jpg",
+    "p-10.jpg"
    ],
-   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 9 to 11"
+   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 9 to 10",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-047",
@@ -693,7 +779,9 @@
     "p-44.jpg",
     "p-45.jpg"
    ],
-   "pages": "11-KapalongWD2023_Part2-Observations_and_Recomm.doc, page 42 to 45"
+   "pages": "11-KapalongWD2023_Part2-Observations_and_Recomm.doc, page 42 to 45",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-048",
@@ -708,7 +796,9 @@
     "p-54.jpg",
     "p-55.jpg"
    ],
-   "pages": "11-KapalongWD2023_Part2-Observations_and_Recomm.doc, page 53 to 55"
+   "pages": "11-KapalongWD2023_Part2-Observations_and_Recomm.doc, page 53 to 55",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-049",
@@ -722,7 +812,9 @@
     "p-61.jpg",
     "p-62.jpg"
    ],
-   "pages": "01-BinmaleyWDPang2024_Audit_Report.docx, page 61 to 62"
+   "pages": "01-BinmaleyWDPang2024_Audit_Report.docx, page 61 to 62",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-050",
@@ -739,7 +831,9 @@
     "p-59.jpg",
     "p-60.jpg"
    ],
-   "pages": "01-DingrasWDIN2024_Audit_Report.doc, page 56 to 60"
+   "pages": "01-DingrasWDIN2024_Audit_Report.doc, page 56 to 60",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-051",
@@ -754,7 +848,9 @@
     "p-55.jpg",
     "p-56.jpg"
    ],
-   "pages": "01-DingrasWDIN2024_Audit_Report.doc, page 54 to 56"
+   "pages": "01-DingrasWDIN2024_Audit_Report.doc, page 54 to 56",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-052",
@@ -769,7 +865,9 @@
     "p-58.jpg",
     "p-59.jpg"
    ],
-   "pages": "11-KapalongWD2023_Part2-Observations_and_Recomm.doc, page 57 to 59"
+   "pages": "11-KapalongWD2023_Part2-Observations_and_Recomm.doc, page 57 to 59",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-053",
@@ -783,7 +881,9 @@
     "p-30.jpg",
     "p-31.jpg"
    ],
-   "pages": "10-DapitanCityWD2022_Part2-Observations_and_Recomm.docx, page 30 to 31"
+   "pages": "10-DapitanCityWD2022_Part2-Observations_and_Recomm.docx, page 30 to 31",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-054",
@@ -798,7 +898,9 @@
     "p-71.jpg",
     "p-72.jpg"
    ],
-   "pages": "01-DingrasWDIN2024_Audit_Report.doc, page 70 to 72"
+   "pages": "01-DingrasWDIN2024_Audit_Report.doc, page 70 to 72",
+   "marked": true,
+   "end_marked": false
   },
   {
    "id": "f1-055",
@@ -809,13 +911,14 @@
    "after": "Improper observance of material and supply handling procedures by Hagonoy Water District can impede the proper implementation of an effective and efficient inventory management.\nOne of the characteristics of a sound internal control system at the Management Level is the presence of plans of organization and coordinated methods and measures adopted within the agency in safeguarding its assets.\nOne of these methods and measures is the proper observance of materials and supply handling procedures, which should have, but not limited to, the following characteristics:\nIt ensures a continuous supply to facilitate uninterrupted rendition of services;\nIt ensures that supplies are available for use in services as and when required;\nIt protects the inventory against deterioration, obsolescence and unauthorized use; and\nControl investment in inventories, minimize the carrying cost and time, and keep it at an optimum level.\nThe Hagonoy Water District has been operating without the benefit of a written guideline for storeroom management system. Moreover, ocular inspection at the premises revealed lapses and deficiencies in the current handling procedures and non-adherence with the existing guidelines, to wit:\n Receiving Dock\nReceiving docks were not kept clean and maintained which would protect deliveries from all possible elements that may affect the integrity of deliveries;\n Receiving Dock Signage\nNo clear warning discouraging the leaving/dumping of deliveries without proper",
    "cut_note": "",
    "imgs": [
-    "p-018.jpg",
-    "p-019.jpg",
-    "p-020.jpg",
-    "p-021.jpg",
-    "p-022.jpg"
+    "p-18.jpg",
+    "p-19.jpg",
+    "p-20.jpg",
+    "p-21.jpg"
    ],
-   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 18 to 22"
+   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 18 to 21",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-056",
@@ -826,11 +929,13 @@
    "after": "The District has an existing Memorandum of Agreement (MOA) with the \nBureau of Fire Protection (BFP), thus clearly establishing their respective roles and \naccountabilities in case of fire, following Sections 4.0.0.2(D) and 7.0.2.2(A) of the \nRevised IRR of RA No. 9514. Moreover, the District formulated a Fire Hydrant \nMaintenance Program, as prescribed under LWUA MC No. 004.97 dated May 05, \n1997. \n \n15.1 \nInventory showed that the District has a total of 8 fire hydrants, which are \nstrategically located within the Municipality of Masinloc, Zambales as of December \n31, 2024, as follows: \n \nTable 24. List of Fire Hydrants as of December 31, 2024 \nLocation \nNo. of Hydrants Installed \n1. Masinloc WD Office \n1 \n2. North Poblacion – Estrella Street \n1 \n3. North Poblacion – Rosario Street \n1 \n4. North Poblacion – Divina Street \n1 \n5. South Poblacion – San Andress Street \n1 \n6. South Poblacion – Rosario Street \n1 \n7. South Poblacion – Central School \n1 \n8. Inhobol \n1 \nTotal \n8 \n \n15.2 \nWalk-through of the District’s operations for CY 2024 revealed the following: \n \na. \nMOA with BFP \n \n15.3 \nOn January 20, 2025, the District entered into a MOA with the BFP for the \nusage and maintenance of fire hydrants and to define their roles and responsibilities in \ncase of fire, as prescribed under Sections 4.0.0.2(D) and 7.0.2.2(A) of the Revised IRR \nof RA No. 9514. The said law authorizes the BFP to enter into MOA with the national \nand local waterworks to provide a sufficient source of wate",
    "cut_note": "",
    "imgs": [
-    "p-079.jpg",
-    "p-080.jpg",
-    "p-081.jpg"
+    "p-79.jpg",
+    "p-80.jpg",
+    "p-81.jpg"
    ],
-   "pages": "MasinlocWD2024_Audit_Report.pdf, page 79 to 81"
+   "pages": "MasinlocWD2024_Audit_Report.pdf, page 79 to 81",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-057",
@@ -845,7 +950,9 @@
     "p-10.jpg",
     "p-11.jpg"
    ],
-   "pages": "10-KiblawanWD2017_Part2-Observations_and_Recomm.doc, page 9 to 11"
+   "pages": "10-KiblawanWD2017_Part2-Observations_and_Recomm.doc, page 9 to 11",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-058",
@@ -862,7 +969,9 @@
     "p-04.jpg",
     "p-05.jpg"
    ],
-   "pages": "10-ZamboangaCityWD2018_Part2-Observations_and_Recomm.docx, page 1 to 5"
+   "pages": "10-ZamboangaCityWD2018_Part2-Observations_and_Recomm.docx, page 1 to 5",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-059",
@@ -876,7 +985,9 @@
     "p-41.jpg",
     "p-42.jpg"
    ],
-   "pages": "ValenciaCityWD2018_Audit_Report.docx, page 41 to 42"
+   "pages": "ValenciaCityWD2018_Audit_Report.docx, page 41 to 42",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-060",
@@ -889,7 +1000,9 @@
    "imgs": [
     "p-43.jpg"
    ],
-   "pages": "ValenciaCityWD2018_Audit_Report.docx, page 43"
+   "pages": "ValenciaCityWD2018_Audit_Report.docx, page 43",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-061",
@@ -903,7 +1016,9 @@
     "p-44.jpg",
     "p-45.jpg"
    ],
-   "pages": "01-DingrasWDIN2024_Audit_Report.doc, page 44 to 45"
+   "pages": "01-DingrasWDIN2024_Audit_Report.doc, page 44 to 45",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-062",
@@ -917,7 +1032,9 @@
     "p-51.jpg",
     "p-52.jpg"
    ],
-   "pages": "11-KapalongWD2023_Part2-Observations_and_Recomm.doc, page 51 to 52"
+   "pages": "11-KapalongWD2023_Part2-Observations_and_Recomm.doc, page 51 to 52",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-063",
@@ -931,7 +1048,9 @@
     "p-39.jpg",
     "p-40.jpg"
    ],
-   "pages": "10-ZamboangaCityWD2018_Part2-Observations_and_Recomm.docx, page 39 to 40"
+   "pages": "10-ZamboangaCityWD2018_Part2-Observations_and_Recomm.docx, page 39 to 40",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-064",
@@ -945,7 +1064,9 @@
     "p-64.jpg",
     "p-65.jpg"
    ],
-   "pages": "11-KapalongWD2023_Part2-Observations_and_Recomm.doc, page 64 to 65"
+   "pages": "11-KapalongWD2023_Part2-Observations_and_Recomm.doc, page 64 to 65",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-065",
@@ -959,7 +1080,9 @@
     "p-35.jpg",
     "p-36.jpg"
    ],
-   "pages": "10-ZamboangaCityWD2018_Part2-Observations_and_Recomm.docx, page 35 to 36"
+   "pages": "10-ZamboangaCityWD2018_Part2-Observations_and_Recomm.docx, page 35 to 36",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-066",
@@ -970,11 +1093,13 @@
    "after": "The accuracy, validity, and fair presentation of Repairs and Maintenance amounting to Php791,882.77 for the calendar year 2015 cannot be ascertained due to submission of incomplete documentation.\nSection 4 paragraph 6 of the Presidential Decree 1445 provides that “Claims against government funds shall be supported with complete documentation”.\nMoreover, the general documentary requirement for a particular type of disbursement was clearly enumerated in COA Circular No. 2012-001 dated June 14, 2012. As provided in paragraph 5.2 in relation to Repairs and Maintenance payment, the required and applicable documents to be submitted are as follows:\nCopy of the pre-repair evaluation report and approved detailed plans by the agency showing in sufficient detail the scope of work/extent of repair to be done;\nReport of the waste materials;\nCopy of the documents indicating the history of repair;\nPost inspection report;\nWarranty Certificate;\nRequest for Payments;\nBills/Invoices;\nCertificate of Acceptance; and\nPre-repair inspection reports.\nFurthermore, Section 112. Recording of financial transactions also of the same code provides that:\n“Each government agency shall record its financial transactions and operations conformably with generally accepted accounting principles and in accordance with pertinent laws and regulations”.\nThe Agency has reported a total repair and maintenance amounting to Php719,882.77 for the calendar year 2015. Post audit of the transaction revealed the following def",
    "cut_note": "",
    "imgs": [
-    "p-077.jpg",
-    "p-078.jpg",
-    "p-079.jpg"
+    "p-77.jpg",
+    "p-78.jpg",
+    "p-79.jpg"
    ],
-   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 77 to 79"
+   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 77 to 79",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-067",
@@ -985,14 +1110,14 @@
    "after": "BIWAD was not able to exercise effective oversight in the review and monitoring of the JV activities as a whole due to failure to strictly enforce upon the JV partner the document submission protocol which is not in accordance with the reporting obligations delineated under Item 6.6 of the JVA. This undermined the principles of transparency and accountability and resulted in suboptimal oversight of PAMANA’s operations and financial activities.\nItem 2.5 of the JVA provides the reporting functions of BIWAD and PAMANA which include the following:\n[TABLE]\nPAMANA | BIWAD\nshall submit reports and remit JV Share to BIWAD as agreed in the JVA. shall submit quarterly operational highlights of the JV activities. | shall conduct annual review and monitor the accomplishment of the JV’s Project’s objectives and compliance with set service obligations and targets.\n[/TABLE]\nMoreover, Item 6.6 of the JVA provides that:\nFinancial Information - Not later than every thirtieth (30th) of May, PAMANA shall submit to the BIWAD its financial statements for the JV Project accompanied by a schedule of revenues, operating expenses, capital expenditures, and changes in working capital, except to the extent that such details are propriety in the reasonable opinion by PAMANA.\nVerification disclosed that BIWAD failed to strictly enforce the established protocols for document submission upon PAMANA, resulting in repeated and continuing non-compliance with the reporting obligations as outlined in the JVA. Wh",
    "cut_note": "",
    "imgs": [
-    "p-12.jpg",
-    "p-13.jpg",
-    "p-14.jpg",
-    "p-15.jpg",
-    "p-16.jpg",
-    "p-17.jpg"
+    "p-50.jpg",
+    "p-51.jpg",
+    "p-52.jpg",
+    "p-53.jpg"
    ],
-   "pages": "01-BinmaleyWDPang2024_Audit_Report.docx, page 12 to 17"
+   "pages": "01-BinmaleyWDPang2024_Audit_Report.docx, page 50 to 53",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-068",
@@ -1006,7 +1131,9 @@
     "p-01.jpg",
     "p-02.jpg"
    ],
-   "pages": "10-HinatuanWD2016_Part2-Observations_and_Recomme.docx, page 1 to 2"
+   "pages": "10-HinatuanWD2016_Part2-Observations_and_Recomme.docx, page 1 to 2",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-069",
@@ -1020,7 +1147,9 @@
     "p-08.jpg",
     "p-09.jpg"
    ],
-   "pages": "10-ZamboangaCityWD2018_Part2-Observations_and_Recomm.docx, page 8 to 9"
+   "pages": "10-ZamboangaCityWD2018_Part2-Observations_and_Recomm.docx, page 8 to 9",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-070",
@@ -1034,7 +1163,9 @@
     "p-09.jpg",
     "p-10.jpg"
    ],
-   "pages": "09-MatnogWD2017_Part2-Observations_and_Recomm.pdf, page 9 to 10"
+   "pages": "09-MatnogWD2017_Part2-Observations_and_Recomm.pdf, page 9 to 10",
+   "marked": false,
+   "end_marked": false
   },
   {
    "id": "f1-071",
@@ -1047,7 +1178,9 @@
    "imgs": [
     "p-42.jpg"
    ],
-   "pages": "ValenciaCityWD2018_Audit_Report.docx, page 42"
+   "pages": "ValenciaCityWD2018_Audit_Report.docx, page 42",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-072",
@@ -1058,12 +1191,14 @@
    "after": "The Hagonoy Water District issues official receipts generated by private printers to evidence its collection receipts instead of the prescribed Accountable Form 51A, contrary to Section 4 of Memorandum Circular No. 180 dated August 13, 2009 issued by Office of the President.\nSection 68 of PD 1445 provides that (1) No payment of any nature shall be received by a collecting officer without immediately issuing an official receipt in acknowledgement thereof and the receipt may be in the form of postage, internal revenue or documentary stamps of the like, or officially numbered receipts, subject to proper custody, accountability and audit; and (2) Where mechanical devices are used to acknowledge cash receipts, the Commission may approve upon request, exemption from the use of accountable forms.\nMoreover, Section 4 of Memorandum Circular No. 180 dated August 13, 2009 issued by Office of the President, Affirming the Printing Jurisdiction of the National Printing Office emphasized that with respect to the printing of official standard and accountable forms other than those specified under Sections 2 and 3, government agencies, instrumentalities and corporations may source their printing services outside the National Printing Office provided that a prior written waiver by the National Printing Office should be secured by the requisitioning office before it commences the proper procedure in contracting the services of private printers.\nAudit of collection revealed that the Agency has b",
    "cut_note": "",
    "imgs": [
-    "p-027.jpg",
-    "p-028.jpg",
-    "p-029.jpg",
-    "p-030.jpg"
+    "p-27.jpg",
+    "p-28.jpg",
+    "p-29.jpg",
+    "p-30.jpg"
    ],
-   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 27 to 30"
+   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 27 to 30",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-073",
@@ -1074,9 +1209,11 @@
    "after": "The Agency could have saved personnel time and effort involved in the distribution of salaries and wages had they opted to avail of the Land Bank of the Philippines (LBP) Automated Teller Machine (ATM) payroll account for officers and employees and take advantage of the convenience, economy, safety and facility of LBP’s payroll services thru ATM.\nThese deficiencies may have been minimized, if not eliminated, with the proper functioning of an internal audit unit that will perform the above-mentioned activities.\nWe have recommended that an Internal Audit Service be created and organized independent of the Accounting Department, to perform staff functions in accordance with the above provisions of R.A. No. 4177 and Administrative Order Nos. 70 and 278.\n Management’s Comment:\nThe Management has commented that:\n“Creation of Audit Team is easy and can be facilitated immediately. This needs knowledge transfer from audit experts. Suggest COA to conduct audit training to agency organized audit team.\n COA’s Rejoinder:\nWe stand firm with our recommendation that an Internal Audit Service be created and organized independent of the Accounting Department, to perform staff functions in accordance with the above provisions of R.A. No. 4177 and Administrative Order Nos. 70 and 278.\n The inadequacy of internal control procedures and processes for Requisitions, Deliveries and Issuances processes expose the agency to potential risk of wasteful utilization of supplies and materi",
    "cut_note": "",
    "imgs": [
-    "p-014.jpg"
+    "p-14.jpg"
    ],
-   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 14"
+   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 14",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-074",
@@ -1091,7 +1228,9 @@
     "p-65.jpg",
     "p-66.jpg"
    ],
-   "pages": "QuezonWD2019_Audit_Report.docx, page 64 to 66"
+   "pages": "QuezonWD2019_Audit_Report.docx, page 64 to 66",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-075",
@@ -1102,14 +1241,13 @@
    "after": "The SMWD and PAMANA did not develop the Rewards and Penalties Framework (RPF), as delineated under Section 2.5.2(v) of the JVA; thus, the former could not impose penalties on the non-performance or non-compliance with service obligations of the latter.\nSection 2.5.2(v) of the JVA provides the Performance Review and Monitoring function of the SMWD with regards to the compliance of PAMANA with its service obligations and targets. It states that:\nPAMANA shall submit quarterly operational highlights of the JV activities. SMWD in coordination with PAMANA shall conduct annual review and monitor the accomplishment of the JV Project’s objectives and compliance with set service obligations and targets. Accordingly, SMWD shall impose rewards and/or penalties in accordance with a Rewards and Penalties Framework to be designed by the Parties within one (1) year from Commencement Date.\nVerification, however, revealed that these RPF were not yet developed by both the SMWD and PAMANA, thus, in cases of non-compliance or non-performance of service obligations, necessary mechanisms to impose penalties are not in place.\nOnce implemented, the framework will promote collaboration, accountability, and performance in achieving the shared objectives of the joint venture such as efficient water management, revenue generation, and customer satisfaction. It will also establish clear accountability, as the inclusion of penalties for non-performance or non-compliance with service obligations will provid",
    "cut_note": "",
    "imgs": [
-    "p-12.jpg",
-    "p-13.jpg",
-    "p-14.jpg",
-    "p-15.jpg",
-    "p-16.jpg",
-    "p-17.jpg"
+    "p-64.jpg",
+    "p-65.jpg",
+    "p-66.jpg"
    ],
-   "pages": "01-SanManuelWDPang2024_Audit_Report.docx, page 12 to 17"
+   "pages": "01-SanManuelWDPang2024_Audit_Report.docx, page 64 to 66",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-076",
@@ -1123,7 +1261,9 @@
     "p-15.jpg",
     "p-16.jpg"
    ],
-   "pages": "11-BugasongWD2016-2018_Part2-Observations_and_Recomm.doc, page 15 to 16"
+   "pages": "11-BugasongWD2016-2018_Part2-Observations_and_Recomm.doc, page 15 to 16",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-077",
@@ -1137,7 +1277,9 @@
     "p-14.jpg",
     "p-15.jpg"
    ],
-   "pages": "11-BugasongWD2016-2018_Part2-Observations_and_Recomm.doc, page 14 to 15"
+   "pages": "11-BugasongWD2016-2018_Part2-Observations_and_Recomm.doc, page 14 to 15",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-078",
@@ -1153,7 +1295,9 @@
     "p-14.jpg",
     "p-15.jpg"
    ],
-   "pages": "12_MadridWD2020_Part2-Observations_and_Recomm.docx, page 12 to 15"
+   "pages": "12_MadridWD2020_Part2-Observations_and_Recomm.docx, page 12 to 15",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-079",
@@ -1164,11 +1308,13 @@
    "after": "The accuracy, validity and proper classification of total collections amounting to Php4,915,116.54 for the year ended December 31, 2015 cannot be ascertained for lack of details in the Official Receipts as to the nature of payment received.\nInstalling of and maintaining an appropriate and effective system of accounts and internal control seeks to achieve accurate and reliable accounting information. An effective internal control system requires that there should be an adequate and comprehensive internal financial data that are relevant to decision making. Information should be reliable, timely, accessible, and provided in a consistent format.\nSection 70 of Presidential Decree No. 1445 provides that:\n“Under such rules and regulations as the Commission and the Department (Ministry) of Finance may prescribe, the Treasurer of the Philippines and all authorized depository banks shall acknowledge receipt of all funds received by them, the acknowledgment bearing the date of actual remittance or deposit and indicating from whom and on what account it was received.”\nMoreover, Section 111-Keeping of accounts of Presidential Decree 1445 or known as the State Audit Code of the Philippines provides that:\nThe accounts of an agency shall be kept in such detail as is necessary to meet the needs of the agency and at the same time be adequate to furnish the information needed by fiscal or control agencies of the government.\nThe highest standards of honesty, objectivity and consistency shall be",
    "cut_note": "",
    "imgs": [
-    "p-039.jpg",
-    "p-040.jpg",
-    "p-041.jpg"
+    "p-39.jpg",
+    "p-40.jpg",
+    "p-41.jpg"
    ],
-   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 39 to 41"
+   "pages": "11-HagonoyWD2015_Part2-Observations_and_Recomm.doc, page 39 to 41",
+   "marked": true,
+   "end_marked": true
   },
   {
    "id": "f1-080",
@@ -1184,7 +1330,9 @@
     "p-67.jpg",
     "p-68.jpg"
    ],
-   "pages": "11-KapalongWD2023_Part2-Observations_and_Recomm.doc, page 65 to 68"
+   "pages": "11-KapalongWD2023_Part2-Observations_and_Recomm.doc, page 65 to 68",
+   "marked": true,
+   "end_marked": true
   }
  ]
 }
