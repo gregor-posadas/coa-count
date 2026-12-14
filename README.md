@@ -12,7 +12,7 @@ A data-entry page for counting the status entries in Part III ("Status of implem
 
 Counts are not stored in this repository. Each saved count is sent to a Google Sheet ("COA count records") through a small Google Apps Script web app (`apps_script/Code.gs`). The script only appends rows, so the Sheet keeps every saved version with the time and counter. A copy waits in the counter's browser until the Sheet confirms it.
 
-Each counter opens a personal link with a private key. The script refuses requests without a valid key. Keys are kept in the Sheet, never here. A counter can only read back their own counts and the review data meant for them, which keeps the counting blind.
+Each counter opens a personal link with a private key. Since script 1.3 (13 Dec 2026) a request with no key is recorded as Gregor's, because he is now the only counter. Keys are kept in the Sheet, never here. A counter can only read back their own counts and the review data meant for them, which keeps the counting blind.
 
 ## What is public here
 
@@ -36,9 +36,10 @@ A second page for the blind human check of the model's coding of COA Part II fin
 - `check.html`, `check.js`, `check.css`: one passage per screen with the coding questions beside it. Every answer is picked from the keyboard. The model's answers are never in this repository or on the page, so the check stays blind.
 - `checks/<batch>.json`: the passages in a batch, cut from Part II of COA's published reports. `checks/MD5SUMS.txt`: their checksums.
 - Answers go to the same Sheet, tab `checks`, through `apps_script/Code.gs` (version 1.2 adds the `check` action). Rows are only appended.
-- Open `https://gregor-posadas.github.io/coa-count/check.html?b=<batch>&k=<your key>`. The key is the same personal key as the count page.
+- Open `https://gregor-posadas.github.io/coa-count/check.html?b=<batch>`. No key is needed since script 1.3: Gregor is the only checker, and a request with no key is recorded as his.
 
 ## Versions
 
 - 1.0 (3 Nov 2026): ported from the batch 1 counting page (same layout and keys). Saving moved to a Google Sheet. Test batch of 3 reports from batch 1.
 - Check page 1.0 (13 Dec 2026): coding check page and batch f1 (80 findings from the 30-report Opus 5.5 test run). Apps Script 1.2 adds the `check` action.
+- Check page 1.1 and Apps Script 1.3 (13 Dec 2026): no key needed; requests without a key are recorded as Gregor's.

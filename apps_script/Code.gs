@@ -5,10 +5,12 @@
  * Rows are only ever appended, never edited, so the Sheet is the audit trail.
  * Each counter has a private key (tab "coders"). A request without a valid key is refused.
  * Version 1.2, 13 Dec 2026 (1.1: versions saved as text, e.g. v1.0, so the Sheet does not turn them into numbers;
- *   1.2: adds the coding check page (check.html): action "check" appends to tab "checks", GET action=checks reads them back).
+ *   1.2: adds the coding check page (check.html): action "check" appends to tab "checks", GET action=checks reads them back;
+ *   1.3: a request with no key is recorded as Gregor's (G). He is the only checker now (13 Dec 2026, 7:35 PM PT). Keys still work.)
  * @OnlyCurrentDoc  (the script can reach only this one Sheet)
  */
-const VERSION = 'v1.2';
+const VERSION = 'v1.3';
+const NO_KEY_CODER = 'G';
 const TABS = {
   coders: ['key', 'coder', 'active', 'note'],
   counts: ['received_utc', 'coder', 'batch', 'report_id', 'district', 'year', 'fully', 'partially', 'not', 'ongoing', 'other',
@@ -37,7 +39,7 @@ function setup() {
 }
 
 function coderFor_(key) {
-  if (!key) return null;
+  if (!key) return NO_KEY_CODER;
   const rows = SpreadsheetApp.getActiveSpreadsheet().getSheetByName('coders').getDataRange().getValues();
   for (let i = 1; i < rows.length; i++) if (rows[i][0] === key && rows[i][2] === true) return rows[i][1];
   return null;

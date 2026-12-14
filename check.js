@@ -1,11 +1,12 @@
 /* COA coding check page, version 1.0 (13 Dec 2026).
    A blind human check of the model's coding of COA Part II findings. One passage per screen, answered from the keyboard.
+   Version 1.1 (13 Dec 2026): no key needed. Gregor is the only checker (decided 13 Dec 2026, 7:35 PM PT).
    The model's answers are never loaded here. Each saved answer goes to the Google Sheet "COA count records"
    (tab "checks") through the same Apps Script as the count page. A copy waits in this browser until the Sheet confirms it.
    Codes and definitions: codebook draft v0.2 (12 Dec 2026). */
-const PAGE_VERSION = "check-1.0";
+const PAGE_VERSION = "check-1.1";
 const P = new URLSearchParams(location.search);
-const KEY = P.get("k") || "";
+const KEY = P.get("k") || "";  // optional since 1.1; the script treats a request with no key as Gregor's
 const BATCH = (P.get("b") || "f1").replace(/[^\w-]/g, "");
 const ENDPOINT = window.COA_ENDPOINT || "";
 const QKEY = "coa-check-queue-" + BATCH + "-" + KEY.slice(0, 8);
@@ -100,7 +101,7 @@ async function send(doc) {
 }
 let flushing = false;
 async function flush() {
-  if (flushing || !ENDPOINT || !KEY) return; flushing = true;
+  if (flushing || !ENDPOINT) return; flushing = true;
   let err = "";
   try {
     let x = readQ();
@@ -112,7 +113,7 @@ async function flush() {
     }
   } finally {
     flushing = false; renderPicker();
-    if (err) setStatus(`${readQ().length} saved answer(s) kept in this browser. ` + (err === "bad_ids" || err === "bad_action" ? "The Sheet script has not been updated for this page yet." : `The Sheet said: ${err}.`) + " They will be sent again.", "bad");
+    if (err) setStatus(`${readQ().length} saved answer(s) kept in this browser. ` + (err === "bad_ids" || err === "bad_action" || err === "bad_key" ? "The Sheet script has not been updated for this page yet." : `The Sheet said: ${err}.`) + " They will be sent again.", "bad");
   }
 }
 setInterval(flush, 20000); addEventListener("online", flush);
@@ -120,7 +121,6 @@ setInterval(flush, 20000); addEventListener("online", flush);
 /* ---------- loading ---------- */
 async function boot() {
   $("foot").textContent = `Page ${PAGE_VERSION} · batch ${BATCH} · codebook draft v0.2 · source: github.com/gregor-posadas/coa-count`;
-  if (!KEY) banner("This link has no checker key. Use your personal link. You can look, but nothing will be saved.");
   try {
     const b = await fetch(`checks/${BATCH}.json`, { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
     ITEMS = b.items;
@@ -128,14 +128,14 @@ async function boot() {
   } catch (e) { banner(`Batch "${BATCH}" was not found.`); return; }
   readQ().forEach(d => { saved[d.item_id] = d; });
   go(firstOpen());
-  if (ENDPOINT && KEY) {
+  if (ENDPOINT) {
     try {
       const j = await fetch(`${ENDPOINT}?action=checks&key=${encodeURIComponent(KEY)}&batch=${encodeURIComponent(BATCH)}`).then(r => r.json());
       if (!j.ok) {
-        banner(j.error === "bad_key" ? "This key is not valid." :
+        banner(j.error === "bad_key" ? (KEY ? "This key is not valid." : "The Sheet script has not been updated for this page yet (it still asks for a key). Your answers are kept in this browser and will be sent once it is.") :
           j.error === "bad_action" ? "The Sheet script has not been updated for this page yet. Your answers are kept in this browser and will be sent once it is." :
           "The Sheet refused the request: " + j.error);
-      } else if (j.script_version !== "v1.2" && !j.checks) {
+      } else if (!j.checks) {
         banner("The Sheet script has not been updated for this page yet. Your answers are kept in this browser and will be sent once it is.");
       } else {
         Object.entries(j.checks || {}).forEach(([id, d]) => { if (!saved[id] || saved[id].confirmed !== false) saved[id] = Object.assign(d, { confirmed: true }); });
